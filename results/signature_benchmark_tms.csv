@@ -1,0 +1,173 @@
+signature,dataset,age_spearman,heldout_spearman_mean,heldout_spearman_sd,identity_leakage_eta2,n_genes_hit
+A_axis_v3 (ours),TMS_kidney_sc,0.221,0.232,0.208,0.404,1000.0
+SenMayo,TMS_kidney_sc,-0.242,-0.394,0.137,0.257,114.0
+MA_RAT_AGING,TMS_kidney_sc,0.293,0.41,0.236,0.276,243.0
+FRIDMAN_SENESCENCE,TMS_kidney_sc,-0.096,-0.222,0.2,0.377,71.0
+CellAge_senescence,TMS_kidney_sc,-0.121,-0.327,0.316,0.263,1100.0
+CellAge_drivers,TMS_kidney_sc,-0.202,-0.265,0.078,0.286,145.0
+GenAge_mouse,TMS_kidney_sc,-0.096,-0.235,0.219,0.248,131.0
+deMagalhaes_meta,TMS_kidney_sc,0.091,0.166,0.159,0.429,283.0
+MACA_kidney_top200,TMS_kidney_sc,0.305,0.429,0.168,0.582,341.0
+A_axis_v3 (ours),TMS_brain_myeloid_sc,0.238,0.147,0.215,0.045,999.0
+SenMayo,TMS_brain_myeloid_sc,0.14,0.058,0.149,0.001,115.0
+MA_RAT_AGING,TMS_brain_myeloid_sc,0.007,0.03,0.073,0.018,243.0
+FRIDMAN_SENESCENCE,TMS_brain_myeloid_sc,0.163,0.095,0.158,0.001,71.0
+CellAge_senescence,TMS_brain_myeloid_sc,0.138,0.041,0.168,0.001,1100.0
+CellAge_drivers,TMS_brain_myeloid_sc,0.038,-0.027,0.125,0.002,145.0
+GenAge_mouse,TMS_brain_myeloid_sc,0.113,0.011,0.172,0.014,135.0
+deMagalhaes_meta,TMS_brain_myeloid_sc,0.18,0.078,0.188,0.0,284.0
+MACA_kidney_top200,TMS_brain_myeloid_sc,0.232,0.125,0.211,0.018,341.0
+A_axis_v3 (ours),MACA_bulk_Bone,0.084,,,,996.0
+A_axis_v3 (ours),MACA_bulk_Brain,-0.205,,,,996.0
+A_axis_v3 (ours),MACA_bulk_Brown_Fat,-0.17,,,,996.0
+A_axis_v3 (ours),MACA_bulk_Gonadal_Fat,-0.816,,,,996.0
+A_axis_v3 (ours),MACA_bulk_Heart,-0.153,,,,996.0
+A_axis_v3 (ours),MACA_bulk_Kidney,-0.315,,,,996.0
+A_axis_v3 (ours),MACA_bulk_Limb_Muscle,0.306,,,,996.0
+A_axis_v3 (ours),MACA_bulk_Liver,-0.111,,,,996.0
+A_axis_v3 (ours),MACA_bulk_Lung,-0.519,,,,996.0
+A_axis_v3 (ours),MACA_bulk_Marrow,-0.527,,,,996.0
+A_axis_v3 (ours),MACA_bulk_Mesenteric_Fat,-0.667,,,,996.0
+A_axis_v3 (ours),MACA_bulk_Pancreas,-0.13,,,,996.0
+A_axis_v3 (ours),MACA_bulk_Skin,0.323,,,,996.0
+A_axis_v3 (ours),MACA_bulk_Small_Intestine,-0.129,,,,996.0
+A_axis_v3 (ours),MACA_bulk_Spleen,-0.155,,,,996.0
+A_axis_v3 (ours),MACA_bulk_Subcutaneous_Fat,0.505,,,,996.0
+A_axis_v3 (ours),MACA_bulk_White_Blood_Cells,0.345,,,,996.0
+SenMayo,MACA_bulk_Bone,-0.089,,,,117.0
+SenMayo,MACA_bulk_Brain,0.185,,,,117.0
+SenMayo,MACA_bulk_Brown_Fat,0.163,,,,117.0
+SenMayo,MACA_bulk_Gonadal_Fat,0.604,,,,117.0
+SenMayo,MACA_bulk_Heart,0.291,,,,117.0
+SenMayo,MACA_bulk_Kidney,0.396,,,,117.0
+SenMayo,MACA_bulk_Limb_Muscle,-0.343,,,,117.0
+SenMayo,MACA_bulk_Liver,0.439,,,,117.0
+SenMayo,MACA_bulk_Lung,0.194,,,,117.0
+SenMayo,MACA_bulk_Marrow,0.296,,,,117.0
+SenMayo,MACA_bulk_Mesenteric_Fat,0.19,,,,117.0
+SenMayo,MACA_bulk_Pancreas,-0.083,,,,117.0
+SenMayo,MACA_bulk_Skin,0.08,,,,117.0
+SenMayo,MACA_bulk_Small_Intestine,0.22,,,,117.0
+SenMayo,MACA_bulk_Spleen,0.086,,,,117.0
+SenMayo,MACA_bulk_Subcutaneous_Fat,0.018,,,,117.0
+SenMayo,MACA_bulk_White_Blood_Cells,0.264,,,,117.0
+MA_RAT_AGING,MACA_bulk_Bone,0.149,,,,254.0
+MA_RAT_AGING,MACA_bulk_Brain,0.629,,,,254.0
+MA_RAT_AGING,MACA_bulk_Brown_Fat,0.451,,,,254.0
+MA_RAT_AGING,MACA_bulk_Gonadal_Fat,0.718,,,,254.0
+MA_RAT_AGING,MACA_bulk_Heart,0.459,,,,254.0
+MA_RAT_AGING,MACA_bulk_Kidney,0.806,,,,254.0
+MA_RAT_AGING,MACA_bulk_Limb_Muscle,0.526,,,,254.0
+MA_RAT_AGING,MACA_bulk_Liver,0.48,,,,254.0
+MA_RAT_AGING,MACA_bulk_Lung,0.646,,,,254.0
+MA_RAT_AGING,MACA_bulk_Marrow,0.009,,,,254.0
+MA_RAT_AGING,MACA_bulk_Mesenteric_Fat,0.603,,,,254.0
+MA_RAT_AGING,MACA_bulk_Pancreas,0.335,,,,254.0
+MA_RAT_AGING,MACA_bulk_Skin,0.013,,,,254.0
+MA_RAT_AGING,MACA_bulk_Small_Intestine,0.015,,,,254.0
+MA_RAT_AGING,MACA_bulk_Spleen,0.221,,,,254.0
+MA_RAT_AGING,MACA_bulk_Subcutaneous_Fat,0.17,,,,254.0
+MA_RAT_AGING,MACA_bulk_White_Blood_Cells,0.126,,,,254.0
+FRIDMAN_SENESCENCE,MACA_bulk_Bone,-0.154,,,,71.0
+FRIDMAN_SENESCENCE,MACA_bulk_Brain,-0.051,,,,71.0
+FRIDMAN_SENESCENCE,MACA_bulk_Brown_Fat,-0.167,,,,71.0
+FRIDMAN_SENESCENCE,MACA_bulk_Gonadal_Fat,0.139,,,,71.0
+FRIDMAN_SENESCENCE,MACA_bulk_Heart,-0.036,,,,71.0
+FRIDMAN_SENESCENCE,MACA_bulk_Kidney,0.036,,,,71.0
+FRIDMAN_SENESCENCE,MACA_bulk_Limb_Muscle,-0.543,,,,71.0
+FRIDMAN_SENESCENCE,MACA_bulk_Liver,0.267,,,,71.0
+FRIDMAN_SENESCENCE,MACA_bulk_Lung,-0.088,,,,71.0
+FRIDMAN_SENESCENCE,MACA_bulk_Marrow,0.182,,,,71.0
+FRIDMAN_SENESCENCE,MACA_bulk_Mesenteric_Fat,-0.268,,,,71.0
+FRIDMAN_SENESCENCE,MACA_bulk_Pancreas,-0.255,,,,71.0
+FRIDMAN_SENESCENCE,MACA_bulk_Skin,0.152,,,,71.0
+FRIDMAN_SENESCENCE,MACA_bulk_Small_Intestine,0.131,,,,71.0
+FRIDMAN_SENESCENCE,MACA_bulk_Spleen,-0.159,,,,71.0
+FRIDMAN_SENESCENCE,MACA_bulk_Subcutaneous_Fat,-0.131,,,,71.0
+FRIDMAN_SENESCENCE,MACA_bulk_White_Blood_Cells,0.296,,,,71.0
+CellAge_senescence,MACA_bulk_Bone,0.303,,,,1179.0
+CellAge_senescence,MACA_bulk_Brain,0.135,,,,1179.0
+CellAge_senescence,MACA_bulk_Brown_Fat,0.265,,,,1179.0
+CellAge_senescence,MACA_bulk_Gonadal_Fat,0.318,,,,1179.0
+CellAge_senescence,MACA_bulk_Heart,0.171,,,,1179.0
+CellAge_senescence,MACA_bulk_Kidney,0.256,,,,1179.0
+CellAge_senescence,MACA_bulk_Limb_Muscle,-0.006,,,,1179.0
+CellAge_senescence,MACA_bulk_Liver,0.144,,,,1179.0
+CellAge_senescence,MACA_bulk_Lung,-0.252,,,,1179.0
+CellAge_senescence,MACA_bulk_Marrow,0.007,,,,1179.0
+CellAge_senescence,MACA_bulk_Mesenteric_Fat,-0.122,,,,1179.0
+CellAge_senescence,MACA_bulk_Pancreas,0.075,,,,1179.0
+CellAge_senescence,MACA_bulk_Skin,-0.318,,,,1179.0
+CellAge_senescence,MACA_bulk_Small_Intestine,0.003,,,,1179.0
+CellAge_senescence,MACA_bulk_Spleen,0.416,,,,1179.0
+CellAge_senescence,MACA_bulk_Subcutaneous_Fat,0.491,,,,1179.0
+CellAge_senescence,MACA_bulk_White_Blood_Cells,0.26,,,,1179.0
+CellAge_drivers,MACA_bulk_Bone,-0.15,,,,146.0
+CellAge_drivers,MACA_bulk_Brain,-0.002,,,,146.0
+CellAge_drivers,MACA_bulk_Brown_Fat,-0.298,,,,146.0
+CellAge_drivers,MACA_bulk_Gonadal_Fat,-0.027,,,,146.0
+CellAge_drivers,MACA_bulk_Heart,-0.014,,,,146.0
+CellAge_drivers,MACA_bulk_Kidney,0.002,,,,146.0
+CellAge_drivers,MACA_bulk_Limb_Muscle,-0.308,,,,146.0
+CellAge_drivers,MACA_bulk_Liver,0.187,,,,146.0
+CellAge_drivers,MACA_bulk_Lung,-0.026,,,,146.0
+CellAge_drivers,MACA_bulk_Marrow,0.155,,,,146.0
+CellAge_drivers,MACA_bulk_Mesenteric_Fat,-0.262,,,,146.0
+CellAge_drivers,MACA_bulk_Pancreas,-0.155,,,,146.0
+CellAge_drivers,MACA_bulk_Skin,0.23,,,,146.0
+CellAge_drivers,MACA_bulk_Small_Intestine,0.11,,,,146.0
+CellAge_drivers,MACA_bulk_Spleen,-0.162,,,,146.0
+CellAge_drivers,MACA_bulk_Subcutaneous_Fat,-0.193,,,,146.0
+CellAge_drivers,MACA_bulk_White_Blood_Cells,0.189,,,,146.0
+GenAge_mouse,MACA_bulk_Bone,-0.171,,,,134.0
+GenAge_mouse,MACA_bulk_Brain,-0.11,,,,134.0
+GenAge_mouse,MACA_bulk_Brown_Fat,-0.363,,,,134.0
+GenAge_mouse,MACA_bulk_Gonadal_Fat,0.007,,,,134.0
+GenAge_mouse,MACA_bulk_Heart,-0.033,,,,134.0
+GenAge_mouse,MACA_bulk_Kidney,-0.033,,,,134.0
+GenAge_mouse,MACA_bulk_Limb_Muscle,-0.35,,,,134.0
+GenAge_mouse,MACA_bulk_Liver,0.196,,,,134.0
+GenAge_mouse,MACA_bulk_Lung,0.035,,,,134.0
+GenAge_mouse,MACA_bulk_Marrow,0.152,,,,134.0
+GenAge_mouse,MACA_bulk_Mesenteric_Fat,-0.304,,,,134.0
+GenAge_mouse,MACA_bulk_Pancreas,-0.191,,,,134.0
+GenAge_mouse,MACA_bulk_Skin,0.202,,,,134.0
+GenAge_mouse,MACA_bulk_Small_Intestine,0.133,,,,134.0
+GenAge_mouse,MACA_bulk_Spleen,-0.207,,,,134.0
+GenAge_mouse,MACA_bulk_Subcutaneous_Fat,-0.214,,,,134.0
+GenAge_mouse,MACA_bulk_White_Blood_Cells,0.178,,,,134.0
+deMagalhaes_meta,MACA_bulk_Bone,0.128,,,,275.0
+deMagalhaes_meta,MACA_bulk_Brain,0.875,,,,275.0
+deMagalhaes_meta,MACA_bulk_Brown_Fat,0.37,,,,275.0
+deMagalhaes_meta,MACA_bulk_Gonadal_Fat,0.575,,,,275.0
+deMagalhaes_meta,MACA_bulk_Heart,0.487,,,,275.0
+deMagalhaes_meta,MACA_bulk_Kidney,0.576,,,,275.0
+deMagalhaes_meta,MACA_bulk_Limb_Muscle,0.118,,,,275.0
+deMagalhaes_meta,MACA_bulk_Liver,0.504,,,,275.0
+deMagalhaes_meta,MACA_bulk_Lung,0.649,,,,275.0
+deMagalhaes_meta,MACA_bulk_Marrow,0.338,,,,275.0
+deMagalhaes_meta,MACA_bulk_Mesenteric_Fat,0.612,,,,275.0
+deMagalhaes_meta,MACA_bulk_Pancreas,0.032,,,,275.0
+deMagalhaes_meta,MACA_bulk_Skin,0.241,,,,275.0
+deMagalhaes_meta,MACA_bulk_Small_Intestine,0.336,,,,275.0
+deMagalhaes_meta,MACA_bulk_Spleen,0.615,,,,275.0
+deMagalhaes_meta,MACA_bulk_Subcutaneous_Fat,0.412,,,,275.0
+deMagalhaes_meta,MACA_bulk_White_Blood_Cells,0.655,,,,275.0
+MACA_kidney_top200,MACA_bulk_Bone,0.135,,,,400.0
+MACA_kidney_top200,MACA_bulk_Brain,0.832,,,,400.0
+MACA_kidney_top200,MACA_bulk_Brown_Fat,0.715,,,,400.0
+MACA_kidney_top200,MACA_bulk_Gonadal_Fat,0.778,,,,400.0
+MACA_kidney_top200,MACA_bulk_Heart,0.557,,,,400.0
+MACA_kidney_top200,MACA_bulk_Kidney,0.943,,,,400.0
+MACA_kidney_top200,MACA_bulk_Limb_Muscle,0.211,,,,400.0
+MACA_kidney_top200,MACA_bulk_Liver,0.66,,,,400.0
+MACA_kidney_top200,MACA_bulk_Lung,0.733,,,,400.0
+MACA_kidney_top200,MACA_bulk_Marrow,0.216,,,,400.0
+MACA_kidney_top200,MACA_bulk_Mesenteric_Fat,0.691,,,,400.0
+MACA_kidney_top200,MACA_bulk_Pancreas,0.387,,,,400.0
+MACA_kidney_top200,MACA_bulk_Skin,0.037,,,,400.0
+MACA_kidney_top200,MACA_bulk_Small_Intestine,0.529,,,,400.0
+MACA_kidney_top200,MACA_bulk_Spleen,0.247,,,,400.0
+MACA_kidney_top200,MACA_bulk_Subcutaneous_Fat,-0.277,,,,400.0
+MACA_kidney_top200,MACA_bulk_White_Blood_Cells,0.221,,,,400.0
+elastic_net_all_genes (supervised),TMS_kidney_sc,0.668,0.668,,0.306,

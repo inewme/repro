@@ -1,0 +1,94 @@
+P5 公共独立验证队列检索（task123，GEO E-utilities）
+检索 queries 4 组；去重候选 GSE 102 个（已排除 repro 已用 accession 26 个）
+初步同时含 young/old/treat/OSK 关键词：9 个
+
+== 初步候选（prelim_eligible=True，按 keyword_score） ==
+accession                                                                                                          title                                              taxon  n_samples  keyword_score
+GSE246954 Multi-omics characterization of partial chemical reprogramming reveals evidence of cell rejuvenation [RNA-seq]                                       Mus musculus         24             15
+GSE247179   Multi-omics characterization of partial chemical reprogramming reveals evidence of cell rejuvenation [Array] Macaca mulatta; Rattus; Homo sapiens; Mus musculus         36             15
+GSE176206         Partial reprogramming restores youthful gene expression through transient suppression of cell identity                                       Mus musculus         18             12
+GSE288574               Convergence of aging- and rejuvenation-related epigenetic alterations on PRC2 targets [ChIP-Seq]                                       Mus musculus         17              9
+GSE190665                                                                       In vivo partial reprogramming in 4F mice      Homo sapiens; Mus musculus; Rattus norvegicus        168              9
+GSE231658                   Convergence of aging- and rejuvenation-related epigenetic alterations on PRC2 targets [WGBS]                                       Mus musculus         22              9
+GSE325735                                   Transcriptomic reprogramming screen identifies SRSF1 as a regulator of aging                         Mus musculus; Homo sapiens        839              8
+GSE326022                            Transcriptomic reprogramming screen identifies SRSF1 as a regulator of aging - EPIC                         Homo sapiens; Mus musculus         30              8
+ GSE85365                    Recovery of genomic stability by ZSCAN10 in induced pluripotent stem cells from aged donors                                       Mus musculus         14              7
+
+== 其余高关键词分候选（top 25，含摘要前 300 字） ==
+- GSE246954 | score=15 | young=True old=True treat=True osk=True
+  title: Multi-omics characterization of partial chemical reprogramming reveals evidence of cell rejuvenation [RNA-seq]
+  summary: Partial reprogramming by cyclic short-term expression of Yamanaka factors holds promise for shifting cells to younger states and consequently delaying the onset of many diseases of aging. However, the delivery of transgenes and potential risk of teratoma formation present challenges forin vivoapplic
+- GSE247179 | score=15 | young=True old=True treat=True osk=True
+  title: Multi-omics characterization of partial chemical reprogramming reveals evidence of cell rejuvenation [Array]
+  summary: Partial reprogramming by cyclic short-term expression of Yamanaka factors holds promise for shifting cells to younger states and consequently delaying the onset of many diseases of aging. However, the delivery of transgenes and potential risk of teratoma formation present challenges for in vivo appl
+- GSE176206 | score=12 | young=True old=True treat=True osk=True
+  title: Partial reprogramming restores youthful gene expression through transient suppression of cell identity
+  summary: Transient induction of pluripotent reprogramming factors has been reported to reverse some features of aging in mammalian cells and tissues. However, the impact of transient reprogramming on somatic cell identity programs and the necessity of individual pluripotency factors remain unknown. Here, we 
+- GSE288574 | score=9 | young=True old=True treat=True osk=True
+  title: Convergence of aging- and rejuvenation-related epigenetic alterations on PRC2 targets [ChIP-Seq]
+  summary: Rejuvenation of tissues in physiologically aging mice can be accomplished by long-term partial reprogramming via expression of reprogramming factors (Oct4, Sox2, Klf4 and c-Myc). To investigate the epigenetic determinants of partial reprogramming-mediated rejuvenation, we used whole genome bisulfite
+- GSE190665 | score=9 | young=True old=True treat=True osk=True
+  title: In vivo partial reprogramming in 4F mice
+  summary: Partial reprogramming by expression of reprogramming factors (Oct4, Sox2, Klf4 and cMyc) for short periods of time restores a youthful epigenetic signature to aging cells and extends the lifespan of a premature aging mouse model. However, the effects of longer-term partial reprogramming in physiolog
+- GSE231658 | score=9 | young=True old=True treat=True osk=True
+  title: Convergence of aging- and rejuvenation-related epigenetic alterations on PRC2 targets [WGBS]
+  summary: Rejuvenation of tissues in physiologically aging mice can be accomplished by long-term partial reprogramming via expression of reprogramming factors (Oct4, Sox2, Klf4 and c-Myc). To investigate the epigenetic determinants of partial reprogramming-mediated rejuvenation, we used whole genome bisulfite
+- GSE325735 | score=8 | young=True old=True treat=True osk=True
+  title: Transcriptomic reprogramming screen identifies SRSF1 as a regulator of aging
+  summary: Aging is characterized by progressive functional decline accompanied by distinct transcriptomic and epigenetic alterations. Although partial reprogramming via Yamanaka factors can reverse these signatures and improve cell function, toxicity and efficacy concerns limit their in vivo application, nece
+- GSE326022 | score=8 | young=True old=True treat=True osk=True
+  title: Transcriptomic reprogramming screen identifies SRSF1 as a regulator of aging - EPIC
+  summary: Aging is characterized by progressive functional decline accompanied by distinct transcriptomic and epigenetic alterations. Although partial reprogramming via Yamanaka factors can reverse these signatures and improve cell function, toxicity and efficacy concerns limit their in vivo application, nece
+- GSE85365 | score=7 | young=True old=True treat=True osk=True
+  title: Recovery of genomic stability by ZSCAN10 in induced pluripotent stem cells from aged donors
+  summary: Induced pluripotent stem cells (iPSC), which are generated from a patient’s own cells and used to produce transplantable tissues, may particularly benefit older patients who are more likely to suffer from degenerative diseases. However, iPSC generated from aged donors (A-iPSC) exhibit higher genomic
+- GSE142439 | score=9 | young=False old=True treat=True osk=True
+  title: Transient non-integrative nuclear reprogramming promotes multifaceted reversal of aging in human cells
+  summary: Transient reprogramming, mediated by transient expression of mRNAs, promotes a rapid reversal of both cellular aging and of epigenetic clock in human fibroblasts and endothelial cells.  Transient on-integrative reprogramming protocol optimized based on a cocktail of mRNAs expressing OCT4, SOX2, KLF4
+- GSE338065 | score=9 | young=False old=True treat=True osk=True
+  title: Visualizing the Epigenetic Landscape of Aging and Cellular Reprogramming: Optimized ATAC-see for cells and tissues
+  summary: Spatial chromatin organization dictates cellular function and resilience, yet scalable imaging methods to quantify chromatin states in situ across aging and interventions are lacking. While ATAC-see can visualize accessible chromatin, its broader application is hindered by protocol variability, low 
+- GSE300625 | score=9 | young=True old=True treat=False osk=False
+  title: In vivo chemical reprogramming is associated with a toxic accumulation of lipid droplets hindering rejuvenation
+  summary: Partial reprogramming has emerged as a promising strategy to reset the epigenetic landscape of aged cells towards more youthful profiles. Recent advancements have included the development of chemical reprogramming cocktails that can lower the epigenetic and transcriptomic age of cells and upregulate
+- GSE197437 | score=9 | young=True old=True treat=False osk=True
+  title: Partial pluripotent reprogramming in C2C12 myoblasts
+  summary: Partial pluripotent reprogramming has been reported to reverse some features of aging in mammalian cells and tissues. However, the impact of partial reprogramming on somatic cell identity programs and the necessity of individual pluripotency factors remain unknown. Here, we mapped trajectories of pa
+- GSE28688 | score=8 | young=False old=False treat=True osk=True
+  title: Molecular insights into induced pluripotency mediated by the OCT4, SOX2, KLF and c-MYC gene regulatory network
+  summary: Human somatic fibroblasts can be reprogrammed to induced pluripotent stem (iPS) cells by exogenic expression of the Yamanaka factors (OCT4, SOX2, KLF4 and MYC) after about 1 month. To gain some insight into the early processes operative in fibroblast reprogramming, we profiled genome-wide transcript
+- GSE299018 | score=8 | young=False old=True treat=True osk=True
+  title: Yamanaka factors-induced rejuvenation and immortalization of SIX2-positive renal progenitor cells from urine obtained from a male of African origin
+  summary: Recent demographic studies indicate that renal diseases are the leading cause of mortality globally. In the United States alone, approximately 37 million individuals are unaware that they suffer from chronic kidney disease (CKD). Podocytes, a primary cell type in the kidneys, play critical roles in 
+- GSE297984 | score=8 | young=False old=True treat=True osk=False
+  title: Chemical reprogramming ameliorates cellular hallmarks of aging and extends lifespan
+  summary: The dedifferentiation of somatic cells into a pluripotent state by cellular reprogramming coincides with a reversal of age-associated molecular hallmarks. Although transcription factor induced cellular reprogramming has been shown to ameliorate these aging phenotypes in human cells and extend health
+- GSE231853 | score=8 | young=False old=True treat=False osk=True
+  title: Initiation Phase Cellular Reprogramming Rejuvenates DNA Damage Repair Defect In The Ercc1 Accelerated Aging Mouse Model
+  summary: Unlike aging somatic cells, which exhibit a decline in molecular fidelity and eventually reach a state of replicative senescence, pluripotent stem cells can indefinitely replenish themselves while retaining full homeostatic capacity. The conferment of beneficial -pluripotency related traits via in v
+- GSE297233 | score=8 | young=False old=True treat=True osk=True
+  title: Prevalent mesenchymal drift in aging and disease is reversed by partial reprogramming [RNA-seq]
+  summary: The loss of cellular and tissue identity is a hallmark of aging and numerous diseases, but the underlying mechanisms are not well understood. Our analysis of gene expression data from over 40 human tissues and 20 diseases reveals a pervasive upregulation of mesenchymal genes across multiple cell typ
+- GSE297234 | score=8 | young=False old=True treat=True osk=True
+  title: Prevalent mesenchymal drift in aging and disease is reversed by partial reprogramming [scRNA-seq]
+  summary: The loss of cellular and tissue identity is a hallmark of aging and numerous diseases, but the underlying mechanisms are not well understood. Our analysis of gene expression data from over 40 human tissues and 20 diseases reveals a pervasive upregulation of mesenchymal genes across multiple cell typ
+- GSE333770 | score=8 | young=False old=True treat=True osk=True
+  title: A circRNA platform for safe partial reprogramming and rejuvenation of mesenchymal stem cells without pluripotent conversion
+  summary: Mesenchymal stem cells (MSCs) are widely used in cell therapies; however, replicative senescence during in vitro expansion limits their potency and consistency. Partial reprogramming has emerged as a promising strategy to rejuvenate aged cells, yet concerns regarding unintended pluripotent conversio
+- GSE252045 | score=7 | young=True old=True treat=False osk=True
+  title: Development of an Epigenetic Clock Resistant to Changes in Immune Composition
+  summary: Epigenetic clocks are age predictors that use machine-learning models trained on DNA CpG methylation values to predict chronological or biological age. Increases in predicted epigenetic age relative to chronological age (epigenetic age acceleration) are connected to aging-associated pathologies, and
+- GSE304042 | score=7 | young=False old=True treat=True osk=True
+  title: Decoupling oxidative resilience from reprogramming to rejuvenate the RPE and restore vision [GSTA4_RNA-seq_5]
+  summary: OCT4, SOX2, and KLF4 (OSK) Yamanaka factors can reverse age-related epigenetic changes, yet alternate mechanisms by which they promote tissue resilience remain poorly understood. Oxidative stress contributes to retinal pigmented epithelium (RPE) degeneration in age-related macular degeneration. Here
+- GSE304037 | score=7 | young=False old=True treat=True osk=True
+  title: Decoupling oxidative resilience from reprogramming to rejuvenate the RPE and restore vision [GSTA4_ATAC-seq_1]
+  summary: OCT4, SOX2, and KLF4 (OSK) Yamanaka factors can reverse age-related epigenetic changes, yet alternate mechanisms by which they promote tissue resilience remain poorly understood. Oxidative stress contributes to retinal pigmented epithelium (RPE) degeneration in age-related macular degeneration. Here
+- GSE304041 | score=7 | young=False old=True treat=True osk=True
+  title: Decoupling oxidative resilience from reprogramming to rejuvenate the RPE and restore vision [GSTA4_RNA-seq_4]
+  summary: OCT4, SOX2, and KLF4 (OSK) Yamanaka factors can reverse age-related epigenetic changes, yet alternate mechanisms by which they promote tissue resilience remain poorly understood. Oxidative stress contributes to retinal pigmented epithelium (RPE) degeneration in age-related macular degeneration. Here
+- GSE304038 | score=7 | young=False old=True treat=True osk=True
+  title: Decoupling oxidative resilience from reprogramming to rejuvenate the RPE and restore vision [GSTA4_RNA-seq_1]
+  summary: OCT4, SOX2, and KLF4 (OSK) Yamanaka factors can reverse age-related epigenetic changes, yet alternate mechanisms by which they promote tissue resilience remain poorly understood. Oxidative stress contributes to retinal pigmented epithelium (RPE) degeneration in age-related macular degeneration. Here
+
+注意：关键词初筛只用于缩小人工审计范围，不等于合格；需逐条核对同一队列是否有年轻/性成熟参照 + 老年对照 + 干预臂 + 可用表达/多组学数据。

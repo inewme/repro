@@ -1,0 +1,10 @@
+dataset,tissue,test,genes_overlap,n_ctrl,n_osk,ctrl_mean,osk_mean,delta_osk_minus_ctrl,toward_young,p_welch,p_mwu
+IMR90,fibroblast,MHC2_axis_aging_trend_GFP,11/15,8,0,0.089,,,False,0.00092,
+IMR90,fibroblast,MHC2_axis_reversal_D125_OSK_vs_GFP,11/15,2,2,0.972,0.102,-0.869,True,0.14296173250766772,0.3333333333333333
+IMR90,fibroblast,MHC2_axis_D125_OSK_vs_D20_GFP_baseline,11/15,8,2,-0.643,0.102,0.746,False,,
+IMR90,fibroblast,IFN_axis_aging_trend_GFP,12/12,8,0,0.522,,,False,3e-05,
+IMR90,fibroblast,IFN_axis_reversal_D125_OSK_vs_GFP,12/12,2,2,1.832,-0.293,-2.125,True,2.871779717515582e-06,0.3333333333333333
+IMR90,fibroblast,IFN_axis_D125_OSK_vs_D20_GFP_baseline,12/12,8,2,-0.758,-0.293,0.465,False,,
+IMR90,fibroblast,target_axis_homolog_aging_trend_GFP,6/6,8,0,0.101,,,False,0.01086,
+IMR90,fibroblast,target_axis_homolog_reversal_D125_OSK_vs_GFP,6/6,2,2,0.865,0.313,-0.551,True,0.20667418339083757,0.3333333333333333
+IMR90,fibroblast,target_axis_homolog_D125_OSK_vs_D20_GFP_baseline,6/6,8,2,-0.469,0.313,0.782,False,,

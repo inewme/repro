@@ -1,0 +1,4 @@
+endpoint,n_young,n_old,n_treat,delta_treat_old,welch_p_two_sided,R_SM,prereg_category,direction
+A_pan,4,5,4,0.2005,0.424832089371045,-0.279,reset_or_oldward_by_sign,oldward
+A_kid,4,5,4,-0.4916,0.07794033937394276,2.734,secondary,youngward
+Mmat,4,5,4,-0.1024,0.2580657048976238,1.573,secondary,immature

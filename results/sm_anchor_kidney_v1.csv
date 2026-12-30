@@ -1,0 +1,11 @@
+ct,M_3w,M_12w,M_52w,M_92w,slope_dev,slope_plat,plateau_ok,sm_12w,sm_52w,sm_stable,time_window,anchor_pass
+CD_principal,-0.119,-0.107,0.01,-0.159,0.0055,0.0116,False,0.006,-0.011,True,True,False
+DCT,-0.41,-0.473,-0.438,-0.382,-0.0283,0.0035,True,0.027,-0.01,False,True,False
+PT,0.119,-0.046,0.089,0.081,-0.0732,0.0135,True,0.176,0.194,True,True,True
+TAL,-0.474,-0.498,-0.406,-0.4,-0.0109,0.0092,False,0.208,0.214,True,True,False
+endothelial,-0.18,-0.193,-0.085,-0.195,-0.006,0.0108,False,0.001,-0.026,False,True,False
+fibroblast,0.043,-0.146,0.122,,-0.0843,0.0269,True,0.095,0.126,True,True,True
+intercalated,-0.162,-0.321,-0.074,,-0.0704,0.0247,True,-0.016,-0.04,True,True,True
+macrophage,0.078,-0.022,0.118,0.007,-0.0442,0.014,True,-0.022,-0.052,False,True,False
+podocyte,-0.003,-0.311,0.299,,-0.1372,0.061,True,0.018,-0.016,False,True,False
+stroma,-0.139,-0.216,-0.083,-0.16,-0.0341,0.0133,True,0.023,0.008,True,True,True

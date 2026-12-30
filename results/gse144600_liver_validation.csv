@@ -1,0 +1,5 @@
+ct,n_minusDox,n_plusDox,minus_median,plus_median,A_axis_shift_SD,plus_vs_minus_p,identity_cost,identity_cost_line,frame_judgement
+hepatocyte,2439,262,-0.207,-0.091,1.292,2.461269770255892e-68,2.861,own_loss(hepatocyte),identity_break
+immune,227,276,0.001,0.091,1.207,2.1459355626089813e-27,0.85,own_loss(immune),identity_break
+kupffer,292,277,0.106,0.165,0.857,1.2934554522363628e-21,2.106,own_loss(kupffer),identity_break
+lsec_like,200,45,-0.12,-0.036,1.708,5.7363048376439475e-15,2.75,own_loss(lsec_like),identity_break

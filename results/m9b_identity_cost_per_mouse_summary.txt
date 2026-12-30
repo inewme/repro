@@ -1,0 +1,50 @@
+M3' identity cost per-mouse pseudo-bulk 重算：SVZ targeted 队列（GSE224438, Xu et al. Nat Aging 2024）
+执行日期：2026-12-19。脚本：scripts/78_m9b_identity_cost_per_mouse.py；鼠映射复用 task86（scripts/76_m2b_animal_level_svz.py 口径，commit 3fb1b84：作者 Zenodo 12613762 v2 per-cell meta 的 MULTI_classification_rescued，(lane, 16bp BC) 双键，17 只鼠 young 5 / old 6 / OSKM 6）。
+
+== 冻结定义 vs per-mouse 定义（逐项对照声明） ==
+1) 类型集合：11 个 identity-assessed 类型 = results/score_system_v1.csv 全部行（冻结筛选 MIN_CT_N=150 且三条件各>=20 细胞；本脚本复刻筛选并断言集合与冻结一致）。
+2) marker 集合：own = PRIMARY_SCORE[ct]（scripts/17 冻结字典逐字沿用）；prog_gain 仅对非祖细胞类型、对 {score_qNSC, score_aNSC_NPC, score_tac1_tap} 逐个计算；祖细胞类型（qNSC/aNSC_NPC/proliferating）无 prog 分量——逐字沿用。
+3) 聚合统计量：冻结 = 细胞级 mean（oc/rp 细胞池）；per-mouse = 每（鼠×类型）先取细胞 median（>=10 细胞/鼠×类型，与 m2b A 轴重测主口径同阈值；敏感性口径 >=1 同 m2b _sens），再取组内鼠级 median。仅换聚合层。
+4) 分子方向：own_loss = median(oc 鼠) - median(rp 鼠)（冻结 mean_oc - mean_rp，正=own 得分损失）；prog_gain = median(rp 鼠) - median(oc 鼠)（冻结 mean_rp - mean_oc，正=祖细胞得分获得）——方向定义逐字对应。
+5) SD 分母：逐字沿用冻结细胞级 pooled SD（scripts/17：该类型 old_control 细胞 own/prog 得分 std，pandas ddof=1）。口径差异声明：任务稿描述为 'old-young 细胞级 SD'，冻结定义实为 old_control 内细胞级 SD——以冻结定义为准。理由：SD 估计需要细胞级样本量（每组仅 3-6 鼠，聚合层 SD 无法稳定估计）；只换聚合层（median）、分母不动，保证与冻结 cost 逐类型可比。
+6) 阈值与判定：identity_cost = max(own_loss, prog_gain)；<0.5 SD = 身份保留（ID_COST_MAX=0.5，scripts/17 逐字不变）。冻结 safe_window = A_reset_ok 且 cost<0.5；per-mouse 对照仅替换 identity 层，A 层沿用冻结 cell-level A_reset_ok（A 轴动物级重测已在 m2b/task86 完成，其聚合口径为均值，与本脚本 median 口径不同，故不混用）——hybrid 窗口如实标注。
+7) 推断口径：identity cost 为描述性效应量（与冻结一致，不做显著性检验）；每组可用鼠数如实报告，<3 鼠/组的行视为不稳定。
+
+== 冻结复现校验 ==
+- 11 类型 own_loss/prog_gain 的分子、SD、cost 与 score_system_v1.csv 逐一对表通过（tol 5.01e-4）；identity_cost_lineage 与 n_young/n_old/n_reprog 全部一致。
+- 3 条件细胞全部来自 6 条 targeted lanes（GSM7022371-76），与冻结 score_system_v1 的细胞池同源；鼠映射条件一致性断言通过（作者 age_treatment 与冻结 lane 条件 0 冲突）。
+
+== 11 类型对照表（主口径：>= 10 细胞/鼠×类型） ==
+pm 窗 = 冻结 A_reset_ok 且 per-mouse identity cost<0.5（hybrid，见定义第 6 条）；frozen 窗 = 冻结 safe_window（cell-level）。
+
+| 类型 | frozen cost (lineage) | frozen 窗 | pm cost (lineage) | pm 鼠数 oc/rp/yc | pm identity ok | pm 窗 | 对照 | 方向一致(dom) | verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| aNSC_NPC | +0.190 (own_loss(score_aNSC_NPC)) | Y | -0.382 (own_loss(score_aNSC_NPC)) | 1/3/5 | Y | Y | both_in | N(翻转) | 方向翻转 |
+| astrocyte | +0.501 (own_loss(score_astrocyte)) | N | +0.389 (own_loss(score_astrocyte)) | 4/3/5 | Y | Y | frozen_out_pm_in | Y | 移入窗外 |
+| endothelial | +0.112 (own_loss(score_endothelial)) | Y | +0.194 (own_loss(score_endothelial)) | 6/6/5 | Y | Y | both_in | Y | 保持窗内 |
+| ependymal | +0.545 (own_loss(score_ependymal)) | N | +0.561 (prog_gain(score_qNSC)) | 1/5/5 | N | N | both_out | N(翻转) | 方向翻转 |
+| microglia | +0.308 (own_loss(score_microglia)) | Y | +0.217 (prog_gain(score_tac1_tap)) | 6/6/5 | Y | Y | both_in | Y | 保持窗内 |
+| mural | +0.429 (own_loss(score_mural)) | Y | +0.291 (own_loss(score_mural)) | 5/4/5 | Y | Y | both_in | Y | 保持窗内 |
+| neuroblast | +0.208 (prog_gain(score_tac1_tap)) | Y | +0.204 (prog_gain(score_tac1_tap)) | 6/6/5 | Y | Y | both_in | Y | 保持窗内 |
+| neuron | -0.232 (own_loss(score_neuron)) | N | n/a | 0/3/5 | n/a | n/a | not_computable | n/a | 不可分离 |
+| oligodendrocyte | -0.008 (prog_gain(score_tac1_tap)) | Y | +0.120 (prog_gain(score_aNSC_NPC)) | 6/6/5 | Y | Y | both_in | N(翻转) | 方向翻转 |
+| proliferating | -0.027 (own_loss(score_tac1_tap)) | Y | -0.260 (own_loss(score_tac1_tap)) | 5/6/5 | Y | Y | both_in | Y | 保持窗内 |
+| qNSC | +1.053 (own_loss(score_qNSC)) | N | +0.909 (own_loss(score_qNSC)) | 5/5/5 | N | N | both_out | Y | 窗外一致 |
+
+== 汇总（主口径） ==
+- verdict 分布：保持窗内 5/11、移出窗外 0/11、窗外一致 1/11、移入窗外 1/11、方向翻转 3/11、不可分离 1/11。
+- 安全窗对照：冻结窗内 7/11；per-mouse（hybrid，A 层沿用冻结）可判定 10/11、其中窗内 8——冻结窗内 7 类全部保持窗内（0 类移出），astrocyte 移入，neuron 不可判定（所需条件组无 >=10 细胞/鼠的可用鼠）。
+- identity 判据（cost<0.5）层面：per-mouse 与冻结一致 9/10（可判定 10/11）；唯一不一致：astrocyte（冻结 +0.501，差 0.001 SD 未过线；per-mouse +0.389 过线）。
+- 方向翻转类型（frozen 主导分量分子符号与 per-mouse 相反，如实甄别性质）：aNSC_NPC: frozen own_loss(score_aNSC_NPC)=+0.190 → pm own_loss(score_aNSC_NPC)=-0.382（oc/rp 可用鼠 1/3）；ependymal: frozen own_loss(score_ependymal)=+0.545 → pm prog_gain(score_qNSC)=+0.561（oc/rp 可用鼠 1/5）；oligodendrocyte: frozen prog_gain(score_tac1_tap)=-0.008 → pm prog_gain(score_aNSC_NPC)=+0.120（oc/rp 可用鼠 6/6）。2 个的 old_control 仅 1 只可用鼠（组级 median 基于单鼠）、1 个的冻结主导分量本身近零（|cost|<0.1 SD，符号在噪声水平）——这些翻转属不稳定/噪声水平信号，而非稳健的反向证据。
+- 敏感性口径（>=1 细胞/鼠×类型）verdict 分布：保持窗内 6/11、移出窗外 0/11、窗外一致 2/11、移入窗外 1/11、方向翻转 2/11、不可分离 0/11（详见 csv，仅作稳健性参考：1-2 细胞的鼠级 median 噪声很大）。
+
+== 诚实口径（如实） ==
+- 每条件仅 3-6 只鼠（主口径过滤后部分类型更少），鼠级 median 的组级 median 方差远大于细胞级 mean：per-mouse cost 数值波动大是预期行为，5-6 只/组的 SD/分位估计本身不稳定——本分析不因窗内数下降而回退到细胞级结论，也不因窗内数维持而宣称更强的稳健性。
+- >=10 细胞/鼠×类型过滤导致的鼠数损失（old/OSKM 组满分 6 只、young 组满分 5 只）：aNSC_NPC.old_control 1/6 只可用；aNSC_NPC.old_reprogrammed 3/6 只可用；astrocyte.old_control 4/6 只可用；astrocyte.old_reprogrammed 3/6 只可用；ependymal.old_control 1/6 只可用；ependymal.old_reprogrammed 5/6 只可用；mural.old_control 5/6 只可用；mural.old_reprogrammed 4/6 只可用；neuron.old_control 0/6 只可用；neuron.old_reprogrammed 3/6 只可用；proliferating.old_control 5/6 只可用；qNSC.old_control 5/6 只可用；qNSC.old_reprogrammed 5/6 只可用。
+- identity cost 为描述性效应量（与冻结一致，不做显著性检验）；每组 <3 鼠的行仅描述、判 '不可分离' 时如实标注（如 neuron：old_control 在 >=10 细胞/鼠下无可用鼠）。
+- 鼠身份来自作者 MULTI-seq 去多路分解标注（非 GEO 原始元数据）；未匹配细胞（作者 QC 剔除或 hash 不可归属）不进入 per-mouse 层。
+- 本分析只新增结果文件与脚本，不改论文正文与 docs/。
+
+== 建议 Methods 补充句（英文，两句） ==
+To assess whether the identity-cost criterion is robust to animal-level pseudo-bulk aggregation, we recomputed identity cost per mouse: for each of the 11 identity-assessed cell types, marker scores were summarized per mouse as the median over its cells (>=10 cells per mouse x type), group-level numerators used the median across mice (own_loss = median_old - median_reprogrammed; prog_gain = median_reprogrammed - median_old), while the denominators remained the frozen cell-level pooled standard deviations within old_control of each type and the 0.5-SD threshold was unchanged.
+Under this animal-level definition the identity criterion (<0.5 SD) agreed with the cell-level result in 9 of 10 evaluable types: all 7 cell-level in-window types remained in the window and 0 type(s) moved out, astrocyte moved in, neuron was not evaluable under the >=10-cells-per-mouse filter, and the dominant-component direction flipped for 3 type(s) (2 with a single usable old-control mouse, 1 at a near-zero cell-level cost); per-mouse estimates at 5-6 (or fewer) animals per group are themselves unstable.

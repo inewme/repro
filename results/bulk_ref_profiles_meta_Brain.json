@@ -1,0 +1,18 @@
+{
+ "n_cells_qc": 5939,
+ "n_genes": 9834,
+ "K_young": 3,
+ "K_18m": 4,
+ "K_all": 6,
+ "n_young": 2162,
+ "young_anchor_ages": [
+  3.0,
+  6.0
+ ],
+ "platform": "facs",
+ "ages": [
+  3,
+  18,
+  24
+ ]
+}

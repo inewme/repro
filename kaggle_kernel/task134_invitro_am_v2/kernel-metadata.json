@@ -1,0 +1,9 @@
+{
+ "id": "williamhlq/task134-invitro-am-v2",
+ "title": "task134 invitro am v2",
+ "code_file": "invitro_am.py",
+ "language": "python",
+ "kernel_type": "script",
+ "enable_gpu": false,
+ "enable_internet": true
+}

@@ -1,0 +1,16 @@
+dim,corr_age,in_top5
+0,-0.0061,False
+1,0.1378,False
+2,-0.0336,False
+3,-0.2828,True
+4,-0.2799,True
+5,0.138,False
+6,0.1453,False
+7,-0.3625,True
+8,0.0288,False
+9,0.0214,False
+10,-0.3518,True
+11,-0.2099,False
+12,-0.1954,False
+13,0.1317,False
+14,0.5622,True

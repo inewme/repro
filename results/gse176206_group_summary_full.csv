@@ -1,0 +1,9 @@
+dataset,age,condition,n,A_pan_mean,A_kid_mean,Mmat_mean,Mimm_mean
+GSE176206_adipo_sokm.h5ad.gz,Aged,Aged_Tg+,8878,0.064,0.0664,0.1755,-0.1282
+GSE176206_adipo_sokm.h5ad.gz,Aged,Aged_Tg-,7322,-0.0191,-0.0347,-0.0739,0.0744
+GSE176206_adipo_sokm.h5ad.gz,Young,Young_Tg+,8113,-0.0316,0.0572,0.0514,-0.0221
+GSE176206_adipo_sokm.h5ad.gz,Young,Young_Tg-,7689,-0.0223,-0.1041,-0.1866,0.1005
+GSE176206_msc_sokm.h5ad.gz,Aged,NegCtrl,3038,-0.0412,-0.0538,-0.1377,0.1575
+GSE176206_msc_sokm.h5ad.gz,Aged,Tg_Dox,8231,0.0153,0.0073,0.0357,-0.0705
+GSE176206_msc_sokm.h5ad.gz,Young,NegCtrl,2556,-0.0263,-0.0409,-0.1481,0.2119
+GSE176206_msc_sokm.h5ad.gz,Young,Tg_Dox,6836,0.0098,0.0304,0.0736,-0.0643

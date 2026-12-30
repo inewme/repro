@@ -1,0 +1,16 @@
+# 数据集（24GB，不入库；来源见 docs/dataset_inventory.md）
+data/
+
+# 缓存与临时文件
+cs/
+.screenshots/
+scripts/__pycache__/
+__pycache__/
+*.pyc
+.tmp/
+
+# 生信大文件兜底
+*.h5ad
+*.h5
+*.tar
+*.loom

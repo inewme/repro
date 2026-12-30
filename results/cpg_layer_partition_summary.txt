@@ -1,0 +1,87 @@
+P2 CpG 层独立验证：GSE156557 RRBS + GSE231658 皮肤 WGBS（task132）
+==============================================================================
+口径：启动子 = TSS ±2 kb（M1/mm10 GENCODE；A_up/A_dn=pan-organ core，
+M_imm/M_mat=m_axis_gene_corr top500，identity=各组织 canonical markers，
+background=随机 2500 个蛋白编码基因；CpG 与基因重叠的 120 个基因单独标 overlap。
+
+1) GSE156557（单周期 OSKM，胰腺/脾/肝；45 样本：每组每组织 5 只）
+- 启动子 CpG 覆盖过滤后：
+  tissue  n_cpg  n_dmp  n_reset  median_R_dmp
+pancreas   6872      0        0           NaN
+  spleen   4876      1        0         0.301
+   liver   1308      0        0           NaN
+- 样本级全局启动子年龄轴（young≈0, old≈1）：
+  liver: young=0.000 old=1.000 oskm=0.542 R=0.458
+  pancreas: young=0.000 old=1.000 oskm=0.575 R=0.425
+  spleen: young=-0.000 old=1.000 oskm=0.574 R=0.426
+- 分类样本级结果（treat vs old，Welch 双侧）：
+  tissue          category  n_cpg  sample_old_minus_young  sample_treat_minus_old  sample_R  p_sample_age  p_sample_treat
+pancreas              A_dn    283                  0.0047                 -0.0005     0.106      0.481300        0.943498
+pancreas              A_up    373                  0.0054                 -0.0036     0.675      0.504895        0.698710
+pancreas             M_imm    729                 -0.0061                  0.0034     0.562      0.274813        0.573208
+pancreas             M_mat    897                 -0.0047                  0.0040     0.850      0.416540        0.542523
+pancreas        background   4238                 -0.0031                  0.0021     0.675      0.505357        0.730305
+pancreas    identity_liver     47                 -0.0017                  0.0072     4.149      0.720623        0.455524
+pancreas identity_pancreas     16                 -0.0099                  0.0175     1.772      0.665009        0.404445
+pancreas     identity_skin    103                 -0.0165                  0.0096     0.579      0.041049        0.224998
+pancreas   identity_spleen     33                  0.0017                  0.0105    -6.200      0.881440        0.460311
+pancreas           overlap    153                 -0.0084                  0.0058     0.696      0.143859        0.294829
+  spleen              A_dn    250                 -0.0212                  0.0019     0.092      0.063498        0.858512
+  spleen              A_up    276                 -0.0276                  0.0051     0.183      0.028853        0.676673
+  spleen             M_imm    539                 -0.0132                 -0.0019    -0.144      0.166779        0.841931
+  spleen             M_mat    625                 -0.0177                  0.0020     0.116      0.105813        0.842952
+  spleen        background   2946                 -0.0179                 -0.0018    -0.099      0.058991        0.851260
+  spleen    identity_liver     35                 -0.0114                  0.0046     0.405      0.443954        0.710609
+  spleen identity_pancreas     14                 -0.0098                 -0.0064    -0.649      0.688023        0.748053
+  spleen     identity_skin     66                 -0.0042                 -0.0071    -1.689      0.769817        0.585841
+  spleen   identity_spleen     27                 -0.0225                  0.0006     0.028      0.072171        0.962834
+  spleen           overlap     98                 -0.0151                 -0.0032    -0.213      0.127836        0.779276
+   liver              A_dn     70                  0.0090                 -0.0099     1.100      0.432387        0.414239
+   liver              A_up    101                  0.0038                 -0.0139     3.671      0.634657        0.105739
+   liver             M_imm    115                  0.0014                 -0.0108     7.626      0.781098        0.010905
+   liver             M_mat    167                  0.0117                 -0.0142     1.210      0.075341        0.087829
+   liver        background    778                  0.0073                 -0.0057     0.784      0.061648        0.135286
+   liver    identity_liver     18                  0.0100                 -0.0161     1.616      0.500804        0.329342
+   liver identity_pancreas      9                 -0.0012                 -0.0191   -15.423      0.961189        0.437241
+   liver     identity_skin     20                  0.0016                  0.0042    -2.625      0.904205        0.691030
+   liver   identity_spleen      6                 -0.0123                 -0.0001    -0.011      0.511336        0.994693
+   liver           overlap     24                  0.0013                 -0.0070     5.465      0.927660        0.375941
+- 判读：逐 CpG 年龄 DMP（q<0.05 且 |Δβ|≥0.1）在 3 个组织合计仅 1 个
+  （脾 A_up 1 个，胰腺 0、肝 0）；启动子区 RRBS 覆盖稀疏、效应量小。
+  样本级全局启动子年龄轴有部分回落（R≈0.4–0.5），但 A_up/A_dn 与
+  M_imm/M_mat/background 的 R 无一致 A 特异性；组织间方向也不一致
+  （胰腺 A_up 0.68 vs A_dn 0.11；脾 A_up 0.18 vs M_imm −0.14；肝多数 R>1 但
+  age gap 极小、p_treat 多不显著）。不支持 CpG 层 A 特异性分离。
+
+2) GSE231658（皮肤 WGBS bigWig MML；young 3m n=3 / old 22m n=4 /
+   old + 7 个月循环 4F 15→22m n=5；12 样本，3757 个启动子）
+- 启动子级年龄漂移（q<0.05 且 |Δ|≥0.03）：
+ n_promoter  n_drift  n_reset  median_R_drift
+       3757        0        0             NaN
+- 样本级全局启动子年龄轴：
+  skin: young=0.000 old=1.000 dox=0.419 R=0.581
+- 分类样本级结果（dox vs old，Welch 双侧）：
+         category  n_promoter  sample_old_minus_young  sample_treat_minus_old  sample_R  p_sample_age  p_sample_treat
+             A_dn         143                 -0.0142                  0.0070     0.490      0.035931        0.163572
+             A_up         265                 -0.0178                  0.0114     0.640      0.038219        0.114431
+            M_imm         404                 -0.0188                  0.0142     0.753      0.035895        0.076074
+            M_mat         440                 -0.0121                  0.0104     0.861      0.044740        0.064836
+       background        2274                 -0.0164                  0.0118     0.721      0.024482        0.059443
+   identity_liver          33                 -0.0182                  0.0126     0.691      0.023662        0.033188
+identity_pancreas          18                 -0.0249                  0.0199     0.799      0.168738        0.075174
+    identity_skin          45                 -0.0005                  0.0058    11.174      0.934626        0.171366
+  identity_spleen          22                 -0.0146                  0.0145     0.989      0.083267        0.037434
+          overlap         113                 -0.0126                  0.0099     0.790      0.118205        0.189671
+- 判读：全局启动子甲基化存在年龄差（old 相对 young 低甲基化，
+  mean_d_old −0.012 ~ −0.025），4F 处理使启动子甲基化整体回升
+  （R_global=0.581）；但回升并非 A 特异性：A_up R=0.64、A_dn R=0.49，
+  而 M_imm R=0.75、M_mat R=0.86、background R=0.72，M/identity 至少同样
+  甚至更强；p_treat 均未达到 0.05（A_up 0.114、M_imm 0.076、M_mat 0.065）。
+  启动子级无单点年龄漂移（0/3757），identity_skin 的 R=11.2 是 age gap≈0
+  的噪声放大，不能解读为强复位。
+
+总判读（如实）：两个独立 CpG 队列均只看到“全局启动子甲基化部分回升”，
+未看到 A 启动子优先于 M/identity 启动子的选择性回拨；因此仍不能宣称
+存在 CpG 层“A-可动 / M-冻结”安全子空间。GSE231658 为循环长期 4F、
+bigWig MML 启动子均值（非逐 CpG DMP），GSE156557 为 RRBS 稀疏覆盖；
+两者均为探索性，不能替代前瞻实验的 CpG 层验证。

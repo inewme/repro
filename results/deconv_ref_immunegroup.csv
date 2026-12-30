@@ -1,0 +1,29 @@
+column,source,ctype,immune
+Liver|Kupffer cell,Liver,Kupffer cell,True
+Liver|NK cell,Liver,NK cell,True
+Liver|endothelial cell of hepatic sinusoid,Liver,endothelial cell of hepatic sinusoid,False
+Liver|hepatocyte,Liver,hepatocyte,False
+Lung|alveolar macrophage,Lung,alveolar macrophage,True
+Lung|bronchial smooth muscle cell,Lung,bronchial smooth muscle cell,False
+Lung|classical monocyte,Lung,classical monocyte,True
+Lung|non-classical monocyte,Lung,non-classical monocyte,True
+Muscle|B cell,Muscle,B cell,True
+Muscle|T cell,Muscle,T cell,True
+Muscle|endothelial cell,Muscle,endothelial cell,False
+Muscle|macrophage,Muscle,macrophage,True
+Muscle|mesenchymal stem cell,Muscle,mesenchymal stem cell,False
+Muscle|skeletal muscle satellite cell,Muscle,skeletal muscle satellite cell,False
+Muscle|smooth muscle cell,Muscle,smooth muscle cell,False
+Kidney|epithelial cell of proximal tubule,Kidney,epithelial cell of proximal tubule,False
+Kidney|fenestrated cell,Kidney,fenestrated cell,False
+Kidney|kidney loop of Henle thick ascending limb epithelial cell,Kidney,kidney loop of Henle thick ascending limb epithelial cell,False
+Kidney|kidney proximal convoluted tubule epithelial cell,Kidney,kidney proximal convoluted tubule epithelial cell,False
+Heart|coronary vascular endothelial cell,Heart,coronary vascular endothelial cell,False
+Heart|fibroblast,Heart,fibroblast,False
+Brain_Myeloid|microglial cell,Brain_Myeloid,microglial cell,True
+Brain_NonMyeloid|astrocyte,Brain_NonMyeloid,astrocyte,False
+Brain_NonMyeloid|brain pericyte,Brain_NonMyeloid,brain pericyte,False
+Brain_NonMyeloid|endothelial cell,Brain_NonMyeloid,endothelial cell,False
+Brain_NonMyeloid|neuron,Brain_NonMyeloid,neuron,False
+Brain_NonMyeloid|oligodendrocyte,Brain_NonMyeloid,oligodendrocyte,False
+Brain_NonMyeloid|oligodendrocyte precursor cell,Brain_NonMyeloid,oligodendrocyte precursor cell,False

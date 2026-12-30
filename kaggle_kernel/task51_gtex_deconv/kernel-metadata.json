@@ -1,0 +1,12 @@
+{
+ "id": "williamhlq/task51-gtex-deconv",
+ "title": "Task51 gtex deconv",
+ "code_file": "task51_gtex_deconv.py",
+ "language": "python",
+ "kernel_type": "script",
+ "enable_gpu": false,
+ "enable_internet": true,
+ "competition_sources": [],
+ "kernel_sources": [],
+ "dataset_sources": []
+}

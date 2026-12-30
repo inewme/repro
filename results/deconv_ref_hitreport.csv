@@ -1,0 +1,8 @@
+source,up,dn,up_pct,dn_pct
+Liver,313,204,0.862,0.899
+Lung,313,204,0.862,0.899
+Muscle,313,204,0.862,0.899
+Kidney,313,204,0.862,0.899
+Heart,305,201,0.84,0.885
+Brain_Myeloid,313,204,0.862,0.899
+Brain_NonMyeloid,313,204,0.862,0.899

@@ -1,0 +1,4 @@
+module,n_proteins_detected,n_genes_represented,genes,frac_beta_up,mean_age_beta,stouffer_z_up,p_stouffer_up,n_q_lt_0.05,enrichment_z_vs_background
+IFN_axis,7,7,CXCL10;IFIT2;IFIT3;ISG15;MX1;OAS1;SIGLEC1,0.429,0.0002919033484119233,1.161,0.12291261455985125,5,0.26
+MHC2_axis,7,5,B2M;CD74;CTSB;HLA-DQA2;HLA-DRB3,0.8,0.0011729629605544867,9.535,7.508902430210557e-22,5,0.889
+target_homologs,3,3,GCH1;LGALS3;RGS1,0.333,-0.00027063535752330916,-2.403,0.9918643155675938,3,-0.142

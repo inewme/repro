@@ -1,0 +1,53 @@
+[{"stream_name":"stdout","time":11.630323685,"data":"mounted rnaData: ['/kaggle/input/notebooks/williamhlq/task47-macaque-audit/unpacked/data/rnaData.Rdata']\n"}
+,{"stream_name":"stdout","time":16.186958771,"data":"mapping hit: up=272/363 (75%) dn=198/227 (87%)\n"}
+,{"stream_name":"stdout","time":16.186997419,"data":"GO/NO-GO: GO\n"}
+,{"stream_name":"stdout","time":16.189363756,"data":"counts: (22507, 500) genes: 22507\n"}
+,{"stream_name":"stdout","time":16.241136494,"data":"hit in matrix: up=272 dn=198\n"}
+,{"stream_name":"stdout","time":16.249230566,"data":"  Abdominal_aorta: n=16 rho=+0.753 p=7.55e-04\n"}
+,{"stream_name":"stdout","time":16.25380778,"data":"  Adipose: n=12 rho=+0.763 p=3.90e-03\n"}
+,{"stream_name":"stdout","time":16.258209369,"data":"  Adrenal_gland: n=16 rho=+0.908 p=1.19e-06\n"}
+,{"stream_name":"stdout","time":16.262436298,"data":"  Aortic_arch: n=15 rho=+0.706 p=3.30e-03\n"}
+,{"stream_name":"stdout","time":16.267034227,"data":"  Arteria_carotis: n=15 rho=+0.481 p=6.92e-02\n"}
+,{"stream_name":"stdout","time":16.271398634,"data":"  Arteria_cruralis: n=15 rho=+0.344 p=2.09e-01\n"}
+,{"stream_name":"stdout","time":16.275876043,"data":"  Cecum: n=13 rho=+0.379 p=2.01e-01\n"}
+,{"stream_name":"stdout","time":16.280426692,"data":"  Duodenum: n=14 rho=+0.421 p=1.34e-01\n"}
+,{"stream_name":"stdout","time":16.284768691,"data":"  Facial_skin: n=17 rho=+0.322 p=2.08e-01\n"}
+,{"stream_name":"stdout","time":16.289266228,"data":"  Fallopian_tube: n=16 rho=+0.833 p=6.25e-05\n"}
+,{"stream_name":"stdout","time":16.293625698,"data":"  Femoral_vein: n=15 rho=+0.683 p=5.00e-03\n"}
+,{"stream_name":"stdout","time":16.297862474,"data":"  Frontal_pole: n=17 rho=-0.376 p=1.37e-01\n"}
+,{"stream_name":"stdout","time":16.302301297,"data":"  Heart: n=17 rho=+0.572 p=1.63e-02\n"}
+,{"stream_name":"stdout","time":16.30805859,"data":"  Hippocampus: n=16 rho=+0.132 p=6.26e-01\n"}
+,{"stream_name":"stdout","time":16.312654059,"data":"  Hypothalamus: n=16 rho=-0.048 p=8.59e-01\n"}
+,{"stream_name":"stdout","time":16.316982889,"data":"  Ileocecum: n=16 rho=+0.389 p=1.36e-01\n"}
+,{"stream_name":"stdout","time":16.321334502,"data":"  Inferior_vena_cava: n=14 rho=+0.268 p=3.53e-01\n"}
+,{"stream_name":"stdout","time":16.326284023,"data":"  Kidney: n=17 rho=+0.585 p=1.36e-02\n"}
+,{"stream_name":"stdout","time":16.330598582,"data":"  Liver: n=17 rho=+0.569 p=1.72e-02\n"}
+,{"stream_name":"stdout","time":16.334897059,"data":"  Lung: n=16 rho=+0.667 p=4.73e-03\n"}
+,{"stream_name":"stdout","time":16.339327724,"data":"  Muscle: n=17 rho=+0.557 p=2.01e-02\n"}
+,{"stream_name":"stdout","time":16.343643541,"data":"  Ovary: n=16 rho=+0.678 p=3.91e-03\n"}
+,{"stream_name":"stdout","time":16.347955262,"data":"  Pancreas: n=16 rho=+0.380 p=1.46e-01\n"}
+,{"stream_name":"stdout","time":16.352179501,"data":"  Pituitary: n=17 rho=+0.044 p=8.67e-01\n"}
+,{"stream_name":"stdout","time":16.356526689,"data":"  Skin_of_back: n=17 rho=+0.452 p=6.84e-02\n"}
+,{"stream_name":"stdout","time":16.36091711,"data":"  Spleen: n=16 rho=+0.273 p=3.06e-01\n"}
+,{"stream_name":"stdout","time":16.36514976,"data":"  Stomach: n=14 rho=-0.219 p=4.53e-01\n"}
+,{"stream_name":"stdout","time":16.36971204,"data":"  Superior_temporal_gyrus: n=17 rho=-0.063 p=8.11e-01\n"}
+,{"stream_name":"stdout","time":16.374384616,"data":"  Supramarginal_gyrus: n=15 rho=-0.374 p=1.69e-01\n"}
+,{"stream_name":"stdout","time":16.378902029,"data":"  Thymus: n=17 rho=-0.115 p=6.60e-01\n"}
+,{"stream_name":"stdout","time":16.383147926,"data":"  Thyroid_gland: n=13 rho=+0.790 p=1.33e-03\n"}
+,{"stream_name":"stdout","time":16.387528082,"data":"  Uterus: n=15 rho=+0.851 p=5.83e-05\n"}
+,{"stream_name":"stdout","time":16.392090914,"data":"\n"}
+,{"stream_name":"stdout","time":16.392113706,"data":"brain tissues: [('Frontal_pole', -0.376, 0.231), ('Hippocampus', 0.132, 0.7159), ('Hypothalamus', -0.048, 0.8673), ('Superior_temporal_gyrus', -0.063, 0.8653), ('Supramarginal_gyrus', -0.374, 0.2578)]\n"}
+,{"stream_name":"stdout","time":16.392122841,"data":"\n"}
+,{"stream_name":"stdout","time":16.392126008,"data":"=== P21 VERDICT ===\n"}
+,{"stream_name":"stdout","time":16.392131463,"data":"N_measurable=32/32 pos_dir=26 sig_pos=14\n"}
+,{"stream_name":"stdout","time":16.392134447,"data":"pred1 (pos\u003e=15/30): 26 -\u003e True\n"}
+,{"stream_name":"stdout","time":16.392137994,"data":"pred2 (brain majority pos \u0026 \u003e=1 sig): b_pos=1/5 b_sig=0 -\u003e False\n"}
+,{"stream_name":"stdout","time":16.392141372,"data":"VERDICT: PARTIAL\n"}
+,{"stream_name":"stdout","time":16.392144256999998,"data":"DONE\n"}
+,{"stream_name":"stderr","time":19.132395877,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":19.13244032,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":19.459664604,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":19.459690288,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":20.278917285,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":21.585088385,"data":"[NbConvertApp] Writing 342889 bytes to __results__.html\n"}
+]

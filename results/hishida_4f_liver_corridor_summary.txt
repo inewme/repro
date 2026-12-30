@@ -1,0 +1,17 @@
+P23 走廊分析 (iii)：Hishida 持续 4F 肝的 M 坐标/逃逸（task108）
+数据：GSE144600 ±Dox 10x；投影 m_axis_kidney_v2 → 肾参照 z（A1 冻结 mu/sd）
+M_coord = 5 维 z 均值（正=幼稚）；d5 = 到肾锚点质心距离；escape = 到 minusDox 质心距离
+A 轴/identity cost 逐字取冻结 results/gse144600_liver_validation.csv（MACA 肝签名）
+统一边界（task107，肾参照 z）：20% 全重编程边界 = 0.432 z
+
+        ct  n_minusDox  n_plusDox  med_M_coord_minus  med_M_coord_plus  delta_M_coord    p_M_coord  med_d5_minus  med_d5_plus  delta_d5         p_d5  med_escape_minus  med_escape_plus  delta_escape     p_escape  liver_D56_anchor_M  dist_to_anchor_minus  dist_to_anchor_plus  delta_dist_to_anchor  A_axis_shift_SD  identity_cost frame_judgement  boundary_ratio_absdeltaM
+hepatocyte        2439        262             0.4665            0.5701         0.1036 9.445556e-08        2.0519       2.7324    0.6805 1.792568e-79            0.7303           1.3374        0.6071 6.553148e-77               0.268                0.1985               0.3021                0.1036            1.292          2.861  identity_break                     0.240
+    immune         227        276             1.0246            0.9019        -0.1227 1.179931e-11        3.8182       3.5495   -0.2687 2.575858e-07            1.1157           1.5078        0.3921 2.917898e-07               0.810                0.2146               0.0919               -0.1227            1.207          0.850  identity_break                     0.284
+   kupffer         292        277             0.7472            0.8492         0.1020 4.994329e-07        2.7087       3.5404    0.8317 3.796542e-35            0.9886           1.6860        0.6974 2.251927e-46               0.515                0.2322               0.3342                0.1020            0.857          2.106  identity_break                     0.236
+ lsec_like         200         45             0.4777            0.4247        -0.0530 1.204385e-02        2.3908       2.5661    0.1753 1.024225e-03            0.7043           1.6230        0.9187 8.641958e-16               0.459                0.0187               0.0343                0.0156            1.708          2.750  identity_break                     0.123
+
+解读（如实）：
+- 若 plusDox 的 M_coord/d5/escape 向幼稚方向增大（或远离肝 D56 锚点）且 A 反老/identity_break，
+  则支持「持续 4F 越过 M 边界」；反之则不支持或需考虑跨器官投影偏移。
+- 局限：肝→肾 M 模型跨器官投影（22/51 先例，投影质量未在本脚本重算）；
+  肝 D56 锚点仅有标量 M_P56（22 脚本），距离为标量差；ct 为 marker argmax 粗分。

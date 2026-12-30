@@ -1,0 +1,12 @@
+{
+ "id": "williamhlq/task45_dr_frozen",
+ "title": "task45_dr_frozen",
+ "code_file": "task45_dr_frozen.py",
+ "language": "python",
+ "kernel_type": "script",
+ "enable_gpu": false,
+ "enable_internet": true,
+ "competition_sources": [],
+ "kernel_sources": [],
+ "dataset_sources": []
+}

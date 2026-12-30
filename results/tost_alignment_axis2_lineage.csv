@@ -1,0 +1,6 @@
+lineage,n_primary_animals,n_deltaA_neg,n_pA_raw_lt05,n_pA_holm_lt05,median_delta_A,n_dM_bio_equivalent,n_dM_bio_not_equivalent,n_dM_bio_insufficient_power,n_dF_bio_equivalent,n_target_quadrant_bio,n_quadrant_rows_bio
+ASC_Lin,6,2,0,0,336.79,0,0,6,0,0,6
+IMMUNE_Lin,6,3,0,0,-72.33,0,6,0,0,0,6
+NEURON_Lin,6,3,0,0,631.28,0,0,6,0,0,6
+OLG_Lin,6,6,1,0,-292.26,6,0,0,0,0,6
+VASC_Lin,6,5,0,0,-817.96,0,0,6,0,0,6

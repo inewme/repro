@@ -1,0 +1,3 @@
+direction,n_sc_core,n_bulk_core,overlap,odds_ratio,fisher_p,bg,genes
+up,16,363,0,0.0,0.6364271558607775,4411,
+dn,11,227,1,2.042,0.40999130515872695,4852,Oas1a

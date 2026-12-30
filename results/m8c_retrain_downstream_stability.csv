@@ -1,0 +1,140 @@
+section,organ_or_cohort,item,version,msub_mode,identity_cost,identity_cost_lineage,A_reset_ok,safe_window,note,model_dir,M_3w,M_12w,M_52w,slope_dev,slope_plat,plateau_ok,sm_12w,sm_52w,sm_stable,time_window,anchor_pass,n_pass_types,pass_types,n_anchor_cells,centroid_Mz,centroid_drift_z,centroid_drift_z_same_set,drift_basis,n_cells,slope_ratio,adult_slope_month,n_age_groups,dev_month_rate
+identity_cost,SVZ_GSE224438,aNSC_NPC,gene_marker_projection_free,projection_free,0.19,own_loss(score_aNSC_NPC),True,True,17 脚本口径复算；无 scVI 组件→对重训构造性不变,,,,,,,,,,,,,,,,,,,,,,,,
+identity_cost,SVZ_GSE224438,astrocyte,gene_marker_projection_free,projection_free,0.501,own_loss(score_astrocyte),True,False,17 脚本口径复算；无 scVI 组件→对重训构造性不变,,,,,,,,,,,,,,,,,,,,,,,,
+identity_cost,SVZ_GSE224438,endothelial,gene_marker_projection_free,projection_free,0.112,own_loss(score_endothelial),True,True,17 脚本口径复算；无 scVI 组件→对重训构造性不变,,,,,,,,,,,,,,,,,,,,,,,,
+identity_cost,SVZ_GSE224438,ependymal,gene_marker_projection_free,projection_free,0.545,own_loss(score_ependymal),True,False,17 脚本口径复算；无 scVI 组件→对重训构造性不变,,,,,,,,,,,,,,,,,,,,,,,,
+identity_cost,SVZ_GSE224438,microglia,gene_marker_projection_free,projection_free,0.308,own_loss(score_microglia),True,True,17 脚本口径复算；无 scVI 组件→对重训构造性不变,,,,,,,,,,,,,,,,,,,,,,,,
+identity_cost,SVZ_GSE224438,mural,gene_marker_projection_free,projection_free,0.429,own_loss(score_mural),True,True,17 脚本口径复算；无 scVI 组件→对重训构造性不变,,,,,,,,,,,,,,,,,,,,,,,,
+identity_cost,SVZ_GSE224438,neuroblast,gene_marker_projection_free,projection_free,0.208,prog_gain(score_tac1_tap),True,True,17 脚本口径复算；无 scVI 组件→对重训构造性不变,,,,,,,,,,,,,,,,,,,,,,,,
+identity_cost,SVZ_GSE224438,neuron,gene_marker_projection_free,projection_free,-0.232,own_loss(score_neuron),False,False,17 脚本口径复算；无 scVI 组件→对重训构造性不变,,,,,,,,,,,,,,,,,,,,,,,,
+identity_cost,SVZ_GSE224438,oligodendrocyte,gene_marker_projection_free,projection_free,-0.008,prog_gain(score_tac1_tap),True,True,17 脚本口径复算；无 scVI 组件→对重训构造性不变,,,,,,,,,,,,,,,,,,,,,,,,
+identity_cost,SVZ_GSE224438,proliferating,gene_marker_projection_free,projection_free,-0.027,own_loss(score_tac1_tap),True,True,17 脚本口径复算；无 scVI 组件→对重训构造性不变,,,,,,,,,,,,,,,,,,,,,,,,
+identity_cost,SVZ_GSE224438,qNSC,gene_marker_projection_free,projection_free,1.053,own_loss(score_qNSC),True,False,17 脚本口径复算；无 scVI 组件→对重训构造性不变,,,,,,,,,,,,,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,CD_principal,frozen,own_top5(=frozen_dims),,,,,,models/m_axis_kidney_v2,-0.119,-0.107,0.01,0.0055,0.0116,False,0.006,-0.011,True,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,DCT,frozen,own_top5(=frozen_dims),,,,,,models/m_axis_kidney_v2,-0.41,-0.473,-0.438,-0.0283,0.0035,True,0.027,-0.01,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,PT,frozen,own_top5(=frozen_dims),,,,,,models/m_axis_kidney_v2,0.119,-0.046,0.089,-0.0732,0.0135,True,0.176,0.194,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,TAL,frozen,own_top5(=frozen_dims),,,,,,models/m_axis_kidney_v2,-0.474,-0.498,-0.406,-0.0109,0.0092,False,0.208,0.214,True,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,endothelial,frozen,own_top5(=frozen_dims),,,,,,models/m_axis_kidney_v2,-0.18,-0.193,-0.085,-0.006,0.0108,False,0.001,-0.026,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,fibroblast,frozen,own_top5(=frozen_dims),,,,,,models/m_axis_kidney_v2,0.043,-0.146,0.122,-0.0843,0.0269,True,0.095,0.126,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,intercalated,frozen,own_top5(=frozen_dims),,,,,,models/m_axis_kidney_v2,-0.162,-0.321,-0.074,-0.0704,0.0247,True,-0.016,-0.04,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,macrophage,frozen,own_top5(=frozen_dims),,,,,,models/m_axis_kidney_v2,0.078,-0.022,0.118,-0.0442,0.014,True,-0.022,-0.052,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,podocyte,frozen,own_top5(=frozen_dims),,,,,,models/m_axis_kidney_v2,-0.003,-0.311,0.299,-0.1372,0.061,True,0.018,-0.016,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,stroma,frozen,own_top5(=frozen_dims),,,,,,models/m_axis_kidney_v2,-0.139,-0.216,-0.083,-0.0341,0.0133,True,0.023,0.008,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,_anchor_centroid,frozen,own_top5(=frozen_dims),,,,,冻结复核 OK,,,,,,,,,,,,,4.0,"PT,fibroblast,intercalated,stroma",19465.0,-0.1301,0.0,0.0,own_anchor_set,,,,,
+sm_anchor,kidney_GSE252772,CD_principal,retrain_seed1,own_top5,,,,,,models\m3_retrain_seed1,-0.213,-0.172,-0.17,0.0182,0.0002,True,0.006,-0.011,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,DCT,retrain_seed1,own_top5,,,,,,models\m3_retrain_seed1,-0.083,-0.022,-0.0,0.0272,0.0022,True,0.027,-0.01,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,PT,retrain_seed1,own_top5,,,,,,models\m3_retrain_seed1,-0.363,-0.161,-0.246,0.0899,-0.0085,True,0.176,0.194,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,TAL,retrain_seed1,own_top5,,,,,,models\m3_retrain_seed1,-0.082,0.015,-0.048,0.0433,-0.0064,True,0.208,0.214,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,endothelial,retrain_seed1,own_top5,,,,,,models\m3_retrain_seed1,0.301,0.232,0.249,-0.0303,0.0016,True,0.001,-0.026,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,fibroblast,retrain_seed1,own_top5,,,,,,models\m3_retrain_seed1,-0.224,-0.042,-0.201,0.0809,-0.0159,True,0.095,0.126,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,intercalated,retrain_seed1,own_top5,,,,,,models\m3_retrain_seed1,0.073,0.142,0.115,0.0306,-0.0027,True,-0.016,-0.04,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,macrophage,retrain_seed1,own_top5,,,,,,models\m3_retrain_seed1,0.567,0.484,0.505,-0.0368,0.0021,True,-0.022,-0.052,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,podocyte,retrain_seed1,own_top5,,,,,,models\m3_retrain_seed1,0.127,0.327,-0.065,0.0889,-0.0392,True,0.018,-0.016,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,stroma,retrain_seed1,own_top5,,,,,,models\m3_retrain_seed1,0.156,0.195,0.175,0.017,-0.002,True,0.023,0.008,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,_anchor_centroid,retrain_seed1,own_top5,,,,,"same_set=frozen n=19,465 锚细胞在重训坐标下重打分（纯坐标漂移）；质心=标量 M 坐标（5 维 z 均值，跨实例逐维 latent 不可对齐）",,,,,,,,,,,,,6.0,"CD_principal,PT,TAL,fibroblast,intercalated,stroma",32102.0,0.002,0.1321,0.1324,own_anchor_set,,,,,
+sm_anchor,kidney_GSE252772,CD_principal,retrain_seed1,frozen_dims,,,,,,models\m3_retrain_seed1,0.224,0.094,0.253,-0.0578,0.0159,True,0.006,-0.011,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,DCT,retrain_seed1,frozen_dims,,,,,,models\m3_retrain_seed1,-0.197,-0.323,-0.184,-0.0561,0.014,True,0.027,-0.01,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,PT,retrain_seed1,frozen_dims,,,,,,models\m3_retrain_seed1,0.043,-0.176,0.105,-0.097,0.0281,True,0.176,0.194,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,TAL,retrain_seed1,frozen_dims,,,,,,models\m3_retrain_seed1,-0.042,-0.172,-0.009,-0.0581,0.0163,True,0.208,0.214,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,endothelial,retrain_seed1,frozen_dims,,,,,,models\m3_retrain_seed1,0.038,0.014,0.148,-0.0109,0.0135,False,0.001,-0.026,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,fibroblast,retrain_seed1,frozen_dims,,,,,,models\m3_retrain_seed1,0.383,0.269,0.586,-0.0508,0.0317,False,0.095,0.126,True,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,intercalated,retrain_seed1,frozen_dims,,,,,,models\m3_retrain_seed1,0.161,0.097,0.211,-0.0287,0.0114,True,-0.016,-0.04,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,macrophage,retrain_seed1,frozen_dims,,,,,,models\m3_retrain_seed1,-0.276,-0.214,-0.04,0.0275,0.0174,False,-0.022,-0.052,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,podocyte,retrain_seed1,frozen_dims,,,,,,models\m3_retrain_seed1,0.006,-0.238,0.247,-0.1084,0.0485,True,0.018,-0.016,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,stroma,retrain_seed1,frozen_dims,,,,,,models\m3_retrain_seed1,0.033,-0.045,0.11,-0.0348,0.0156,True,0.023,0.008,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,_anchor_centroid,retrain_seed1,frozen_dims,,,,,"same_set=frozen n=19,465 锚细胞在重训坐标下重打分（纯坐标漂移）；质心=标量 M 坐标（5 维 z 均值，跨实例逐维 latent 不可对齐）",,,,,,,,,,,,,5.0,"CD_principal,PT,TAL,intercalated,stroma",31827.0,-0.1262,0.0039,0.0266,own_anchor_set,,,,,
+sm_anchor,kidney_GSE252772,CD_principal,retrain_seed2,own_top5,,,,,,models\m3_retrain_seed2,0.057,-0.07,-0.041,-0.0562,0.0028,True,0.006,-0.011,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,DCT,retrain_seed2,own_top5,,,,,,models\m3_retrain_seed2,0.111,-0.004,0.038,-0.0514,0.0042,True,0.027,-0.01,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,PT,retrain_seed2,own_top5,,,,,,models\m3_retrain_seed2,0.027,-0.199,-0.124,-0.1006,0.0075,True,0.176,0.194,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,TAL,retrain_seed2,own_top5,,,,,,models\m3_retrain_seed2,-0.104,-0.219,-0.166,-0.0513,0.0054,True,0.208,0.214,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,endothelial,retrain_seed2,own_top5,,,,,,models\m3_retrain_seed2,-0.094,-0.233,-0.251,-0.0621,-0.0018,True,0.001,-0.026,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,fibroblast,retrain_seed2,own_top5,,,,,,models\m3_retrain_seed2,0.029,-0.169,-0.101,-0.0879,0.0068,True,0.095,0.126,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,intercalated,retrain_seed2,own_top5,,,,,,models\m3_retrain_seed2,0.135,0.11,0.043,-0.0112,-0.0067,False,-0.016,-0.04,True,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,macrophage,retrain_seed2,own_top5,,,,,,models\m3_retrain_seed2,-0.39,-0.528,-0.556,-0.0612,-0.0027,True,-0.022,-0.052,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,podocyte,retrain_seed2,own_top5,,,,,,models\m3_retrain_seed2,0.352,0.213,0.05,-0.0618,-0.0163,True,0.018,-0.016,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,stroma,retrain_seed2,own_top5,,,,,,models\m3_retrain_seed2,0.011,-0.169,-0.13,-0.0802,0.004,True,0.023,0.008,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,_anchor_centroid,retrain_seed2,own_top5,,,,,"same_set=frozen n=19,465 锚细胞在重训坐标下重打分（纯坐标漂移）；质心=标量 M 坐标（5 维 z 均值，跨实例逐维 latent 不可对齐）",,,,,,,,,,,,,5.0,"CD_principal,PT,TAL,fibroblast,stroma",31309.0,-0.1948,0.0647,0.0436,own_anchor_set,,,,,
+sm_anchor,kidney_GSE252772,CD_principal,retrain_seed2,frozen_dims,,,,,,models\m3_retrain_seed2,-0.069,0.021,-0.022,0.0398,-0.0042,True,0.006,-0.011,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,DCT,retrain_seed2,frozen_dims,,,,,,models\m3_retrain_seed2,0.16,0.194,0.169,0.0151,-0.0025,True,0.027,-0.01,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,PT,retrain_seed2,frozen_dims,,,,,,models\m3_retrain_seed2,-0.404,-0.544,-0.436,-0.0622,0.0108,True,0.176,0.194,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,TAL,retrain_seed2,frozen_dims,,,,,,models\m3_retrain_seed2,0.274,0.237,0.219,-0.0163,-0.0017,True,0.208,0.214,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,endothelial,retrain_seed2,frozen_dims,,,,,,models\m3_retrain_seed2,-0.199,-0.186,-0.184,0.0061,0.0002,True,0.001,-0.026,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,fibroblast,retrain_seed2,frozen_dims,,,,,,models\m3_retrain_seed2,-0.241,-0.212,-0.347,0.0128,-0.0135,False,0.095,0.126,True,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,intercalated,retrain_seed2,frozen_dims,,,,,,models\m3_retrain_seed2,-0.054,-0.044,-0.036,0.0045,0.0008,True,-0.016,-0.04,True,True,True,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,macrophage,retrain_seed2,frozen_dims,,,,,,models\m3_retrain_seed2,-0.237,-0.257,-0.252,-0.0091,0.0006,True,-0.022,-0.052,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,podocyte,retrain_seed2,frozen_dims,,,,,,models\m3_retrain_seed2,0.119,0.164,-0.048,0.0199,-0.0212,False,0.018,-0.016,False,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,stroma,retrain_seed2,frozen_dims,,,,,,models\m3_retrain_seed2,-0.177,-0.171,-0.216,0.0026,-0.0045,False,0.023,0.008,True,True,False,,,,,,,,,,,,
+sm_anchor,kidney_GSE252772,_anchor_centroid,retrain_seed2,frozen_dims,,,,,"same_set=frozen n=19,465 锚细胞在重训坐标下重打分（纯坐标漂移）；质心=标量 M 坐标（5 维 z 均值，跨实例逐维 latent 不可对齐）",,,,,,,,,,,,,4.0,"CD_principal,PT,TAL,intercalated",23654.0,-0.1186,0.0115,0.2321,own_anchor_set,,,,,
+sm_anchor,kidney_GSE252772,_seed0_note,retrain_seed0,,,,,,seed0 当年未持久化模型（models/m3_retrain_seed0 不存在），GSE252772 重编码与锚点重算不可补算，如实缺省（仅 seed1/2）,,,,,,,,,,,,,,,,,,,,,,,,
+plateau,liver,DCT,intrinsic_projection_free,projection_free,,,,,73b organ-intrinsic gradient 复算；无 scVI/投影组件→对重训构造性不变,,,,,0.3095,0.0746,True,,,,,,,,,,,,,5558.0,0.241,,,
+plateau,liver,PT,intrinsic_projection_free,projection_free,,,,,73b organ-intrinsic gradient 复算；无 scVI/投影组件→对重训构造性不变,,,,,0.6741,0.1277,True,,,,,,,,,,,,,13852.0,0.189,,,
+plateau,liver,lymphocyte,intrinsic_projection_free,projection_free,,,,,73b organ-intrinsic gradient 复算；无 scVI/投影组件→对重训构造性不变,,,,,0.1897,0.056,True,,,,,,,,,,,,,14172.0,0.295,,,
+plateau,liver,macrophage,intrinsic_projection_free,projection_free,,,,,73b organ-intrinsic gradient 复算；无 scVI/投影组件→对重训构造性不变,,,,,0.1248,0.0568,True,,,,,,,,,,,,,12425.0,0.455,,,
+plateau,liver,endothelial,intrinsic_projection_free,projection_free,,,,,73b organ-intrinsic gradient 复算；无 scVI/投影组件→对重训构造性不变,,,,,0.1025,0.0442,True,,,,,,,,,,,,,5116.0,0.431,,,
+plateau,liver,fibroblast,intrinsic_projection_free,projection_free,,,,,73b organ-intrinsic gradient 复算；无 scVI/投影组件→对重训构造性不变,,,,,0.1742,0.0496,True,,,,,,,,,,,,,1677.0,0.285,,,
+plateau,liver,DCT,frozen,own_top5(=frozen_dims),,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.1244,0.0163,True,,,,,,,,,,,,,5558.0,0.131,,,
+plateau,liver,PT,frozen,own_top5(=frozen_dims),,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.1121,-0.0386,True,,,,,,,,,,,,,13852.0,0.345,,,
+plateau,liver,lymphocyte,frozen,own_top5(=frozen_dims),,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.0524,0.0283,False,,,,,,,,,,,,,14172.0,0.54,,,
+plateau,liver,macrophage,frozen,own_top5(=frozen_dims),,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.0475,0.0017,True,,,,,,,,,,,,,12425.0,0.036,,,
+plateau,liver,endothelial,frozen,own_top5(=frozen_dims),,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.0804,0.0045,True,,,,,,,,,,,,,5116.0,0.056,,,
+plateau,liver,fibroblast,frozen,own_top5(=frozen_dims),,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.0709,0.0056,True,,,,,,,,,,,,,1677.0,0.079,,,
+plateau,liver,DCT,retrain_seed1,own_top5,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,0.0603,-0.0583,False,,,,,,,,,,,,,5558.0,0.967,,,
+plateau,liver,PT,retrain_seed1,own_top5,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.0208,0.0183,False,,,,,,,,,,,,,13852.0,0.88,,,
+plateau,liver,lymphocyte,retrain_seed1,own_top5,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,0.0541,-0.0495,False,,,,,,,,,,,,,14172.0,0.916,,,
+plateau,liver,macrophage,retrain_seed1,own_top5,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.007,-0.0289,False,,,,,,,,,,,,,12425.0,4.12,,,
+plateau,liver,endothelial,retrain_seed1,own_top5,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.0318,-0.0128,True,,,,,,,,,,,,,5116.0,0.403,,,
+plateau,liver,fibroblast,retrain_seed1,own_top5,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.0047,-0.0076,False,,,,,,,,,,,,,1677.0,1.631,,,
+plateau,liver,DCT,retrain_seed1,frozen_dims,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.0342,-0.0014,True,,,,,,,,,,,,,5558.0,0.042,,,
+plateau,liver,PT,retrain_seed1,frozen_dims,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,0.1147,0.0323,True,,,,,,,,,,,,,13852.0,0.282,,,
+plateau,liver,lymphocyte,retrain_seed1,frozen_dims,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.054,0.0082,True,,,,,,,,,,,,,14172.0,0.152,,,
+plateau,liver,macrophage,retrain_seed1,frozen_dims,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,0.0788,-0.0044,True,,,,,,,,,,,,,12425.0,0.055,,,
+plateau,liver,endothelial,retrain_seed1,frozen_dims,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,0.0174,0.0021,True,,,,,,,,,,,,,5116.0,0.119,,,
+plateau,liver,fibroblast,retrain_seed1,frozen_dims,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,0.0428,-0.015,True,,,,,,,,,,,,,1677.0,0.35,,,
+plateau,liver,DCT,retrain_seed2,own_top5,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,0.0121,0.004,True,,,,,,,,,,,,,5558.0,0.334,,,
+plateau,liver,PT,retrain_seed2,own_top5,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.1156,0.0142,True,,,,,,,,,,,,,13852.0,0.123,,,
+plateau,liver,lymphocyte,retrain_seed2,own_top5,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,0.0692,0.0038,True,,,,,,,,,,,,,14172.0,0.055,,,
+plateau,liver,macrophage,retrain_seed2,own_top5,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.0626,-0.0103,True,,,,,,,,,,,,,12425.0,0.164,,,
+plateau,liver,endothelial,retrain_seed2,own_top5,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.0648,0.0144,True,,,,,,,,,,,,,5116.0,0.222,,,
+plateau,liver,fibroblast,retrain_seed2,own_top5,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.0698,0.0282,True,,,,,,,,,,,,,1677.0,0.404,,,
+plateau,liver,DCT,retrain_seed2,frozen_dims,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.0248,-0.0504,False,,,,,,,,,,,,,5558.0,2.037,,,
+plateau,liver,PT,retrain_seed2,frozen_dims,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,0.0068,-0.0143,False,,,,,,,,,,,,,13852.0,2.091,,,
+plateau,liver,lymphocyte,retrain_seed2,frozen_dims,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.0166,-0.0229,False,,,,,,,,,,,,,14172.0,1.381,,,
+plateau,liver,macrophage,retrain_seed2,frozen_dims,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,0.0046,-0.0336,False,,,,,,,,,,,,,12425.0,7.303,,,
+plateau,liver,endothelial,retrain_seed2,frozen_dims,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.0174,0.0116,False,,,,,,,,,,,,,5116.0,0.668,,,
+plateau,liver,fibroblast,retrain_seed2,frozen_dims,,,,,22 scArches 投影口径（counts=log1p 原口径；sd8/stable 为 raw latent 尺度，跨实例不可横比，判定以尺度无关 slope ratio 为准）,,,,,-0.0481,0.0139,True,,,,,,,,,,,,,1677.0,0.289,,,
+plateau,heart,heart_10x:endothelial,intrinsic_projection_free,projection_free,,,,,73b organ-intrinsic gradient 复算；无 scVI/投影组件→对重训构造性不变,,,,,,,True,,,,,,,,,,,,,3556.0,0.003082,0.2196,5.0,71.241
+plateau,heart,heart_10x:fibroblast,intrinsic_projection_free,projection_free,,,,,73b organ-intrinsic gradient 复算；无 scVI/投影组件→对重训构造性不变,,,,,,,True,,,,,,,,,,,,,2143.0,0.003375,-0.2404,5.0,71.241
+plateau,heart,heart_SS2:PT,intrinsic_projection_free,projection_free,,,,,73b organ-intrinsic gradient 复算；无 scVI/投影组件→对重训构造性不变,,,,,,,True,,,,,,,,,,,,,550.0,0.007186,0.5119,3.0,71.241
+plateau,heart,heart_SS2:endothelial,intrinsic_projection_free,projection_free,,,,,73b organ-intrinsic gradient 复算；无 scVI/投影组件→对重训构造性不变,,,,,,,True,,,,,,,,,,,,,3069.0,0.002943,0.2097,3.0,71.241
+plateau,heart,heart_SS2:fibroblast,intrinsic_projection_free,projection_free,,,,,73b organ-intrinsic gradient 复算；无 scVI/投影组件→对重训构造性不变,,,,,,,True,,,,,,,,,,,,,3711.0,0.001319,0.094,3.0,71.241
+plateau,heart,heart_SS2:macrophage,intrinsic_projection_free,projection_free,,,,,73b organ-intrinsic gradient 复算；无 scVI/投影组件→对重训构造性不变,,,,,,,True,,,,,,,,,,,,,1281.0,0.000168,-0.012,3.0,71.241
+plateau,heart,heart_10x:endothelial,frozen,own_top5(=frozen_dims),,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.018535,0.0083,5.0,-0.4502
+plateau,heart,heart_10x:fibroblast,frozen,own_top5(=frozen_dims),,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.043953,0.0198,5.0,-0.4502
+plateau,heart,heart_SS2:PT,frozen,own_top5(=frozen_dims),,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.079077,0.0356,3.0,-0.4502
+plateau,heart,heart_SS2:endothelial,frozen,own_top5(=frozen_dims),,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.027865,0.0125,3.0,-0.4502
+plateau,heart,heart_SS2:fibroblast,frozen,own_top5(=frozen_dims),,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.037988,0.0171,3.0,-0.4502
+plateau,heart,heart_SS2:macrophage,frozen,own_top5(=frozen_dims),,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.026449,0.0119,3.0,-0.4502
+plateau,heart,heart_10x:endothelial,retrain_seed1,own_top5,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.004594,-0.0049,5.0,-1.0767
+plateau,heart,heart_10x:fibroblast,retrain_seed1,own_top5,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.003426,0.0037,5.0,-1.0767
+plateau,heart,heart_SS2:PT,retrain_seed1,own_top5,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.00955,0.0103,3.0,-1.0767
+plateau,heart,heart_SS2:endothelial,retrain_seed1,own_top5,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.004364,-0.0047,3.0,-1.0767
+plateau,heart,heart_SS2:fibroblast,retrain_seed1,own_top5,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.000867,0.0009,3.0,-1.0767
+plateau,heart,heart_SS2:macrophage,retrain_seed1,own_top5,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.016047,-0.0173,3.0,-1.0767
+plateau,heart,heart_10x:endothelial,retrain_seed1,frozen_dims,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.041685,-0.0091,5.0,-0.218
+plateau,heart,heart_10x:fibroblast,retrain_seed1,frozen_dims,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.003247,-0.0007,5.0,-0.218
+plateau,heart,heart_SS2:PT,retrain_seed1,frozen_dims,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.082083,-0.0179,3.0,-0.218
+plateau,heart,heart_SS2:endothelial,retrain_seed1,frozen_dims,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.019314,-0.0042,3.0,-0.218
+plateau,heart,heart_SS2:fibroblast,retrain_seed1,frozen_dims,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.021491,-0.0047,3.0,-0.218
+plateau,heart,heart_SS2:macrophage,retrain_seed1,frozen_dims,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.06677,-0.0146,3.0,-0.218
+plateau,heart,heart_10x:endothelial,retrain_seed2,own_top5,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.039099,0.0117,5.0,-0.2987
+plateau,heart,heart_10x:fibroblast,retrain_seed2,own_top5,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.008442,0.0025,5.0,-0.2987
+plateau,heart,heart_SS2:PT,retrain_seed2,own_top5,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.053473,0.016,3.0,-0.2987
+plateau,heart,heart_SS2:endothelial,retrain_seed2,own_top5,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.023894,-0.0071,3.0,-0.2987
+plateau,heart,heart_SS2:fibroblast,retrain_seed2,own_top5,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.014753,0.0044,3.0,-0.2987
+plateau,heart,heart_SS2:macrophage,retrain_seed2,own_top5,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.001813,-0.0005,3.0,-0.2987
+plateau,heart,heart_10x:endothelial,retrain_seed2,frozen_dims,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.011057,0.0056,5.0,-0.508
+plateau,heart,heart_10x:fibroblast,retrain_seed2,frozen_dims,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.004108,-0.0021,5.0,-0.508
+plateau,heart,heart_SS2:PT,retrain_seed2,frozen_dims,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.024273,-0.0123,3.0,-0.508
+plateau,heart,heart_SS2:endothelial,retrain_seed2,frozen_dims,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.000359,0.0002,3.0,-0.508
+plateau,heart,heart_SS2:fibroblast,retrain_seed2,frozen_dims,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.003488,0.0018,3.0,-0.508
+plateau,heart,heart_SS2:macrophage,retrain_seed2,frozen_dims,,,,,51 scArches 投影口径（伪 counts + 10x 成年 z 参照）,,,,,,,True,,,,,,,,,,,,,,0.008998,-0.0046,3.0,-0.508

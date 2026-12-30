@@ -1,0 +1,13 @@
+dataset,tissue,test,genes_overlap,n_ctrl,n_osk,ctrl_mean,osk_mean,delta_osk_minus_ctrl,toward_young,p_welch,p_mwu
+mouse,liver,A_signature_MACA,366/400,4,5,-0.664,-0.658,0.006,False,0.953614746010755,0.9047619047619049
+mouse,liver,MHC2_axis,13/14,4,5,-1.037,-1.057,-0.02,True,0.8700684913167628,0.7301587301587302
+mouse,liver,target_axis,10/10,4,5,-0.828,-0.848,-0.019,True,0.8479616672575268,1.0
+mouse,skin,A_signature_MACA,332/400,4,5,0.447,0.449,0.002,False,0.9918612162276477,1.0
+mouse,skin,MHC2_axis,13/14,4,5,-0.196,0.035,0.231,False,0.2350710505856499,0.2857142857142857
+mouse,skin,target_axis,10/10,4,5,-0.312,-0.208,0.104,False,0.1783635379912398,0.19047619047619047
+mouse,spleen,A_signature_MACA,337/400,4,5,0.162,0.042,-0.121,True,0.2567121128600023,0.2857142857142857
+mouse,spleen,MHC2_axis,13/14,4,5,0.941,1.394,0.453,False,0.05632055935252122,0.06349206349206349
+mouse,spleen,target_axis,10/10,4,5,0.68,0.962,0.281,False,0.03502988132923741,0.031746031746031744
+mouse,bone_marrow,A_signature_MACA,313/400,3,3,-0.566,-0.21,0.356,False,0.14990221655378896,0.1
+mouse,bone_marrow,MHC2_axis,13/14,3,3,-0.188,-0.044,0.144,False,0.7163610361562378,1.0
+mouse,bone_marrow,target_axis,10/10,3,3,0.199,0.569,0.371,False,0.15976975725766804,0.2

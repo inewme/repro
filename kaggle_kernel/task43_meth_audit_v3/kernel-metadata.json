@@ -1,0 +1,9 @@
+{
+ "id": "williamhlq/task43-meth-audit-v3",
+ "title": "task43 meth audit v3",
+ "code_file": "task43_meth_audit_v3.py",
+ "language": "python",
+ "kernel_type": "script",
+ "enable_gpu": false,
+ "enable_internet": true
+}

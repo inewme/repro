@@ -1,0 +1,4 @@
+condition,score_qNSC,score_aNSC_NPC,score_neuroblast,score_neuron,score_astrocyte,score_oligodendrocyte,score_opc,score_microglia,score_endothelial,score_mural,score_ependymal,score_tac1_tap
+old_control,0.077,-0.055,-0.186,-0.003,-0.025,0.116,0.02,0.372,0.08,0.029,0.002,-0.11
+old_reprogrammed,-0.078,-0.041,-0.186,0.002,-0.095,-0.227,-0.026,0.316,-0.041,-0.015,0.0,-0.044
+young_control,-0.042,0.015,-0.101,-0.003,-0.043,-0.266,-0.051,0.241,-0.045,-0.021,-0.005,0.012

@@ -1,0 +1,5 @@
+comparison,n_overlap,n_age_set,n_ctrl_set,odds_ratio,p
+age_open_vs_ctrl_open,0,911,469,0.0,3.6240384854106456e-38
+age_open_vs_ctrl_close,0,911,3336,0.0,0.0
+age_close_vs_ctrl_close,83,99,3336,3.637469259145404,1.40131180053363e-07
+age_close_vs_ctrl_open,4,99,469,0.45899264289756647,0.14141956079501106

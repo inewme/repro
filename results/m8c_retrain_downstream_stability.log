@@ -1,0 +1,178 @@
+﻿[20:48:15] === 3) identity cost（GSE224438 SVZ targeted，17 脚本口径）===
+[20:48:30] GSE224438_qc: (45999, 21598)
+[20:49:09] identity cost 重算: 入窗 7/11（冻结 7/11）；identity_cost vs 冻结表最大差 0.000（舍入级）；窗口集合 一致
+[20:49:09] 口径注记：identity_cost 为纯基因集打分（score_* marker 列 + brain_aging_signature A 签名），不含任何 scVI/M-subspace 成分——对 scVI 重训构造性不变，重算即冻结值的复核。
+[20:49:09] CSV 已写 11 行 → D:\code\bioinformatics\repro\results\m8c_retrain_downstream_stability.csv
+[20:49:11] === 1) SM anchor（GSE252772，10 脚本口径）===
+[20:49:14] dualaxis: (151632, 3000), stage 分布 {'juvenile_3w': 46519, 'mature_12w': 40251, 'newborn_P0': 24352, 'middle_52w': 22045, 'embryo_E16.5': 11149, 'aged_92w': 7316}
+[20:49:15] counts 层已重建（expm1(X)×total/1e4，panel 内；与冻结投影时 prepare 子集后的 counts 输入逐位一致）
+[20:49:16] 冻结 Mmean 方向核验: Spearman(M, age_num) = -0.4958 （应<0，正端=幼稚；OK）
+[20:49:16] 冻结复核: pass 集 一致（['PT', 'fibroblast', 'intercalated', 'stroma']），逐类型表 一致，锚点标量 M 坐标 -0.130104 vs 冻结 centroid 逐维均值 -0.130104 (一致), n=19465（冻结 19,465）→ 复核通过
+[20:49:16] CSV 已写 22 行 → D:\code\bioinformatics\repro\results\m8c_retrain_downstream_stability.csv
+[20:49:16] seed 1: 重训 top-5（npz）= [2, 4, 10, 3, 1]；开始重编码 GSE252772 ...
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed1\model.pt     
+         already downloaded                                                     
+INFO     Found 100.0% reference vars in query data.                             
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed1\model.pt     
+         already downloaded                                                     
+D:\program\bioinformaticsEnv\envs\mptr\python.exe : D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\data\
+fields\_base_field.py:63: UserWarning: adata.layers[counts] does not contain unnormalized count data. Are you sure this
+ is what you want?
+所在位置 行:15 字符: 2153
++ ... M = 'dumb'; D:\program\bioinformaticsEnv\envs\mptr\python.exe scripts ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\program\bioi... what you want?:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  self.validate_field(adata)
+[20:51:11] seed 1: 编码完成 (151632, 15)，耗时 1.9 min
+[20:51:11] seed 1 [own_top5]: 取向 不翻转；pass 6/10 = ['CD_principal', 'PT', 'TAL', 'fibroblast', 'intercalated', 'stroma']；Jaccard vs frozen = 0.67；纯坐标漂移 0.1324 z；own 集质心漂移 0.1321 z（n=32102）
+[20:51:11] seed 1 [frozen_dims]: 取向 翻转；pass 5/10 = ['CD_principal', 'PT', 'TAL', 'intercalated', 'stroma']；Jaccard vs frozen = 0.50；纯坐标漂移 0.0266 z；own 集质心漂移 0.0039 z（n=31827）
+[20:51:12] seed 2: 重训 top-5（npz）= [3, 4, 1, 9, 6]；开始重编码 GSE252772 ...
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed2\model.pt     
+         already downloaded                                                     
+INFO     Found 100.0% reference vars in query data.                             
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed2\model.pt     
+         already downloaded                                                     
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\data\fields\_base_field.py:63: UserWarning: adata.layers[
+counts] does not contain unnormalized count data. Are you sure this is what you want?
+  self.validate_field(adata)
+[20:51:30] seed 2: 编码完成 (151632, 15)，耗时 0.3 min
+[20:51:30] seed 2 [own_top5]: 取向 翻转；pass 5/10 = ['CD_principal', 'PT', 'TAL', 'fibroblast', 'stroma']；Jaccard vs frozen = 0.50；纯坐标漂移 0.0436 z；own 集质心漂移 0.0647 z（n=31309）
+[20:51:30] seed 2 [frozen_dims]: 取向 翻转；pass 4/10 = ['CD_principal', 'PT', 'TAL', 'intercalated']；Jaccard vs frozen = 0.33；纯坐标漂移 0.2321 z；own 集质心漂移 0.0115 z（n=23654）
+[20:51:31] CSV 已写 67 行 → D:\code\bioinformatics\repro\results\m8c_retrain_downstream_stability.csv
+[20:51:31] === 2) liver/heart plateau（73b 口径）===
+[20:51:31] -- liver: 22 口径细胞集复刻（73b.load_liver）--
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\anndata\_core\anndata.py:1884: UserWarning: Variable names are
+ not unique. To make them unique, call `.var_names_make_unique`.
+  utils.warn_names_duplicates("var")
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\anndata\_core\anndata.py:1884: UserWarning: Variable names are
+ not unique. To make them unique, call `.var_names_make_unique`.
+  utils.warn_names_duplicates("var")
+liver 下采样集（22 口径复刻）: (52800, 46078)
+肝梯度候选基因（检出率≥10%）: 4177
+肝梯度 top200 基因 beta 范围: [-0.191, 0.194]
+[20:52:30] liver intrinsic 复算: 6/6 plateau；slope_ratio vs 冻结表最大差 0.000（舍入级 → 构造性不变）
+INFO     File D:\code\bioinformatics\repro\models\m_axis_kidney_v2\model.pt     
+         already downloaded                                                     
+INFO     Found 99.86666666666667% reference vars in query data.                 
+INFO     File D:\code\bioinformatics\repro\models\m_axis_kidney_v2\model.pt     
+         already downloaded                                                     
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\data\fields\_base_field.py:63: UserWarning: adata.layers[
+counts] does not contain unnormalized count data. Are you sure this is what you want?
+  self.validate_field(adata)
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed1\model.pt     
+         already downloaded                                                     
+INFO     Found 99.86666666666667% reference vars in query data.                 
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed1\model.pt     
+         already downloaded                                                     
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\data\fields\_base_field.py:63: UserWarning: adata.layers[
+counts] does not contain unnormalized count data. Are you sure this is what you want?
+  self.validate_field(adata)
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed2\model.pt     
+         already downloaded                                                     
+INFO     Found 99.86666666666667% reference vars in query data.                 
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed2\model.pt     
+         already downloaded                                                     
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\data\fields\_base_field.py:63: UserWarning: adata.layers[
+counts] does not contain unnormalized count data. Are you sure this is what you want?
+  self.validate_field(adata)
+[20:54:35] liver frozen 投影复核: 5/6 plateau；slope_ratio vs 冻结 22 表最大差 0.000
+[20:54:35] liver retrain_seed1[own_top5]: 1/6 plateau
+[20:54:35] liver retrain_seed1[frozen_dims]: 6/6 plateau
+[20:54:35] liver retrain_seed2[own_top5]: 6/6 plateau
+[20:54:35] liver retrain_seed2[frozen_dims]: 1/6 plateau
+[20:54:36] CSV 已写 103 行 → D:\code\bioinformatics\repro\results\m8c_retrain_downstream_stability.csv
+[20:54:36] -- heart: 51 口径（dev 伪 bulk 解析 + 10x/SS2）--
+GSM3478901_100349_m_P1_heart_merged.genematrix.csv.gz: 769 barcodes → 16345 基因
+GSM3478902_100327m_P4_heart_merged.genematrix.csv.gz: 1333 barcodes → 16216 基因
+GSM3478903_100303_m_P7_heart_merged.genematrix.csv.gz: 1534 barcodes → 16087 基因
+GSM3478904_100379_m_P14_heart_merged.genematrix.csv.gz: 1414 barcodes → 16323 基因
+心单调候选基因（|rho|=1 且检出≥20%）: 625 → top200（64 up / 136 down）
+heart 10x 成年段: (7667, 17943)
+GSM3478901_100349_m_P1_heart_merged.genematrix.csv.gz: 769 barcodes → median score -328.369（200/200 基因）
+GSM3478902_100327m_P4_heart_merged.genematrix.csv.gz: 1333 barcodes → median score -230.636（200/200 基因）
+GSM3478903_100303_m_P7_heart_merged.genematrix.csv.gz: 1534 barcodes → median score -57.591（200/200 基因）
+GSM3478904_100379_m_P14_heart_merged.genematrix.csv.gz: 1414 barcodes → median score 68.958（200/200 基因）
+heart SS2: (9669, 21025)
+[20:58:50] heart intrinsic 复算: dev 月率 71.24（冻结 71.24），plateau 6（可估组合）；ratio vs 冻结表最大差 8.24e-17（逐位一致级）
+heart 10x 成年段: (7667, 17943)
+heart SS2: (9669, 21025)
+INFO     File D:\code\bioinformatics\repro\models\m_axis_kidney_v2\model.pt     
+         already downloaded                                                     
+INFO     Found 97.46666666666667% reference vars in query data.                 
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\model\base\_archesmixin.py:521: UserWarning: Only some An
+nData objects have `.raw` attribute, not concatenating `.raw` attributes.
+  adata_out = anndata.concat(
+INFO     File D:\code\bioinformatics\repro\models\m_axis_kidney_v2\model.pt     
+         already downloaded                                                     
+INFO     File D:\code\bioinformatics\repro\models\m_axis_kidney_v2\model.pt     
+         already downloaded                                                     
+INFO     Found 93.4% reference vars in query data.                              
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\model\base\_archesmixin.py:521: UserWarning: Only some An
+nData objects have `.raw` attribute, not concatenating `.raw` attributes.
+  adata_out = anndata.concat(
+INFO     File D:\code\bioinformatics\repro\models\m_axis_kidney_v2\model.pt     
+         already downloaded                                                     
+INFO     File D:\code\bioinformatics\repro\models\m_axis_kidney_v2\model.pt     
+         already downloaded                                                     
+INFO     Found 96.56666666666666% reference vars in query data.                 
+INFO     File D:\code\bioinformatics\repro\models\m_axis_kidney_v2\model.pt     
+         already downloaded                                                     
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed1\model.pt     
+         already downloaded                                                     
+INFO     Found 97.46666666666667% reference vars in query data.                 
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\model\base\_archesmixin.py:521: UserWarning: Only some An
+nData objects have `.raw` attribute, not concatenating `.raw` attributes.
+  adata_out = anndata.concat(
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed1\model.pt     
+         already downloaded                                                     
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed1\model.pt     
+         already downloaded                                                     
+INFO     Found 93.4% reference vars in query data.                              
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\model\base\_archesmixin.py:521: UserWarning: Only some An
+nData objects have `.raw` attribute, not concatenating `.raw` attributes.
+  adata_out = anndata.concat(
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed1\model.pt     
+         already downloaded                                                     
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed1\model.pt     
+         already downloaded                                                     
+INFO     Found 96.56666666666666% reference vars in query data.                 
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed1\model.pt     
+         already downloaded                                                     
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed2\model.pt     
+         already downloaded                                                     
+INFO     Found 97.46666666666667% reference vars in query data.                 
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\model\base\_archesmixin.py:521: UserWarning: Only some An
+nData objects have `.raw` attribute, not concatenating `.raw` attributes.
+  adata_out = anndata.concat(
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed2\model.pt     
+         already downloaded                                                     
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed2\model.pt     
+         already downloaded                                                     
+INFO     Found 93.4% reference vars in query data.                              
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\model\base\_archesmixin.py:521: UserWarning: Only some An
+nData objects have `.raw` attribute, not concatenating `.raw` attributes.
+  adata_out = anndata.concat(
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed2\model.pt     
+         already downloaded                                                     
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed2\model.pt     
+         already downloaded                                                     
+INFO     Found 96.56666666666666% reference vars in query data.                 
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed2\model.pt     
+         already downloaded                                                     
+[21:00:49] heart frozen 投影复核: dev 月率 -0.45，ratio vs 冻结 51 表最大差 0.0000，plateau 6/6（可估）
+[21:00:50] heart retrain_seed1[own_top5]: dev 月率 -1.08，plateau 6/6（可估）
+[21:00:50] heart retrain_seed1[frozen_dims]: dev 月率 -0.22，plateau 6/6（可估）
+[21:00:50] heart retrain_seed2[own_top5]: dev 月率 -0.30，plateau 6/6（可估）
+[21:00:50] heart retrain_seed2[frozen_dims]: dev 月率 -0.51，plateau 6/6（可估）
+[21:00:51] CSV 已写 139 行 → D:\code\bioinformatics\repro\results\m8c_retrain_downstream_stability.csv
+[21:00:51] summary txt 已写 → D:\code\bioinformatics\repro\results\m8c_retrain_downstream_stability_summary.txt
+Traceback (most recent call last):
+  File "D:\code\bioinformatics\repro\scripts\76_m8c_retrain_downstream_stability.py", line 762, in <module>
+    main()
+  File "D:\code\bioinformatics\repro\scripts\76_m8c_retrain_downstream_stability.py", line 756, in main
+    with open(LOG_OUT, "w", encoding="utf-8") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'D:\\code\\bioinformatics\\repro\\results\\m8c_retrain_downstream_stabil
+ity.log'

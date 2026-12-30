@@ -1,0 +1,42 @@
+P3 统一打分函数包（task119）：SM-distance / Age-drift / Identity-preservation / M-escape
+定义：sm_distance=1−R_SM（0=SM 锚点,1=老年,<0=更年轻）；identity_preservation=clip(1−identity_cost,0,1)；m_escape=−ΔM/span（肾 0.432z / 脑 0.226 / 扰动 Mmod SD；正=向幼稚）
+阈值：corridor sm_distance≤0.5 & identity_preservation≥0.5 & m_escape≤1；M_escape>1 判 M_escape；id<0.5 判 identity_fail
+
+统一表 416 行；cohort 计数：
+cohort
+Sengstack_Perturbseq_IMR90      371
+Browder_10m_190985               12
+GSE224438_SVZ_targeted           11
+Browder_7m_190983                 6
+Browder_1m_190984                 6
+GSE144600_liver_4F_sustained      4
+GSE165177_part2                   4
+GSE165177_exp1                    2
+
+== SVZ 细胞级三轴判定（肾 z 口径） ==
+           unit  sm_distance  identity_preservation  m_escape_kidney  m_escape_brain   verdict_kidney    verdict_brain
+       aNSC_NPC       -1.095                  0.810            0.031          -0.189 corridor_A_reset corridor_A_reset
+      astrocyte        0.374                  0.499           -0.079           0.198    identity_fail    identity_fail
+    endothelial        0.684                  0.888            0.003          -0.024       no_A_reset       no_A_reset
+      ependymal        1.043                  0.455           -0.140           0.215    identity_fail    identity_fail
+      microglia        0.648                  0.692            0.104           0.064       no_A_reset       no_A_reset
+          mural        0.977                  0.571           -0.095           0.043       no_A_reset       no_A_reset
+     neuroblast        0.601                  0.792           -0.014          -0.123       no_A_reset       no_A_reset
+         neuron        4.661                  1.000           -0.248           1.131       no_A_reset         M_escape
+oligodendrocyte        0.823                  1.000           -0.023           0.022       no_A_reset       no_A_reset
+  proliferating       -1.913                  1.000            0.107          -0.241 corridor_A_reset corridor_A_reset
+           qNSC       -2.613                  0.000           -0.288           2.569    identity_fail         M_escape
+
+== Hishida 持续 4F ==
+      unit  age_drift_delta  identity_preservation  m_escape_kidney verdict_kidney
+hepatocyte            1.292                   0.00            1.405       M_escape
+    immune            1.207                   0.15            0.908  identity_fail
+   kupffer            0.857                   0.00            1.614       M_escape
+ lsec_like            1.708                   0.00            2.127       M_escape
+
+== 阈值敏感性（SVZ：identity_cost 阈值 0.4/0.5/0.6；M 边界 0.432z 固定） ==
+  identity_cost<0.4: corridor 2/11
+  identity_cost<0.5: corridor 2/11
+  identity_cost<0.6: corridor 3/11
+
+局限：跨队列签名/尺度不可直接比较绝对值；bulk 多无 SM 年龄参照或 identity 读数；阈值均为操作性（0.5 SD、20% 边界、R_SM 0.5），非预注册等效检验。

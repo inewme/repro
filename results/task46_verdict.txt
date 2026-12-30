@@ -1,0 +1,6 @@
+NOT SUPPORTED
+pred1=False
+pred2=True
+pred3=True
+exp1_rep=True
+d_mptr=-0.04469861105319177

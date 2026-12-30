@@ -1,0 +1,6 @@
+model,metric,value,n_cells
+elastic_net_all_genes,age_R2_oof,0.471,17587
+elastic_net_all_genes,age_spearman_oof,0.668,17587
+elastic_net_all_genes,identity_leakage_eta2,0.306,17587
+A_axis_signature_score,age_spearman,0.39,21647
+A_axis_signature_score,identity_leakage_eta2,0.448,21647

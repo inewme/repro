@@ -1,0 +1,55 @@
+P0 多尺度一致性审计（task117）：repro 走廊 vs axis2 TOST/δ_bio 目标象限
+axis2 判定：δ_bio=10% 参考跨度；LOO σ0；hw=t0.95,df·σ0；bio 口径三态
+
+== 1. axis2 stage5 SVZ 动物级谱系（primary 6 只 old_Dox；bio 口径） ==
+   lineage  n_primary_animals  n_deltaA_neg  n_pA_raw_lt05  n_pA_holm_lt05  median_delta_A  n_dM_bio_equivalent  n_dM_bio_not_equivalent  n_dM_bio_insufficient_power  n_dF_bio_equivalent  n_target_quadrant_bio  n_quadrant_rows_bio
+   ASC_Lin                  6             2              0               0          336.79                    0                        0                            6                    0                      0                    6
+IMMUNE_Lin                  6             3              0               0          -72.33                    0                        6                            0                    0                      0                    6
+NEURON_Lin                  6             3              0               0          631.28                    0                        0                            6                    0                      0                    6
+   OLG_Lin                  6             6              1               0         -292.26                    6                        0                            0                    0                      0                    6
+  VASC_Lin                  6             5              0               0         -817.96                    0                        0                            6                    0                      0                    6
+合计 target_quadrant(bio) = 0/30
+
+== 2. repro 细类型 × 多尺度对齐（细胞级/动物级/per-mouse/肾 z/脑 M_brain/axis2 谱系） ==
+             ct axis2_lineage mapping_quality  cell_A_reset_ok  cell_identity_cost  cell_safe_window animal_A_verdict  animal_A_shift_SD  pm_identity_cost pm_identity_ok  kidney_boundary_ratio  brain_boundary_ratio  loose_corridor_3axis
+       aNSC_NPC       ASC_Lin           exact             True               0.190              True          missing                NaN            -0.382           True                  0.031                 0.189                 False
+      astrocyte       ASC_Lin           exact             True               0.501             False               保持             -0.386             0.389           True                  0.079                 0.198                  True
+    endothelial      VASC_Lin           exact             True               0.112              True               保持             -0.206             0.194           True                  0.003                 0.024                  True
+      ependymal      excluded        excluded             True               0.545             False          missing                NaN             0.561          False                  0.140                 0.215                 False
+      microglia    IMMUNE_Lin           exact             True               0.308              True               保持             -0.185             0.217           True                  0.104                 0.064                  True
+          mural      VASC_Lin           exact             True               0.429              True          missing                NaN             0.291           True                  0.095                 0.043                 False
+     neuroblast    NEURON_Lin           exact             True               0.208              True               保持             -0.161             0.204           True                  0.014                 0.123                  True
+         neuron    NEURON_Lin           exact            False              -0.232             False             不可分离                NaN               NaN            NaN                  0.248                 1.130                 False
+oligodendrocyte       OLG_Lin           exact             True              -0.008              True               保持             -0.072             0.120           True                  0.023                 0.022                  True
+  proliferating       ASC_Lin          approx             True              -0.027              True               反转              0.073            -0.260           True                  0.107                 0.241                 False
+           qNSC       ASC_Lin           exact             True               1.053             False               保持             -0.675             0.909          False                  0.288                 2.568                 False
+
+细胞级 A_reset_ok: 10/11；细胞级 safe_window: 7/11
+动物级 A 方向保持: 6/8（可判定；不可分离 2）
+per-mouse identity ok: 8/11（neuron 不可分离）
+脑 M_brain 边界内: 9/11
+宽松三轴走廊（动物级 A 保持 + per-mouse identity ok + 脑 M 边界内）: 5/11
+严格 axis2 动物级目标象限（ΔA Holm<0.05 + ΔM bio 等效 + ΔF 不降）: 0/30 动物×谱系
+
+== 3. bulk TOST（仅在有参考跨度处；无跨度者只报方向） ==
+          study            system endpoint        contrast  n_ctrl  n_treat   delta  delta_bio  delta_noise     hw         tost_verdict   direction
+      GSE155740    mouse_pancreas    A_pan old+OSKM vs old       5        4  0.2005     0.0691       0.1863 0.3971   insufficient_power     oldward
+      GSE155740    mouse_pancreas    A_kid old+OSKM vs old       5        4 -0.4916     0.0211       0.2252 0.4802   insufficient_power   youngward
+      GSE155740    mouse_pancreas     Mmat old+OSKM vs old       5        4 -0.1024     0.0013       0.1594 0.3398   insufficient_power   youngward
+GSE165177_part2  human_fibroblast     Mmat     MPTR vs Fib       3        7  0.3103     0.0260       0.0396 0.1156   insufficient_power more_mature
+GSE165177_part2  human_fibroblast    A_pan     MPTR vs Fib       3        7 -0.0447        NaN          NaN    NaN not_testable_no_span   youngward
+ GSE165177_exp1  human_fibroblast    A_pan      MPTR vs NC       9        6 -0.1950        NaN          NaN    NaN not_testable_no_span   youngward
+      GSE201710 mouse_bone_marrow    A_pan  OSK vs control       3        3 -0.4718        NaN          NaN    NaN not_testable_no_span   youngward
+      GSE201710 mouse_bone_marrow     Mmat  OSK vs control       3        3 -0.2268        NaN          NaN    NaN not_testable_no_span    immature
+      GSE201710       mouse_liver    A_pan  OSK vs control       4        5 -0.0743        NaN          NaN    NaN not_testable_no_span   youngward
+      GSE201710       mouse_liver     Mmat  OSK vs control       4        5 -0.0641        NaN          NaN    NaN not_testable_no_span    immature
+      GSE201710        mouse_skin    A_pan  OSK vs control       4        5 -0.1488        NaN          NaN    NaN not_testable_no_span   youngward
+      GSE201710        mouse_skin     Mmat  OSK vs control       4        5  0.0194        NaN          NaN    NaN not_testable_no_span more_mature
+      GSE201710      mouse_spleen    A_pan  OSK vs control       4        5  0.1416        NaN          NaN    NaN not_testable_no_span     oldward
+      GSE201710      mouse_spleen     Mmat  OSK vs control       4        5 -0.2848        NaN          NaN    NaN not_testable_no_span    immature
+
+解读（如实）：
+- 尺度差异是核心：repro 细胞级 A 复位多数类型，但动物级 A 方向保持 6/8（可判定；m2b 原表 9 个 reset-tested 类型中 6 保持、1 反转、2 不可分离），axis2 动物级伪批量 TOST 目标象限 0/30；OLG_Lin 虽 ΔM 6/6 bio 等效，但 ΔA Holm 后无显著。
+- repro 自身 per-mouse identity 与动物级 A 叠加后，宽松三轴走廊类型数见上；严格 TOST 口径下无类型/谱系满足完整 A-only 目标象限。
+- 结论限定：'M 几乎不变' 在部分类型/谱系（如 OLG_Lin 6/6 bio 等效）有等效证据，但'A 显著复位 + M 等效 + 身份不降'三条件同时成立在动物级 TOST 下尚未实现；细胞级阳性不能直接等同于动物级 A-only 成功。
+- bulk：GSE155740 A_pan 与 A_kid 口径不一致（均 insufficient_power，n=4-5 噪声大）；MPTR 的 Mmat 变化幅度（+0.31）远超 10% Fib→iPSC 跨度（0.026），但小样本噪声使 TOST 判insufficient_power；方向为更成熟而非幼稚——需区分'不向幼稚逃逸'与'M 完全不变'。

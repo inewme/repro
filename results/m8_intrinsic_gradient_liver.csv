@@ -1,0 +1,7 @@
+ct,ct_rough,n_cells,S_P1,S_3w,S_P56,slope_dev,slope_plat,slope_ratio,inflection_week,inflection_norm,S_P56_sd,n_P56,plateau_ok,stable_ok,sm_anchor_ok
+DCT,cholangiocyte,5558,-1.021,-0.135,0.238,0.3095,0.0746,0.241,3.0,0.375,0.182,289,True,True,True
+PT,hepatocyte,13852,-0.439,1.489,2.128,0.6741,0.1277,0.189,1.0,0.125,0.578,7517,True,False,False
+lymphocyte,immune,14172,-0.585,-0.042,0.237,0.1897,0.056,0.295,1.0,0.125,0.18,2713,True,True,True
+macrophage,kupffer,12425,-0.386,-0.029,0.255,0.1248,0.0568,0.455,3.0,0.375,0.22,846,True,True,True
+endothelial,lsec,5116,-0.245,0.048,0.269,0.1025,0.0442,0.431,3.0,0.375,0.156,3200,True,True,True
+fibroblast,stellate,1677,-0.476,0.022,0.27,0.1742,0.0496,0.285,0.43,0.05375,0.17,140,True,True,True

@@ -1,0 +1,40 @@
+M2b 动物级重测：SVZ targeted cohort（GSE224438, Xu et al. Nat Aging 2024）
+执行日期：2026-12-18。脚本：scripts/76_m2b_animal_level_svz.py（+ scripts/76a_export_cioskkm_meta.R 导出作者 meta）。
+
+== 动物身份证据链 ==
+- GEO/BioSample：GSM7022371-76 与 SAMN3305317x 只有 tissue/genotype/treatment 三个 characteristics，无动物标注；GEO raw lane 为 multiplexed 10x（每 lane 为 2-6 只 MULTI-seq 标记小鼠的合并池），仅凭 GEO 无法恢复 per-cell 动物身份。
+- 论文（Nat Aging 2024, PMID 38553564）：Methods 明确每 lane 合并 2-6 只小鼠、动物→lane 分配见论文 Supplementary Table 1；Fig 4f 图注 targeted scRNA 队列 = n=5 young / n=6 old / n=6 old+OSKM(SVZ) 只小鼠（2 次独立实验；作者 UMAP 16,291 singlet 细胞）。
+- 作者 Zenodo 记录说明：svz_ciOSKM_toshare.rds 的 MULTI_classification_rescued = mouse ID (biological replicate)（MULTI-seq 去多路分解）。动物身份可由作者发布的 per-cell metadata 恢复。
+- Zenodo v1（10626910）的该文件截断损坏（gzip 流缺尾部；v2 记录官方确认 'replaced a corrupted file'）；本分析用 v2（12613762）完整文件并校验 md5 = f327804d131b645312f7b6f4d32a64a7。仅取 barcode→mouse 映射；分析细胞仍为冻结管线 qc.h5ad。
+
+== 每条件动物数 ==
+- 作者对象全量 old_Dox: n=6 只 (D-L0112-28.1-M-lane3-Dox-ACCAATGC;F-L0116-28.1-F-lane3-Dox-CGAACAAG;H-L125-27.4-M-lane3-Dox-GAAGCTTG;L-L131-27.4-F-lane6-Dox-AAGGCTAG;N-L128-27.4-F-lane6-Dox-AACCGAAC;P-L133-26.3-M-lane6-Dox-GAATCAGG；含 Negative/Doublet 等不可归属标签时已按 ID 去重)
+- 作者对象全量 old_untr: n=6 只 (C-L0111-28.1-M-lane2-untr-CTCTAGAC;E-L0114-28.1-M-lane2-untr-AGTTGCGT;G-L0117-28.1-F-lane2-untr-GTACCTGT;M-L126-27.4-M-lane5-untr-CAGTTAGG;O-L132-27.4-F-lane5-untr-AAGCAGTC;Q-L0108-28.8-M-lane5-untr-ACTCGAAG；含 Negative/Doublet 等不可归属标签时已按 ID 去重)
+- 作者对象全量 young_untr: n=5 只 (A-1108L-3.9-M-lane1-untr-TGTGATGG;B-1110L-3.9-M-lane1-untr-TCAATGGC;I-1114L-4.0-F-lane4-untr-AAGTACGC;J-1115L-4.0-F-lane4-untr-ATTCGCAC;K-1116L-4.0-F-lane4-untr-GAGTCGAT；含 Negative/Doublet 等不可归属标签时已按 ID 去重)
+- young_control: 匹配到冻结管线动物 n=5 （IDs: A-1108L-3.9-M-lane1-untr-TGTGATGG;B-1110L-3.9-M-lane1-untr-TCAATGGC;I-1114L-4.0-F-lane4-untr-AAGTACGC;J-1115L-4.0-F-lane4-untr-ATTCGCAC;K-1116L-4.0-F-lane4-untr-GAGTCGAT）；冻结细胞 12905 中作者 singlet 匹配 9904（76.7%）
+- old_control: 匹配到冻结管线动物 n=6 （IDs: C-L0111-28.1-M-lane2-untr-CTCTAGAC;E-L0114-28.1-M-lane2-untr-AGTTGCGT;G-L0117-28.1-F-lane2-untr-GTACCTGT;M-L126-27.4-M-lane5-untr-CAGTTAGG;O-L132-27.4-F-lane5-untr-AAGCAGTC;Q-L0108-28.8-M-lane5-untr-ACTCGAAG）；冻结细胞 5175 中作者 singlet 匹配 3091（59.7%）
+- old_reprogrammed: 匹配到冻结管线动物 n=6 （IDs: D-L0112-28.1-M-lane3-Dox-ACCAATGC;F-L0116-28.1-F-lane3-Dox-CGAACAAG;H-L125-27.4-M-lane3-Dox-GAAGCTTG;L-L131-27.4-F-lane6-Dox-AAGGCTAG;N-L128-27.4-F-lane6-Dox-AACCGAAC;P-L133-26.3-M-lane6-Dox-GAATCAGG）；冻结细胞 4552 中作者 singlet 匹配 3240（71.2%）
+
+== 动物级 vs 细胞级（9 reset-tested 类型）==
+口径：每动物×类型 >= 10 细胞取 sig_score 均值（pseudo-bulk 型）；shift = median(rp 动物) - median(oc 动物)，除以细胞级池化 old_control SD（与主分析可比）；负 = 年轻向。动物数 <3/组时不做推断检验（如实标注）。
+
+| 类型 | orig(细胞级) | 动物级 shift | 动物数 oc/rp/yc | shift_to_young(分数) | 推断 | verdict |
+|---|---|---|---|---|---|---|
+| astrocyte | -0.282 | -0.386 | 4/3/5 | +0.52 | MWU+Welch | 保持 |
+| endothelial | -0.153 | -0.206 | 6/6/5 | +0.26 | MWU+Welch | 保持 |
+| microglia | -0.172 | -0.185 | 6/6/5 | +0.35 | MWU+Welch | 保持 |
+| neuroblast | -0.171 | -0.161 | 6/6/5 | +0.44 | MWU+Welch | 保持 |
+| neuron | +1.478 | n/a | 0/3/5 | n/a | none(n<3 animals/group) | 不可分离 |
+| oligodendrocyte | -0.050 | -0.072 | 6/6/5 | +0.27 | MWU+Welch | 保持 |
+| opc | -0.945 | n/a | 0/0/0 | n/a | none(n<3 animals/group) | 不可分离 |
+| proliferating | -0.223 | +0.073 | 5/6/5 | +0.35 | MWU+Welch | 反转 |
+| qNSC | -1.253 | -0.675 | 5/5/5 | +3.04 | MWU+Welch | 保持 |
+
+verdict 分布（主口径）：保持 6/9、弱化 0/9、反转 1/9、不可分离 2/9。
+敏感性口径（每动物×类型 >=1 细胞）与主口径的 verdict 差异见 csv（_sens 列）。
+
+== 局限（如实） ==
+- 动物身份来自作者 MULTI-seq 去多路分解的 per-cell 标注（Zenodo 记录说明），不是 GEO 原始元数据；匹配率 = 作者 singlet 过滤后与冻结 QC 细胞的交集，未匹配细胞（作者 QC 剔除或 hash 不可归属）不进入动物级重测，可能引入选择偏差。
+- 每条件动物数由作者标注决定；若 <3/组则只有描述性方向，无推断检验。
+- 主稿 Methods 称 SVZ 分析用 A-500 签名，但冻结管线（12/46/69）实际用脑衰老签名 top200；本重测照抄冻结管线口径。
+- 本分析只新增结果文件与脚本，不改论文正文。

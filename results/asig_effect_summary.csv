@@ -1,0 +1,16 @@
+﻿group,comparison,dA_sig,p_or_note,source
+延长寿命干预（阳性参照）,HSC lifelong CR (GSE284988),-0.287,p=0.005,paper_core L815
+延长寿命干预（阳性参照）,Rapamycin+Acarbose lifelong (f),-0.641,p=0.025,paper_core L804
+完整程序·老年漂移底物,"OSKM SVZ sc (GSE224438, 12ct median)",-0.376,8/9 ct sig,reprogram_a_axis_brain_v1.csv
+完整程序·老年漂移底物,"OSKM aged cortex spatial (Sun2024, 4ct mouse-avg)",-0.053,12/15 toward,preregistered_sun2024
+短程/不完全程序（阴性链）,full reprog young MEF iPSC (GSE106340),0.036,flat (ref D0),a_axis_kinetics_gse106340.csv
+短程/不完全程序（阴性链）,single-TF screen hits (task36),-0.003,p=0.323,preregistered_pnas2025
+短程/不完全程序（阴性链）,liver bulk EZH2 aged (task36-6),-0.017,p=0.977,liver_bulk_ezh2_asig.csv
+短程/不完全程序（阴性链）,OSKM young pancreas (task37),0.092,p=5.75e-76,preregistered_gse188819
+短程/不完全程序（阴性链）,SOKM aged adipo (task41),0.051,p=7.6e-181,preregistered_gse176206
+短程/不完全程序（阴性链）,SOKM young adipo (task41),0.039,p=4.8e-80,preregistered_gse176206
+短程/不完全程序（阴性链）,SOKM aged MSC (task41),0.155,p~0,preregistered_gse176206
+短程/不完全程序（阴性链）,SOKM young MSC (task41),0.135,p~0,preregistered_gse176206
+临床锚点（对照，非重编程）,AD vs Control donor-level (task40),-0.009,p=0.111,preregistered_ad_scna_anchors
+临床锚点（对照，非重编程）,cerulein vs WT young pancreas (task37),0.131,0.122 vs -0.009,preregistered_gse188819
+例外（如实展示）,SVZ neuron (反向例外),3.661,5.5e-7,reprogram_a_axis_brain_v1.csv

@@ -1,0 +1,91 @@
+A5 三轴干预地图（task114）：(A 复位, ΔM/M-escape, identity cost)
+统一 M-escape 边界 = 0.432 肾参照 z（20% 全重编程，task107 冻结）
+
+== 1. 单细胞层（有 M 投影：SVZ 12 类 + Hishida 4 类） ==
+      intervention            unit  A_shift_SD   R_SM  identity_cost  delta_M  delta_escape  M_boundary_ratio  E_boundary_ratio           three_axis_call
+    OSKM_pulse_SVZ        aNSC_NPC      -0.176  2.095          0.190  -0.0134       -0.0981             0.031             0.227 corridor_A_reset_M_within
+    OSKM_pulse_SVZ       astrocyte      -0.282  0.626          0.501   0.0340        0.1174             0.079             0.272 corridor_A_reset_M_within
+    OSKM_pulse_SVZ     endothelial      -0.153  0.316          0.112  -0.0013        0.1123             0.003             0.260 corridor_A_reset_M_within
+    OSKM_pulse_SVZ       ependymal       0.068 -0.043          0.545   0.0603       -0.3181             0.140             0.737         no_reset_M_within
+    OSKM_pulse_SVZ       microglia      -0.172  0.352          0.308  -0.0450        0.0862             0.104             0.200 corridor_A_reset_M_within
+    OSKM_pulse_SVZ           mural      -0.003  0.023          0.429   0.0412       -0.0892             0.095             0.207 corridor_A_reset_M_within
+    OSKM_pulse_SVZ      neuroblast      -0.171  0.399          0.208   0.0059        0.0570             0.014             0.132 corridor_A_reset_M_within
+    OSKM_pulse_SVZ          neuron       1.478 -3.661         -0.232   0.1071        0.3903             0.248             0.904         no_reset_M_within
+    OSKM_pulse_SVZ oligodendrocyte      -0.050  0.177         -0.008   0.0101        0.0161             0.023             0.037 corridor_A_reset_M_within
+    OSKM_pulse_SVZ             opc         NaN    NaN            NaN   0.2300        0.3769             0.533             0.873         no_reset_M_within
+    OSKM_pulse_SVZ   proliferating      -0.223  2.913         -0.027  -0.0462       -0.1369             0.107             0.317 corridor_A_reset_M_within
+    OSKM_pulse_SVZ            qNSC      -1.253  3.613          1.053   0.1243        0.3595             0.288             0.832 corridor_A_reset_M_within
+4F_sustained_liver      hepatocyte       1.292    NaN          2.861   0.1036        0.6071             0.240             1.405         escape_no_A_reset
+4F_sustained_liver          immune       1.207    NaN          0.850  -0.1227        0.3921             0.284             0.908         no_reset_M_within
+4F_sustained_liver         kupffer       0.857    NaN          2.106   0.1020        0.6974             0.236             1.614         escape_no_A_reset
+4F_sustained_liver       lsec_like       1.708    NaN          2.750  -0.0530        0.9187             0.123             2.127         escape_no_A_reset
+
+三轴分类计数：
+three_axis_call
+corridor_A_reset_M_within    9
+no_reset_M_within            4
+escape_no_A_reset            3
+
+相关检验（Spearman，描述性）：
+  SVZ only         identity_cost  vs delta_escape   n=11 rho=-0.009 p=0.979
+  SVZ only         identity_cost  vs delta_M        n=11 rho=+0.427 p=0.19
+  SVZ only         A_shift_SD     vs delta_escape   n=11 rho=-0.145 p=0.67
+  SVZ only         R_SM           vs delta_escape   n=11 rho=+0.018 p=0.958
+  SVZ+4F combined  identity_cost  vs delta_escape   n=15 rho=+0.586 p=0.0218
+  SVZ+4F combined  identity_cost  vs delta_M        n=15 rho=+0.157 p=0.576
+  SVZ+4F combined  A_shift_SD     vs delta_escape   n=15 rho=+0.518 p=0.048
+  SVZ+4F combined  R_SM           vs delta_escape   n=11 rho=+0.018 p=0.958
+
+== 2. Bulk 层（A_pan vs Mmat；ΔA<0 年轻向，ΔMmat<0 向幼稚逃逸） ==
+          study                system     dose_duration        contrast  n  delta_A  p_A_one_sided  R_SM_A  delta_Mmat  p_Mmat_two_sided  A_youngward  M_escape_dir
+      GSE155740        mouse_pancreas 1 cycle (58w old) old+OSKM vs old  4   0.2005       0.787584  -0.267     -0.1024          0.258066        False          True
+ GSE165177_exp1              human_O1          MPTR 17d      MPTR vs NC  1  -0.0555            NaN     NaN     -0.0891               NaN         True          True
+ GSE165177_exp1              human_O2       MPTR 13,17d      MPTR vs NC  2  -0.0145            NaN     NaN      0.2383               NaN         True         False
+ GSE165177_exp1              human_O3    MPTR 13,15,17d      MPTR vs NC  3  -0.3542            NaN     NaN      0.0965               NaN         True         False
+ GSE165177_exp1          human_pooled       MPTR pooled      MPTR vs NC  6  -0.1950       0.094755     NaN      0.1191          0.123081         True         False
+GSE165177_part2              human_O1          MPTR 10d     MPTR vs Fib  1  -0.5925            NaN     NaN      0.1267               NaN         True         False
+GSE165177_part2              human_O2       MPTR 10,13d     MPTR vs Fib  2   0.0191            NaN     NaN      0.2846               NaN        False         False
+GSE165177_part2              human_O3 MPTR 10,13,15,17d     MPTR vs Fib  4   0.1556            NaN     NaN      0.3766               NaN        False         False
+GSE165177_part2          human_pooled       MPTR pooled     MPTR vs Fib  7  -0.0447       0.364334     NaN      0.3103          0.000091         True         False
+      GSE201710     mouse_bone_marrow    OSK continuous  OSK vs control  3  -0.4718       0.028668     NaN     -0.2268          0.039830         True          True
+      GSE201710           mouse_liver    OSK continuous  OSK vs control  5  -0.0743       0.376714     NaN     -0.0641          0.502633         True          True
+      GSE201710            mouse_skin    OSK continuous  OSK vs control  5  -0.1488       0.093947     NaN      0.0194          0.836297         True         False
+      GSE201710          mouse_spleen    OSK continuous  OSK vs control  5   0.1416       0.940353     NaN     -0.2848          0.274925        False          True
+ GSE_10m_190985          mouse_Kidney     cyclic 4F 10m   4F_dox-4F_non  3  -0.1009       0.334551     NaN      0.0051          0.966956         True         False
+ GSE_10m_190985          mouse_Kidney     cyclic 4F 10m   B6_dox-B6_non  2  -0.0121       0.486311     NaN      0.2589          0.310867         True         False
+ GSE_10m_190985           mouse_Liver     cyclic 4F 10m   4F_dox-4F_non  3   0.1306       0.954411     NaN      0.0174          0.913226        False         False
+ GSE_10m_190985           mouse_Liver     cyclic 4F 10m   B6_dox-B6_non  2  -0.1031       0.421633     NaN      0.4080          0.563616         True         False
+ GSE_10m_190985            mouse_Lung     cyclic 4F 10m   4F_dox-4F_non  3  -0.1109       0.375102     NaN      0.0266          0.890695         True         False
+ GSE_10m_190985            mouse_Lung     cyclic 4F 10m   B6_dox-B6_non  2   0.1162       0.749707     NaN     -0.0179          0.931651        False          True
+ GSE_10m_190985 mouse_Skeletal_Muscle     cyclic 4F 10m   4F_dox-4F_non  3  -0.5634       0.160922     NaN      0.0937          0.635602         True         False
+ GSE_10m_190985 mouse_Skeletal_Muscle     cyclic 4F 10m   B6_dox-B6_non  2  -0.2656       0.310188     NaN      0.0198          0.723548         True         False
+ GSE_10m_190985            mouse_Skin     cyclic 4F 10m   4F_dox-4F_non  3  -0.1129       0.291454     NaN      0.4819          0.135021         True         False
+ GSE_10m_190985            mouse_Skin     cyclic 4F 10m   B6_dox-B6_non  2  -0.4563       0.146312     NaN      0.3343          0.218442         True         False
+ GSE_10m_190985          mouse_Spleen     cyclic 4F 10m   4F_dox-4F_non  3  -0.4897       0.084466     NaN     -0.0132          0.892468         True          True
+ GSE_10m_190985          mouse_Spleen     cyclic 4F 10m   B6_dox-B6_non  2   0.4859       0.877373     NaN     -0.0954          0.455461        False          True
+  GSE_1m_190984          mouse_Kidney      cyclic 4F 1m old_dox-old_non  3  -0.1743       0.290115   0.179     -0.1492          0.555179         True          True
+  GSE_1m_190984           mouse_Liver      cyclic 4F 1m old_dox-old_non  3  -0.0661       0.366094   0.146      0.5178          0.196447         True         False
+  GSE_1m_190984            mouse_Lung      cyclic 4F 1m old_dox-old_non  3   0.1097       0.613044  -0.098     -0.0514          0.786275        False          True
+  GSE_1m_190984          mouse_Muscle      cyclic 4F 1m old_dox-old_non  3   0.0078       0.513025  -0.017     -0.1532          0.325540        False          True
+  GSE_1m_190984            mouse_Skin      cyclic 4F 1m old_dox-old_non  3  -0.5359       0.106015   0.993     -0.5586          0.180482         True          True
+  GSE_1m_190984          mouse_Spleen      cyclic 4F 1m old_dox-old_non  3   0.1367       0.623419  -0.303     -0.2718          0.140386        False          True
+  GSE_7m_190983          mouse_Kidney      cyclic 4F 7m      4F-Control  5  -0.0353       0.434985     NaN      0.1412          0.182643         True         False
+  GSE_7m_190983           mouse_Liver      cyclic 4F 7m      4F-Control  5  -0.2197       0.179811     NaN      0.3440          0.016199         True         False
+  GSE_7m_190983            mouse_Lung      cyclic 4F 7m      4F-Control  5   0.1280       0.649803     NaN      0.0162          0.918578        False         False
+  GSE_7m_190983 mouse_Skeletal_Muscle      cyclic 4F 7m      4F-Control  5   0.2603       0.858002     NaN      0.1876          0.377342        False         False
+  GSE_7m_190983            mouse_Skin      cyclic 4F 7m      4F-Control  5  -0.2054       0.265931     NaN      0.5535          0.014515         True         False
+  GSE_7m_190983          mouse_Spleen      cyclic 4F 7m      4F-Control  5  -0.2179       0.255490     NaN      0.0689          0.062343         True         False
+
+Bulk 方向汇总（按研究）：
+  GSE155740        n= 1 A 年轻向 0/1；M 逃逸方向(ΔMmat<0) 1/1；M 更成熟(ΔMmat>0) 0/1
+  GSE165177_exp1   n= 4 A 年轻向 4/4；M 逃逸方向(ΔMmat<0) 1/4；M 更成熟(ΔMmat>0) 3/4
+  GSE165177_part2  n= 4 A 年轻向 2/4；M 逃逸方向(ΔMmat<0) 0/4；M 更成熟(ΔMmat>0) 4/4
+  GSE201710        n= 4 A 年轻向 3/4；M 逃逸方向(ΔMmat<0) 3/4；M 更成熟(ΔMmat>0) 1/4
+  GSE_10m_190985   n=12 A 年轻向 9/12；M 逃逸方向(ΔMmat<0) 3/12；M 更成熟(ΔMmat>0) 9/12
+  GSE_1m_190984    n= 6 A 年轻向 3/6；M 逃逸方向(ΔMmat<0) 5/6；M 更成熟(ΔMmat>0) 1/6
+  GSE_7m_190983    n= 6 A 年轻向 4/6；M 逃逸方向(ΔMmat<0) 0/6；M 更成熟(ΔMmat>0) 6/6
+
+解读（如实）：
+- 走廊 vs 越界：SVZ 12/12 类型 |ΔM| 与 |Δescape| 均在 0.432z 边界内；Hishida 持续 4F 4/4 identity_break 且 escape 3/4 越界（1.41-2.13x 边界），但 M_coord 方向混合（2 升 2 降）。
+- identity cost 与 escape 的相关在 SVZ 内较弱（见上表 rho/p）；合并 4F 后由 4F 高代价+高 escape 拉动，不能替代独立样本检验。
+- 结论限定：三轴地图是描述性定位，不构成因果/统计显著倒 U 的证明；支持'持续强诱导落在越界区、短暂/间歇多数落在走廊内'的方向性分离。

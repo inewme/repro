@@ -1,0 +1,11 @@
+cohort,lane_id,gsm,geo_title,soft_treatment,meta_treatment,condition_used,conditions_per_lane,conditions_in_lane,n_cells_raw,n_cells_qc
+svz_targeted,L1,GSM7022371,"SVZ-targeted reprogramming, lane 1 (multiplexed scRNA-seq)",young control,young_control,young_control,1,young_control,3219,3058
+svz_targeted,L2,GSM7022372,"SVZ-targeted reprogramming, lane 2 (multiplexed scRNA-seq)",old control,old_control,old_control,1,old_control,3009,2832
+svz_targeted,L3,GSM7022373,"SVZ-targeted reprogramming, lane 3 (multiplexed scRNA-seq)",old with SVZ-targeted reprogramming,old_svz_reprogrammed,old_reprogrammed,1,old_reprogrammed,1581,1471
+svz_targeted,L4,GSM7022374,"SVZ-targeted reprogramming, lane 4 (multiplexed scRNA-seq)",young control,young_control,young_control,1,young_control,10165,9847
+svz_targeted,L5,GSM7022375,"SVZ-targeted reprogramming, lane 5 (multiplexed scRNA-seq)",old control,old_control,old_control,1,old_control,2715,2343
+svz_targeted,L6,GSM7022376,"SVZ-targeted reprogramming, lane 6 (multiplexed scRNA-seq)",old with SVZ-targeted reprogramming,old_svz_reprogrammed,old_reprogrammed,1,old_reprogrammed,3159,3081
+whole_body,WB1,GSM7022367,"Whole-body reprogramming, cohort 1 (multiplexed scRNA-seq)",old control and old with whole-body reprogramming,old_control_and_old_reprogrammed,whole_body_mixed,1,whole_body_mixed,10842,10141
+whole_body,WB2,GSM7022368,"Whole-body reprogramming, cohort 2, lane 1 (multiplexed scRNA-seq)","young control, old control, and old with whole-body reprogramming",young_control_old_control_old_reprogrammed,whole_body_mixed,1,whole_body_mixed,3006,2793
+whole_body,WB3,GSM7022369,"Whole-body reprogramming, cohort 2, lane 2 (multiplexed scRNA-seq)","young control, old control, and old with whole-body reprogramming",young_control_old_control_old_reprogrammed,whole_body_mixed,1,whole_body_mixed,2715,2548
+whole_body,WB4,GSM7022370,"Whole-body reprogramming, cohort 2, lane 3 (multiplexed scRNA-seq)","young control, old control, and old with whole-body reprogramming",young_control_old_control_old_reprogrammed,whole_body_mixed,1,whole_body_mixed,8182,7885

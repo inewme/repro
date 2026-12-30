@@ -1,0 +1,18 @@
+organ,scope,ct,n,spearman_M_vs_stage,p,spearman_M_vs_age_adult
+liver,pooled,_all,52800,-0.4278,0.0,
+liver,per_ct,DCT,5558,-0.2034,5.4463155346007715e-53,
+liver,per_ct,PT,13852,-0.6684,0.0,
+liver,per_ct,endothelial,5116,-0.3216,1.843069414012289e-123,
+liver,per_ct,fibroblast,1677,-0.2075,9.263004988437357e-18,
+liver,per_ct,lymphocyte,14172,-0.084,1.3083270310256607e-23,
+liver,per_ct,macrophage,12425,-0.2323,7.981211940452893e-152,
+heart_10x,pooled,_all,7667,,9.251891899510203e-06,-0.0506
+heart_10x,per_ct,PT,281,,1.5896723829289672e-19,0.5042
+heart_10x,per_ct,endothelial,3556,,1.681668590375495e-17,-0.1421
+heart_10x,per_ct,fibroblast,2143,,7.211910930656858e-30,0.2417
+heart_10x,per_ct,lymphocyte,865,,0.004450078013779997,0.0966
+heart_10x,per_ct,macrophage,76,,0.007359512628041783,-0.3051
+heart_10x,per_ct,mesangial,332,,0.08574701474614665,0.0944
+heart_10x,per_ct,rare_others,414,,0.6597028458362428,-0.0217
+heart_SS2,pooled,_all,9669,,1.5660264353303022e-35,0.126
+heart_dev(GSE122706 pseudo-bulk),dev,_all,4,,0.6,-0.4

@@ -1,0 +1,16 @@
+family,enriched_in,q_bh,odds_ratio,perturbseq_tfs,perturbseq_calls
+Heat-shock/other,identity,0.5008305165686705,0.7664,"HSF1,HSF2,HSF4,NFKB1,NFKB2",HSF1:no_reset;HSF2:no_reset;HSF4:no_reset;NFKB1:no_reset;NFKB2:no_reset
+Forkhead,closing,0.5008305165686705,1.9658,"FOXA2,FOXA3,FOXC1,FOXD2,FOXF2,FOXI1,FOXO4,FOXP1,FOXP2","FOXA2:no_reset;FOXA3:no_reset;FOXC1:no_reset;FOXD2:no_reset;FOXF2:no_reset;FOXI1:no_reset;FOXO4:no_reset;FOXP1:no_reset;FOXP2:no_reset,safe"
+Interferon/IRF,closing,0.7907622785110358,1.1002,"IRF4,IRF5,IRF7,STAT1,STAT3,Stat4","IRF4:no_reset;IRF5:no_reset;IRF7:no_reset;STAT1:no_reset;STAT3:no_reset,safe;Stat4:identity_break,no_reset"
+AP-1,closing,0.7907622785110358,1.1004,"ATF7,BATF3,FOSL1","ATF7:no_reset;BATF3:no_reset;FOSL1:no_reset,safe"
+Homeobox/TALE,closing,0.7907622785110358,inf,"Alx1,Arx,DLX6,Dlx2,Dlx4,Dlx5,HOXA1,HOXA2,HOXA6,HOXB13,HOXB4","Alx1:no_reset;Arx:no_reset;DLX6:no_reset,safe;Dlx2:no_reset;Dlx4:no_reset;Dlx5:no_reset;HOXA1:identity_break,no_reset;HOXA2:no_reset;HOXA6:no_reset;HOXB13:no_reset;HOXB4:no_reset"
+SOX,identity,0.7907622785110358,0.8838,"SOX10,SOX15,SOX2,SOX9,Sox11,Sox17,Sox5,Sox7","SOX10:no_reset,safe;SOX15:no_reset;SOX2:safe;SOX9:no_reset,safe;Sox11:no_reset;Sox17:no_reset;Sox5:no_reset,safe;Sox7:no_reset"
+GATA,closing,0.7907622785110358,1.0742,"GATA1,GATA2,GATA5,Gata3","GATA1:no_reset,safe;GATA2:no_reset;GATA5:no_reset;Gata3:no_reset"
+bHLH,identity,0.7907622785110358,0.8871,"MITF,MYC","MITF:no_reset,safe;MYC:identity_break,no_reset"
+MADS/MEF2,closing,0.7907622785110358,1.0643,"MEF2A,MEF2C,TEAD3",MEF2A:no_reset;MEF2C:safe;TEAD3:no_reset
+Other,closing,0.7907622785110358,inf,"ATF4,ATF6,Arid5a,BSX,CDX1,CDX2,CEBPA,CEBPB","ATF4:no_reset,safe;ATF6:no_reset;Arid5a:no_reset;BSX:no_reset;CDX1:no_reset;CDX2:no_reset;CEBPA:no_reset;CEBPB:no_reset"
+C2H2/ZFP,closing,0.7907622785110358,inf,"CTCF,CTCF,CTCF,CTCFL,EGR1,EGR2,KLF3,KLF4","CTCF:no_reset;CTCF:no_reset;CTCF:no_reset;CTCFL:identity_break,no_reset;EGR1:identity_break,no_reset;EGR2:no_reset;KLF3:no_reset;KLF4:no_reset"
+Nuclear receptor,identity,0.8883497579712389,0.941,"NR4A1,NR4A2",NR4A1:no_reset;NR4A2:no_reset
+Nrf/bZIP,closing,0.8883497579712389,1.0171,"CREB1,CREB3L1,Nfe2l2,Nrf1,XBP1",CREB1:no_reset;CREB3L1:no_reset;Nfe2l2:no_reset;Nrf1:no_reset;XBP1:no_reset
+T-box,identity,0.8883497579712389,0.9769,TBX3,TBX3:no_reset
+ETS,closing,0.8883497579712389,1.0148,"ETS1,ETS2,ETV5",ETS1:no_reset;ETS2:no_reset;ETV5:no_reset

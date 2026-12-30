@@ -1,0 +1,30 @@
+P5 GSE245385 独立体系探索性回放（task126）——P23 冻结判据体外 NSC 版
+数据：65 样本（经 Kaggle 完整取回，gzip/shape/总计数校验通过）；9 只小鼠；映射 940/946/966/967=old、1892/1893/1894/1914/1926=young（Dox-only 组全部 old 机械推导，逐分组与 series matrix title 计数吻合）
+  ('NSC', '6h', 'Dox'): young 0/0, old 4/4 OK
+  ('NSC', '18h', 'Dox'): young 5/5, old 4/4 OK
+  ('NSC', '48h', 'Dox'): young 0/0, old 4/4 OK
+  ('NSC', '6h', 'untr'): young 0/0, old 0/0 OK
+  ('NSC', '18h', 'untr'): young 5/5, old 4/4 OK
+  ('NSC', '48h', 'untr'): young 0/0, old 0/0 OK
+  ('DIFF', '6h', 'Dox'): young 0/0, old 4/4 OK
+  ('DIFF', '18h', 'Dox'): young 0/0, old 4/4 OK
+  ('DIFF', '48h', 'Dox'): young 0/0, old 4/4 OK
+  ('DIFF', '6h', 'untr'): young 5/5, old 4/4 OK
+  ('DIFF', '18h', 'untr'): young 5/5, old 4/4 OK
+  ('DIFF', '48h', 'untr'): young 5/5, old 4/4 OK
+签名命中：A up 315/363, dn 201/227；M imm 490/500, mat 495/500；命中率门槛（≥60%）：通过
+口径：raw counts→CPM→log1p→逐基因 z（65 样本统一基准）→A_sig/Mmat；identity cost 不适用（bulk 培养无逐类型身份读数，如实标注）
+
+medium time  n_young_untr  n_old_untr  n_old_Dox  age_gap_A  age_gap_Mmat  p_agegap_A_two  delta_A_dox  p_A_dox_onesided   R_SM  delta_Mmat_dox  p_Mmat_imm_onesided M_immature_call
+  DIFF  18h             5           4          4     0.0468       -0.1690        0.293058      -0.0593          0.067199  1.268          0.0376             0.761310           False
+  DIFF  48h             5           4          4     0.0598       -0.0933        0.182208      -0.0600          0.130770  1.003          0.0127             0.638084           False
+  DIFF   6h             5           4          4     0.0500       -0.1036        0.384752       0.0414          0.799436 -0.827         -0.0082             0.391852           False
+   NSC  18h             5           4          4     0.1354       -0.0780        0.013001      -0.0288          0.220482  0.213         -0.0335             0.202297           False
+   NSC  48h             0           0          4        NaN           NaN             NaN          NaN               NaN    NaN             NaN                  NaN             NaN
+   NSC   6h             0           0          4        NaN           NaN             NaN          NaN               NaN    NaN             NaN                  NaN             NaN
+
+解读（如实）：
+- 年龄 gap（old untr − young untr）A_sig 应为正（old 更老）——这是小鼠→年龄映射的独立验证：若方向不成立则映射可疑。
+- Dox 效应：ΔA<0 且 R_SM≥0.5 = 年轻向复位；Mmat 单侧 p<0.05 且 Δ<0 才判向幼稚越界；identity cost 无 bulk 读数，本回放只能检验 A 与 M 两轴。
+- 定位：体外 NSC + 短时 Dox（6/18/48h）+ young 3-4 月，非 P23 体内组织严格定义——只作最接近独立体系的探索性回放，不算 P23 严格验证。
+- 局限：Ensembl→symbol 用 gencode vM1（旧注释），命中率如实报告；z 基准为全样本；批次（96 孔位置）未建模；n=3-5/组功效有限。

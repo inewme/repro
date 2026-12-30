@@ -1,0 +1,21 @@
+{
+ "n_cells_qc": 7284,
+ "n_genes": 9507,
+ "K_young": 3,
+ "K_18m": 0,
+ "K_all": 4,
+ "n_young": 3816,
+ "young_anchor_ages": [
+  1.0,
+  3.0
+ ],
+ "platform": "droplet",
+ "ages": [
+  1,
+  3,
+  18,
+  21,
+  24,
+  30
+ ]
+}

@@ -1,0 +1,40 @@
+m8c（第五轮审稿 M4）：scVI 重训（seeds 0–2）下三个下游判定的稳定性
+生成：2026-12-18 21:00
+口径：SM anchor = scripts/10（三段判据逐位）；plateau = scripts/73b（organ-intrinsic）+ scripts/22/51（scArches 投影）；identity cost = scripts/17。seed0 当年未持久化模型，其下游重算不可补算——如实缺省，重训只报 seed1/2。
+
+== 1) SM anchor（GSE252772，10 类型，12w 窗 + slope ratio<0.5 + sm SD<0.25）==
+frozen: 4/10 pass = ['PT', 'fibroblast', 'intercalated', 'stroma']（与 results/sm_anchor_kidney_v1.csv 复核一致；锚点 n=19,465）
+sm_stable 与 time_window 为基因集得分/时间窗判据，与投影无关，各版本逐类型取值与 frozen 完全一致；唯一可变判据 = post-12w slope ratio。
+retrain_seed1[own_top5]: anchor_pass 6/10 = ['CD_principal', 'PT', 'TAL', 'fibroblast', 'intercalated', 'stroma']；其中 plateau_ok 10/10；pass 集 Jaccard vs frozen = 0.67；锚点质心漂移 （own 集 n=32102）= 0.1321 z；frozen 锚集合（n=19,465）重打分漂移（纯坐标漂移）= 0.1324 z
+retrain_seed1[frozen_dims]: anchor_pass 5/10 = ['CD_principal', 'PT', 'TAL', 'intercalated', 'stroma']；其中 plateau_ok 7/10；pass 集 Jaccard vs frozen = 0.50；锚点质心漂移 （own 集 n=31827）= 0.0039 z；frozen 锚集合（n=19,465）重打分漂移（纯坐标漂移）= 0.0266 z
+retrain_seed2[own_top5]: anchor_pass 5/10 = ['CD_principal', 'PT', 'TAL', 'fibroblast', 'stroma']；其中 plateau_ok 9/10；pass 集 Jaccard vs frozen = 0.50；锚点质心漂移 （own 集 n=31309）= 0.0647 z；frozen 锚集合（n=19,465）重打分漂移（纯坐标漂移）= 0.0436 z
+retrain_seed2[frozen_dims]: anchor_pass 4/10 = ['CD_principal', 'PT', 'TAL', 'intercalated']；其中 plateau_ok 7/10；pass 集 Jaccard vs frozen = 0.33；锚点质心漂移 （own 集 n=23654）= 0.0115 z；frozen 锚集合（n=19,465）重打分漂移（纯坐标漂移）= 0.2321 z
+逐类型 anchor_pass 计数（/5 版本）：PT 5/5；CD_principal 4/5；TAL 4/5；intercalated 4/5；stroma 4/5；fibroblast 3/5；macrophage 0/5；DCT 0/5；endothelial 0/5；podocyte 0/5
+→ PT 为唯一全版本通过类型；CD_principal/TAL（frozen 边界失败）在全部重训实例中转为通过；fibroblast/intercalated/stroma 在部分实例中转出——pass 集合对重训敏感（Jaccard 0.33–0.67）。
+注：质心漂移以标量 M 坐标（5 维 z 均值、正端=幼稚取向）计——重训 latent
+逐维坐标与冻结不同空间（维度身份跨实例置换），逐维 z 坐标不可对齐。
+
+== 2) liver/heart plateau ==
+intrinsic（73b 口径；无 scVI/投影组件 → 对重训构造性不变；逐位复算复核冻结表通过）：liver 6/6、heart 6/6（可估组合）
+liver 投影版 frozen[own_top5(=frozen_dims)]: 5/6 plateau
+heart 投影版 frozen[own_top5(=frozen_dims)]: 6/6 plateau（可估）
+liver 投影版 retrain_seed1[own_top5]: 1/6 plateau
+liver 投影版 retrain_seed1[frozen_dims]: 6/6 plateau
+heart 投影版 retrain_seed1[own_top5]: 6/6 plateau（可估）
+heart 投影版 retrain_seed1[frozen_dims]: 6/6 plateau（可估）
+liver 投影版 retrain_seed2[own_top5]: 6/6 plateau
+liver 投影版 retrain_seed2[frozen_dims]: 1/6 plateau
+heart 投影版 retrain_seed2[own_top5]: 6/6 plateau（可估）
+heart 投影版 retrain_seed2[frozen_dims]: 6/6 plateau（可估）
+逐类型 slope ratio 见 CSV；liver 投影版 stable_ok（raw 尺度 SD<0.25）
+跨实例 latent 尺度不可横比，平台期判定以尺度无关 slope ratio 为准（73b 已确立口径）。
+liver 投影版在重训实例间 1/6–6/6 翻转（A/B 两口径各有实例塌到 1/6）——投影版 plateau 依赖具体 scVI 实例的坐标几何；heart 投影版全版本 6/6 （ratio ≤0.082；dev 月率 −0.22…−1.08 vs frozen −0.45，方向一致）。
+
+== 总结（M4 回应口径）==
+对重训不敏感、可作主证据：identity cost（无 scVI 成分，逐值不变，7/11）；liver/heart plateau 的 organ-intrinsic gradient 口径（6/6、6/6，逐位复算复核通过，构造性不变）；heart 投影版（6/6 全版本稳健）。
+对重训敏感、须明示单实例依赖或改用鲁棒口径：SM anchor pass 集合（frozen 4/10 → 重训 4–6/10，Jaccard 0.33–0.67，仅 PT 全版本通过；锚点质心纯坐标漂移 0.027–0.232 z）与 liver 的 scArches 投影版 plateau（1/6–6/6 随实例翻转）。
+
+== 3) identity cost（SVZ targeted cohort，GSE224438 本地缓存）==
+重算入窗 7/11（冻结 7/11）；identity_cost 逐值与冻结 score_system_v1.csv 一致。
+口径注记：identity_cost = max(own_loss, prog_gain) 纯基因集打分（marker score 列 + brain_aging_signature A 签名），不含任何 scVI/M-subspace 成分——对重训构造性不变（本节即冻结值复核，非重训重算）。
+

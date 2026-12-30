@@ -1,0 +1,5 @@
+condition,aNSC_NPC,astrocyte,endothelial,ependymal,microglia,mural,neuroblast,neuron,oligodendrocyte,opc,proliferating,qNSC,tac1_tap
+old_control,99,166,850,61,1743,274,314,51,1147,38,218,197,17
+old_reprogrammed,122,96,452,227,1549,209,331,318,659,27,320,161,81
+whole_body_mixed,419,999,1513,122,6443,621,1351,80,8293,179,2281,1028,38
+young_control,508,631,1137,375,3948,478,1243,771,1588,46,1302,469,409

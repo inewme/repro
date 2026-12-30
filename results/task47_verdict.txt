@@ -1,0 +1,6 @@
+PARTIAL
+n_meas=32
+n_pos=26
+n_sigpos=14
+brain_pos=1/5
+brain_sig=0

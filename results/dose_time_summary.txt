@@ -1,0 +1,75 @@
+B2 剂量/时程双签名汇总（task113）
+A = pan-organ core（up363/dn227）逐基因 z 差（<0 年轻向）；Mmat = mean(z_mat)-mean(z_imm)（>0 更成熟，<0 向幼稚逃逸）
+块内 z（ddof=0）；bulk 各研究独立，不可直接比较绝对分值，只看方向/幅度/显著性
+
+== 1. 各研究主对比（按 contrast 分层；GSE165177 分供体与 pooled） ==
+GSE144600        plusDox vs minusDox    A_pan  n= 4 Δ<0:0/4 Δ中位=+1.250 范围[+0.857,+1.708] p_one_sided<0.05: 0/4
+GSE155740        old+OSKM vs old        A_kid  n= 1 Δ<0:1/1 Δ中位=-0.492 范围[-0.492,-0.492] p_one_sided<0.05: 1/1
+GSE155740        old+OSKM vs old        A_pan  n= 1 Δ<0:0/1 Δ中位=+0.201 范围[+0.201,+0.201] p_one_sided<0.05: 0/1
+    R_SM_A: mouse_pancreas=-0.267
+GSE155740        old+OSKM vs old        Mmat   n= 1 Δ<0:1/1 Δ中位=-0.102 范围[-0.102,-0.102] p_one_sided<0.05: 0/1
+GSE165177_exp1   MPTR vs NC             A_kid  n= 3 Δ<0:0/3 Δ中位=+0.112 范围[+0.057,+0.217] p_one_sided<0.05: 0/3
+GSE165177_exp1   MPTR vs NC             A_kid  pooled Δ=+0.176 p_one_sided=0.935 p_two_sided=0.13
+GSE165177_exp1   MPTR vs NC             A_pan  n= 3 Δ<0:3/3 Δ中位=-0.056 范围[-0.354,-0.015] p_one_sided<0.05: 0/3
+GSE165177_exp1   MPTR vs NC             A_pan  pooled Δ=-0.195 p_one_sided=0.0948 p_two_sided=0.19
+GSE165177_exp1   MPTR vs NC             Mmat   n= 3 Δ<0:1/3 Δ中位=+0.097 范围[-0.089,+0.238] p_one_sided<0.05: 0/3
+GSE165177_exp1   MPTR vs NC             Mmat   pooled Δ=+0.119 p_one_sided=0.938 p_two_sided=0.123
+GSE165177_part2  MPTR vs Fib            A_kid  n= 3 Δ<0:2/3 Δ中位=-0.027 范围[-0.079,+0.080] p_one_sided<0.05: 0/3
+GSE165177_part2  MPTR vs Fib            A_kid  pooled Δ=+0.020 p_one_sided=0.649 p_two_sided=0.703
+GSE165177_part2  MPTR vs Fib            A_pan  n= 3 Δ<0:1/3 Δ中位=+0.019 范围[-0.593,+0.156] p_one_sided<0.05: 0/3
+GSE165177_part2  MPTR vs Fib            A_pan  pooled Δ=-0.045 p_one_sided=0.364 p_two_sided=0.729
+GSE165177_part2  MPTR vs Fib            Mmat   n= 3 Δ<0:0/3 Δ中位=+0.285 范围[+0.127,+0.377] p_one_sided<0.05: 0/3
+GSE165177_part2  MPTR vs Fib            Mmat   pooled Δ=+0.310 p_one_sided=1 p_two_sided=9.07e-05
+GSE201710        OSK vs control         A_kid  n= 4 Δ<0:2/4 Δ中位=+0.014 范围[-0.313,+0.191] p_one_sided<0.05: 0/4
+GSE201710        OSK vs control         A_pan  n= 4 Δ<0:3/4 Δ中位=-0.112 范围[-0.472,+0.142] p_one_sided<0.05: 1/4
+GSE201710        OSK vs control         Mmat   n= 4 Δ<0:3/4 Δ中位=-0.145 范围[-0.285,+0.019] p_one_sided<0.05: 1/4
+GSE_10m_190985   4F_dox-4F_non          A_pan  n= 6 Δ<0:5/6 Δ中位=-0.112 范围[-0.563,+0.131] p_one_sided<0.05: 0/6
+GSE_10m_190985   4F_dox-4F_non          Mmat   n= 6 Δ<0:1/6 Δ中位=+0.022 范围[-0.013,+0.482] p_one_sided<0.05: 0/6
+GSE_10m_190985   B6_dox-B6_non          A_pan  n= 6 Δ<0:4/6 Δ中位=-0.058 范围[-0.456,+0.486] p_one_sided<0.05: 0/6
+GSE_10m_190985   B6_dox-B6_non          Mmat   n= 6 Δ<0:2/6 Δ中位=+0.139 范围[-0.095,+0.408] p_one_sided<0.05: 0/6
+GSE_1m_190984    old_dox-old_non        A_pan  n= 6 Δ<0:3/6 Δ中位=-0.029 范围[-0.536,+0.137] p_one_sided<0.05: 0/6
+    R_SM_A: mouse_Kidney=+0.179, mouse_Liver=+0.146, mouse_Lung=-0.098, mouse_Muscle=-0.017, mouse_Skin=+0.993, mouse_Spleen=-0.303
+GSE_1m_190984    old_dox-old_non        Mmat   n= 6 Δ<0:5/6 Δ中位=-0.151 范围[-0.559,+0.518] p_one_sided<0.05: 0/6
+GSE_1m_190984    old_non-young3m        A_pan  n= 6 Δ<0:0/6 Δ中位=+0.504 范围[+0.451,+1.120] p_one_sided<0.05: 0/6
+GSE_1m_190984    old_non-young3m        Mmat   n= 6 Δ<0:1/6 Δ中位=+0.096 范围[-0.602,+0.201] p_one_sided<0.05: 0/6
+GSE_7m_190983    4F-Control             A_pan  n= 6 Δ<0:4/6 Δ中位=-0.120 范围[-0.220,+0.260] p_one_sided<0.05: 0/6
+GSE_7m_190983    4F-Control             Mmat   n= 6 Δ<0:0/6 Δ中位=+0.164 范围[+0.016,+0.553] p_one_sided<0.05: 0/6
+
+== 2. 人 MPTR 组间（part2/exp1；M_escape_frac 0=Fib/NC 基线, 1=iPSC；<0 表示比基线更成熟/远离 iPSC，>0 向 iPSC 幼稚方向） ==
+matrix        group  n  n_donors        days  A_pan_mean  A_pan_median  A_kid_mean  Mmat_mean  Mmat_median  M_escape_frac
+ part2          Fib  3         3                  0.1031        0.0509      0.0370    -0.1211      -0.1310          0.000
+ part2           NC 12         3 10,13,15,17      0.1230        0.1274      0.0478     0.1428       0.1273         -1.015
+ part2 intermediate 35         3                 -0.1050       -0.1297     -0.1218    -0.0908      -0.0958         -0.117
+ part2         MPTR  7         3 10,13,15,17      0.0584        0.0503      0.0573     0.1892       0.2037         -1.194
+ part2       failed 12         3 10,13,15,17      0.0784        0.1022      0.0895     0.1053       0.1197         -0.871
+ part2         iPSC  2         1                  0.2693        0.2693      1.0519    -0.3810      -0.3810          1.000
+  exp1           NC  9         3    13,15,17      0.0796        0.0431     -0.0354     0.0019       0.0043            NaN
+  exp1         MPTR  6         3    13,15,17     -0.1155       -0.2238      0.1407     0.1210       0.1633            NaN
+  exp1       failed  9         3    13,15,17     -0.0026        0.0553     -0.0585    -0.0826      -0.0984            NaN
+MPTR 队列内强度序（组均值；Spearman 仅描述性）：
+  part2: Fib=+0.10/-0.12 NC=+0.12/+0.14 intermediate=-0.10/-0.09 MPTR=+0.06/+0.19 failed=+0.08/+0.11 iPSC=+0.27/-0.38 | rho(A)=+0.12 rho(Mmat)=-0.23
+
+== 3. Hishida 持续 4F 肝（M escape vs A 反老） ==
+                system endpoint  delta  p_two_sided  M_escape_frac  identity_cost
+mouse_liver_hepatocyte    A_pan 1.2920          NaN            NaN          2.861
+mouse_liver_hepatocyte M_escape 0.6071 6.553148e-77          0.240          2.861
+    mouse_liver_immune    A_pan 1.2070          NaN            NaN          0.850
+    mouse_liver_immune M_escape 0.3921 2.917898e-07          0.284          0.850
+   mouse_liver_kupffer    A_pan 0.8570          NaN            NaN          2.106
+   mouse_liver_kupffer M_escape 0.6974 2.251927e-46          0.236          2.106
+ mouse_liver_lsec_like    A_pan 1.7080          NaN            NaN          2.750
+ mouse_liver_lsec_like M_escape 0.9187 8.641958e-16          0.123          2.750
+
+== 4. 自然衰老参照 GSE167665（非干预；A 随年龄升、M 成熟度平台/漂移） ==
+tissue  n  age_range  rho_age_A  p_age_A  rho_age_M  p_age_M  adult_slope_A_per_m  adult_slope_M_per_m
+cortex 15 0.07-29.7m      0.297 0.282453      0.524 0.044892             -0.00048              0.00017
+ liver 16 0.07-29.7m      0.500 0.048772      0.562 0.023607             -0.00411             -0.00157
+  lung 16 0.07-29.7m     -0.146 0.589750      0.710 0.002043             -0.00680             -0.00001
+muscle 16 0.07-29.7m      0.749 0.000847      0.730 0.001339              0.00145             -0.00038
+
+解读（如实）：
+- GSE155740 胰腺单周期 OSKM：肾 A 签名 Δ=-0.49（年轻向，R_SM=2.00），但 pan-organ core Δ=+0.20（未年轻向）——A 签名口径不一致，需并列报告；Mmat Δ=-0.10（向幼稚方向但不显著，p_two=0.26）。
+- 人 MPTR part2：pooled A_pan Δ=-0.045（近零，与冻结 P20 一致）、A_kid +0.020；Mmat 在 3/3 供体均高于 Fib（+0.13/+0.28/+0.38，pooled +0.31），而 iPSC Mmat 低于 Fib（-0.38 vs -0.12）——MPTR 未向 iPSC 幼稚方向逃逸。exp1：A_pan 3/3 供体 Δ<0（pooled -0.195），Mmat pooled +0.119（2/3 供体为正）。
+- 持续 4F（Hishida）：4/4 identity_break + A 反老（+0.86~+1.71 SD），escape 3/4 超 0.432z 边界（1.41-2.13×）——与短暂/间歇队列形成方向性分离。
+- 自然衰老 GSE167665（非干预）：A 在肝/肌肉随年龄升（rho 0.50/0.75），M_mat_score(=-M_imm) 在 4/4 组织也随年龄升（rho 0.52-0.73），即 bulk M 成熟签名并非严格平台——与单细胞 M_coord 的近似平台不同，如实报告。
+- 倒 U 检验受独立研究数限制（n≈6 个研究/系统，且读数/组织异质），仅作描述性：不宣称统计显著倒 U；方向性证据支持'短暂/间歇多在走廊内、持续/全重编程越界'。

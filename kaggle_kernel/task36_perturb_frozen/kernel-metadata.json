@@ -1,0 +1,15 @@
+{
+  "id": "williamhlq/task36-perturb-frozen",
+  "title": "task36-perturb-frozen",
+  "code_file": "task36_perturb_frozen.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "williamhlq/task36-perturb-discovery"
+  ]
+}

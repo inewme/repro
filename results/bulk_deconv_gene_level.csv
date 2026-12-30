@@ -1,0 +1,5 @@
+tissue,n_age_genes_fdr01,n_age_genes_in_ref,median_R2_gpred,median_ratio_rho,E3b_crossgene_rho,E3b_sign_concord
+cortex,10,10,0.3104,0.6835,0.6109,0.75
+lung,3272,3272,0.3786,0.9537,0.4899,0.781
+liver,180,180,0.4313,0.5418,0.3556,0.688
+muscle,17,17,0.3948,0.6315,0.3631,0.4

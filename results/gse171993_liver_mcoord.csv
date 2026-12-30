@@ -1,0 +1,7 @@
+ct,n_cells,M_P1,M_3w,M_P56,slope_dev,slope_plat,slope_ratio,M_P56_sd,n_P56,plateau_ok,stable_ok,sm_anchor_ok
+DCT,5558,0.957,0.602,0.683,-0.1244,0.0163,0.131,0.223,289,True,True,True
+PT,13852,0.782,0.462,0.268,-0.1121,-0.0386,0.345,0.232,7517,True,True,True
+endothelial,5116,0.666,0.436,0.459,-0.0804,0.0045,0.056,0.173,3200,True,True,True
+fibroblast,1677,0.727,0.524,0.552,-0.0709,0.0056,0.079,0.245,140,True,True,True
+lymphocyte,14172,0.819,0.669,0.81,-0.0524,0.0283,0.54,0.192,2713,False,True,False
+macrophage,12425,0.643,0.507,0.515,-0.0475,0.0017,0.036,0.194,846,True,True,True

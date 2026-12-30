@@ -1,0 +1,7 @@
+# 来源：axis2 独立预注册审计的冻结逐字转写（D:\code\bioinformatics\axis2\docs\final_harvest.md §3，tag v1.0-harvest）。
+# 数据集：GSE224352 妊娠纵向血（46 样本 = 13 母鼠 × 4 时点；mammalian1 官方泛哺乳动物钟；Wilcoxon 符号秩配对）。
+# 两套口径并报：原始配对 ΔA 与日历校正后 Δ加速（Δ钟龄 − Δ实龄；TP4 自然衰老 ≈ +0.115 岁）；逐字转写，禁止改写数值。
+timepoint,raw_delta_a_median,raw_p_wilcoxon,corrected_delta_accel_median,corrected_p
+TP2 (early pregnancy),0.084,0.232,0.042,0.492
+TP3 (late pregnancy),0.130,0.084,0.045,0.275
+TP4 (postpartum),0.229,0.010,0.106,0.168

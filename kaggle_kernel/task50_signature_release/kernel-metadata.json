@@ -1,0 +1,12 @@
+{
+ "id": "williamhlq/task50-signature-release",
+ "title": "task50 signature release",
+ "code_file": "task50_signature_release.py",
+ "language": "python",
+ "kernel_type": "script",
+ "enable_gpu": false,
+ "enable_internet": false,
+ "competition_sources": [],
+ "kernel_sources": [],
+ "dataset_sources": []
+}

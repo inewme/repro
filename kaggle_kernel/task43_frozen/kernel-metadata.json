@@ -1,0 +1,12 @@
+{
+ "id": "williamhlq/task43-frozen",
+ "title": "task43 frozen",
+ "code_file": "task43_frozen.py",
+ "language": "python",
+ "kernel_type": "script",
+ "enable_gpu": false,
+ "enable_internet": true,
+ "kernel_sources": [
+  "williamhlq/task43-meth-audit-v3"
+ ]
+}

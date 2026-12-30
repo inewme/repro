@@ -1,0 +1,1229 @@
+﻿trainset: (22770, 3000)
+python.exe : Seed set to 1
+所在位置 行:15 字符: 881
++ ... M = 'dumb'; & "D:\program\bioinformaticsEnv\envs\mptr\python.exe" -u  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Seed set to 1:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\data\fields\_base_field.py:63: UserWarning: adata.layers[
+counts] does not contain unnormalized count data. Are you sure this is what you want?
+  self.validate_field(adata)
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogg
+er/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\lightning\pytorch\utilities\_pytree.py:21: `isinstance(treespe
+c, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\lightning\pytorch\trainer\connectors\data_connector.py:434: Th
+e 'train_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_wo
+rkers` argument` to `num_workers=7` in the `DataLoader` to improve performance.
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\lightning\pytorch\trainer\connectors\data_connector.py:434: Th
+e 'val_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_work
+ers` argument` to `num_workers=7` in the `DataLoader` to improve performance.
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\module\_vae.py:573: UserWarning: The value argument must 
+be within the support of the distribution
+  reconst_loss = -generative_outputs[MODULE_KEYS.PX_KEY].log_prob(x).sum(-1)
+`Trainer.fit` stopped: `max_epochs=200` reached.
+模型已保存: D:\code\bioinformatics\repro\models\m3_retrain_seed1
+seed 1: 训练 76.3 min, epochs=200.0
+corr_age: [0.018, 0.215, -0.641, -0.282, 0.381, 0.028, 0.058, 0.126, -0.124, -0.111, 0.363, 0.071, -0.105, -0.194, 0.072]
+top-5 |corr| dims: [np.int64(2), np.int64(4), np.int64(10), np.int64(3), np.int64(1)]
+已存 latent 与 summary。

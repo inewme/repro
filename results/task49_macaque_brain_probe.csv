@@ -1,0 +1,14 @@
+﻿analysis,tissue,n,rho,p,boot_ci,ci_excl_0
+brain_tissue,Frontal_pole,17,-0.376,0.137,"[-0.767,0.210]",no
+brain_tissue,Hippocampus,16,0.132,0.626,"[-0.453,0.675]",no
+brain_tissue,Hypothalamus,16,-0.048,0.859,"[-0.569,0.487]",no
+brain_tissue,Superior_temporal_gyrus,17,-0.063,0.811,"[-0.598,0.554]",no
+brain_tissue,Supramarginal_gyrus,15,-0.374,0.169,"[-0.820,0.310]",no
+per_monkey_brain_mean,pooled,17,-0.079,0.763,,
+power_80pct,n=15,15,0.809,,,
+power_80pct,n=16,16,0.777,,,
+power_80pct,n=17,17,0.749,,,
+power_80pct,n=30,30,0.539,,,
+power_80pct,n=50,50,0.409,,,
+power_80pct,n=139,139,0.24,,,
+power_80pct,n=246,246,0.18,,,

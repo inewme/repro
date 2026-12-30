@@ -1,0 +1,14 @@
+{
+ "id": "williamhlq/task47-macaque-prep",
+ "title": "task47 macaque prep",
+ "code_file": "task47_macaque_prep.R",
+ "language": "r",
+ "kernel_type": "script",
+ "enable_gpu": false,
+ "enable_internet": false,
+ "competition_sources": [],
+ "kernel_sources": [
+  "williamhlq/task47-macaque-audit"
+ ],
+ "dataset_sources": []
+}

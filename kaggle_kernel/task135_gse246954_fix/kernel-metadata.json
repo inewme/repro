@@ -1,0 +1,9 @@
+{
+ "id": "williamhlq/task135-gse246954-fix",
+ "title": "task135 gse246954 fix",
+ "code_file": "gse246954.py",
+ "language": "python",
+ "kernel_type": "script",
+ "enable_gpu": false,
+ "enable_internet": true
+}

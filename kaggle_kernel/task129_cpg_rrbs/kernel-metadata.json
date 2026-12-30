@@ -1,0 +1,12 @@
+{
+ "id": "williamhlq/task129-cpg-rrbs",
+ "title": "task129 cpg rrbs",
+ "code_file": "cpg_rrbs.py",
+ "language": "python",
+ "kernel_type": "script",
+ "enable_gpu": false,
+ "enable_internet": false,
+ "kernel_sources": [
+  "williamhlq/task43-meth-audit-v3"
+ ]
+}

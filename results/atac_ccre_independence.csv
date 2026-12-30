@@ -1,0 +1,14 @@
+item,value
+universe_peaks,5633.0
+universe_ccre_overlap,5607.0
+age_drift_peaks_sig,525.0
+age_peaks_ccre_overlap,516.0
+identity_peaks,533.0
+identity_in_universe,374.0
+identity_ccre_overlap_in_univ,349.0
+random_ctrl_ccre_overlap,532.0
+fisher_identity_p,4.05886138515661e-29
+fisher_age_p,0.0003634460933157782
+median_dist_obs_kb,314.737
+median_dist_null_kb,1082.81526
+dist_zscore,-7.039876256725546

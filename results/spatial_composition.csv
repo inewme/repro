@@ -1,0 +1,4 @@
+cond,Astrocyte,Endothelial,Ependymal,Macrophage,Microglia,NSC,Neuroblast,Neuron-Excitatory,Neuron-Inhibitory,Neuron-MSN,OPC,Oligodendrocyte,Pericyte,VLMC,VSMC
+old_ctrl,0.0956,0.0795,0.0066,0.0061,0.0546,0.0005,0.001,0.185,0.2286,0.0903,0.0251,0.1762,0.0212,0.0165,0.0134
+reprog,0.0965,0.0786,0.0055,0.0065,0.0607,0.0005,0.0005,0.1871,0.2338,0.0855,0.027,0.167,0.0185,0.0181,0.0142
+young,0.0989,0.0871,0.0051,0.0052,0.0457,0.004,0.0021,0.1874,0.2478,0.1032,0.0282,0.1361,0.02,0.0149,0.0142

@@ -1,0 +1,74 @@
+A1 SM 锚点收敛检验：SVZ targeted 队列投影到肾 M 子空间
+执行日期：2026-12-19。脚本：scripts/79_a1_anchor_convergence.py。
+本分析只新增脚本与结果文件，不改 docs/ 与任何冻结 results。
+
+== 1. 定义与口径 ==
+- M 子空间模型：models/m_axis_kidney_v2（scVI，n_latent=15；setup layer='counts', batch_key='dataset', categorical covariate 'ct'；encode_covariates=False 已核实——latent 仅由表达决定，ct/dataset 标签不进入编码器）。M_DIMS=[0,3,10,8,1]（冻结）。
+- 锚点质心：results/sm_anchor_centroid_v1.csv（10_sm_anchor.py，肾 12w 平台期 4 类型 PT/fibroblast/intercalated/stroma 的 5 维 M-subspace z 质心；逐维值见下）。
+  centroid_z = [-0.62166, -0.174291, -0.421798, 0.071191, 0.496037]；mean(centroid_z) = -0.130104。
+- M_coord = 5 维肾参照 z 的均值（正=胚胎/幼稚，负=成熟/平台方向）。
+- d5 = sqrt(Σ_dim (z_dim − centroid_z_dim)^2)（5 维欧氏距离）；dM = |M_coord − mean(centroid_z)|。d5/dM 越小 = 越接近性成熟稳态锚点。
+- z 参照来源：results/ 中未保存该参照（仅 sm_anchor_centroid_v1.csv），故按 10_sm_anchor.py 原法用同一模型、同一批细胞（GSE252772_qc.h5ad 全部 151,632 细胞、全阶段，X=log1p CP10K 用 total_counts 重建 counts 层）重算 5 维 latent 的 mean/std（ddof=0）：
+  mu = [-0.516121, -0.653224, -0.603531, -0.065008, 0.218255]
+  sd = [1.398168, 1.074271, 1.280342, 0.97179, 1.09015]
+  锚定细胞数 = 19465（12w × 4 个 anchor_pass 类型）；重算质心与冻结 sm_anchor_centroid_v1.csv 的逐维最大绝对差 = 9.77e-12（一致性校验通过）。
+- SVZ 数据：data/processed/GSE224438_qc.h5ad，仅 targeted 队列（condition ∈ young_control / old_control / old_reprogrammed，排除 whole_body_mixed 23,367 细胞；同 scripts/17 筛选），共 22632 细胞（young 12,905 / old 5,175 / reprog 4,552）。
+- SVZ 归一化核实：X = log1p(CP10K)（expm1 行和中位≈1e4）；qc.h5ad 另含 01 脚本保存的真实原始 counts 层（行和=obs.total_counts）。主口径投影直接使用真实 counts 层（与模型训练输入语义一致）；另按 51 脚本口径从 X 重建伪 counts（expm1+round）做敏感性复核。
+- 跨器官 ct 调和（22/51 先例）：microglia→macrophage、endothelial→endothelial、mural→mesangial，其余 SVZ 谱系→rare_others（仅满足 schema；encode_covariates=False，不影响 latent）。
+- 检验：Mann–Whitney 双侧（每组 >=20 细胞才检验，同 12/17；BH FDR 跨可检验类型）；per-mouse pseudo-bulk 复用 task86/76/78 作者 MULTI-seq 鼠映射（cioskkm_meta.csv；每鼠×类型 >=10 细胞取均值，组级 median，n>=3/组做 MWU）。
+
+== 2. 投影质量（如实报告） ==
+- 基因面板匹配：模型面板 3000 基因中 SVZ 命中 2830（94.3%）；SVZ 自身 21598 基因中被面板覆盖 13.1%。
+- 逐维分布（SVZ 细胞在肾参照 z 下；肾参照 mean=0 sd=1；frac_in_kidney_1_99 = SVZ 细胞落在肾 1–99% 分位区间的比例）：
+  M0: SVZ median=+0.324, IQR=1.245, frac_in_kidney_1_99=93.0%
+  M3: SVZ median=+1.027, IQR=1.027, frac_in_kidney_1_99=99.3%
+  M10: SVZ median=+1.624, IQR=1.130, frac_in_kidney_1_99=66.8%
+  M8: SVZ median=+1.200, IQR=1.783, frac_in_kidney_1_99=82.4%
+  M1: SVZ median=-0.389, IQR=0.849, frac_in_kidney_1_99=99.0%
+- 肾参照自身 d5（GSE252772 全部 151632 细胞）：median=2.194（IQR 1.728–2.716，p95=3.684）；SVZ 细胞 d5 median=3.493（IQR 2.533–4.214）——SVZ 的 d5 绝对值远高于肾内细胞，进一步说明跨器官域偏移主导绝对值。
+- 最近邻距离（M5_z）：肾→肾 median=0.266 (p95 0.573)；SVZ→肾 median=0.355 (p95 1.730)；比值=1.34；SVZ 细胞最近邻距离超过肾 p95 的比例=32.5%。
+- 最近邻距离（latent15）：肾→肾 median=1.282 (p95 2.246)；SVZ→肾 median=2.719 (p95 5.620)；比值=2.12；SVZ 细胞最近邻距离超过肾 p95 的比例=75.9%。
+- 器官可分性：15 维 latent 上 logistic 回归 kidney vs SVZ AUC = 0.995（0.5=完全重叠，1=完全分离）。
+- kNN 标签保真（k=30）：肾参照自身留一同 ct = 0.492；SVZ ref-only 同映射 ct mean = 0.399（median 0.133）；SVZ query 内部同 celltype_rough = 0.746。注：SVZ 多数类型映射到 rare_others，而参照训练集 rare_others 仅 57 细胞，ref-only 指标对跨器官词表不匹配是结构性偏低，不能单独解读为投影失败；query 内部结构保真更反映投影是否保持 SVZ 类型结构。
+- 敏感性（真实 counts vs 51 伪 counts 重投影）：M_coord 逐细胞 Spearman=0.9714；reprog−old 的 d5 差方向一致类型 10/13（详见 csv 的 reprog_vs_old_dd5_pseudocounts 列）。
+
+== 3. 逐类型结果（细胞级） ==
+方向约定：reprog_vs_old_dd5 = median(d5_reprog) − median(d5_old)，负 = reprogrammed 向锚点移动（d5 下降）；A_shift_to_young 来自冻结 results/reprogram_a_axis_brain_v1.csv，>0 = 向年轻方向重置。direction_concordance 中 favorable = 预期有益方向（A youngward 且 M d5 下降）。
+
+| ct | n y/o/rp | med d5 young/old/reprog | reprog−old dd5 | MWU p | BH q | M 方向 | A shift | A p | 方向对照 | per-mouse dd5 (p) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| aNSC_NPC | 508/99/122 | 4.043/4.213/4.099 | -0.114 | 4.16e-01 | 5.55e-01 | toward_anchor | +2.10 | 2.23e-01 | both_favorable | -0.366 (n/a) |
+| astrocyte | 631/166/96 | 2.255/2.380/2.563 | +0.183 | 6.66e-03 | 1.60e-02 | away_from_anchor | +0.63 | 1.35e-02 | A_only_favorable | +0.357 (5.71e-02) |
+| endothelial | 1137/850/452 | 2.177/2.356/2.260 | -0.096 | 1.55e-04 | 9.31e-04 | toward_anchor | +0.32 | 8.23e-03 | both_favorable | -0.032 (6.99e-01) |
+| ependymal | 375/61/227 | 4.335/4.231/3.783 | -0.448 | 1.00e-01 | 1.72e-01 | toward_anchor | -0.04 | 8.19e-01 | M_only_favorable | -0.585 (n/a) |
+| microglia | 3948/1743/1549 | 3.655/4.011/3.855 | -0.157 | 4.15e-12 | 4.98e-11 | toward_anchor | +0.35 | 1.17e-15 | both_favorable | -0.116 (6.99e-01) |
+| mural | 478/274/209 | 2.715/2.968/2.909 | -0.059 | 1.97e-01 | 2.95e-01 | toward_anchor | +0.02 | 2.01e-01 | both_favorable | -0.062 (1.91e-01) |
+| neuroblast | 1243/314/331 | 3.933/4.082/4.036 | -0.046 | 6.56e-01 | 7.87e-01 | toward_anchor | +0.40 | 2.35e-02 | both_favorable | +0.012 (4.85e-01) |
+| neuron | 771/51/318 | 4.352/4.161/3.932 | -0.230 | 3.52e-02 | 7.03e-02 | toward_anchor | -3.66 | 5.50e-07 | M_only_favorable | n/a |
+| oligodendrocyte | 1588/1147/659 | 2.355/2.487/2.506 | +0.019 | 8.61e-01 | 8.61e-01 | away_from_anchor | +0.18 | 2.17e-02 | A_only_favorable | -0.008 (9.37e-01) |
+| opc | 46/38/27 | 2.890/2.902/3.296 | +0.394 | 3.48e-03 | 1.04e-02 | away_from_anchor | +0.75 | 6.23e-03 | A_only_favorable | n/a |
+| proliferating | 1302/218/320 | 5.283/5.614/5.610 | -0.004 | 7.46e-01 | 8.14e-01 | toward_anchor | +2.91 | 1.22e-06 | both_favorable | -0.089 (9.31e-01) |
+| qNSC | 469/197/161 | 2.195/2.369/2.550 | +0.180 | 4.71e-04 | 1.89e-03 | away_from_anchor | +3.61 | 1.16e-06 | A_only_favorable | +0.410 (7.90e-03) |
+| tac1_tap | 409/17/81 | 4.564/4.950/4.035 | -0.915 | n/a | n/a | toward_anchor | n/a | n/a | not_tested | n/a |
+
+== 4. 汇总统计 ==
+- (a) 衰老漂移 old vs young（可检验 12 类）：old 的 d5 低于 young（向锚点方向）2/12 类（p<0.05 且下降 0 类）；old 的 d5 高于 young（远离锚点方向）10/12 类，其中 p<0.05 9 类（d5 显著任意方向共 9 类）；old 的 M_coord 低于 young 2/12 类（p<0.05 2 类）。即本跨器官投影下，衰老（old vs young）以 d5 显著增大（远离肾锚点）为主，方向与「衰老向成熟锚点漂移」相反；各类型数值见 csv。
+- (b) 核心 reprogrammed vs old（可检验 12 类）：d5 下降（向锚点）8/12 类，其中 p<0.05 3 类、BH q<0.05 2 类；d5 上升（远离锚点）4/12 类，其中 p<0.05 3 类、BH q<0.05 3 类。
+- 与冻结 A 轴并排：both_favorable（A 年轻向且 M d5 下降）=6 类 ['aNSC_NPC', 'endothelial', 'microglia', 'mural', 'neuroblast', 'proliferating']；A_only_favorable（A 年轻向但 M 远离锚点）=4 类 ['astrocyte', 'oligodendrocyte', 'opc', 'qNSC']；M_only_favorable（A 非年轻向但 M 向锚点）=2 类 ['ependymal', 'neuron']；both_unfavorable=0 类 []；not_tested=1 类。
+- (c) per-mouse pseudo-bulk：targeted 细胞匹配作者 singlet 鼠 16235/22632（71.7%）；可评估 10 类。per-mouse 与细胞级 d5 方向一致 8/10 类；per-mouse d5 下降 7/10 类，其中 p<0.05 0 类；上升且 p<0.05 1 类。
+
+== 5. 诚实结论 ==
+- 投影质量判断：跨器官（脑→肾模型）投影无先例；本次 AUC=0.995、5 维 M-subspace NN 比值=1.34（超出肾 p95 比例 32.5%）、15 维 latent NN 比值=2.12（超出肾 p95 比例 75.9%）、SVZ query 内部类型结构保真=0.746。SVZ 在 15 维 latent 上几乎与肾参照完全可分（AUC≈1），5 维 M-subspace 中位数也整体偏移 +1.0~+1.6 SD（M3/M10/M8），SVZ 的 d5 绝对值远高于肾内细胞；因此 M 坐标的绝对值（离锚点多远）不可作生物学解读，仅可谨慎比较同器官内条件间相对位移。
+- 核心结论（reprogrammed vs old，d5）：模糊：向锚点显著（p<0.05）3 类 vs 远离锚点显著 3 类（BH q<0.05 为 2 vs 3 类），信号不一致/强度不足，不能稳健支持「收敛到性成熟稳态锚点」假说。
+- 收敛信号与投影可靠性的对应（如实）：q<0.05 向锚点的类型（endothelial, microglia）恰好是跨器官 ct 词表中有明确对应、ref-only kNN 同映射 ct 保真最高的类型（endothelial 0.77、microglia 0.87；mural 0.51 但 d5 变化 ns）；而映射到 rare_others 的神经/胶质谱系 ref-only kNN 保真极低（≤0.12），其 d5 变化方向不一致（qNSC/astrocyte/opc 显著远离，neuron 名义向锚点 q=0.07，其余 ns）。因此即便 endothelial/microglia 的 d5 下降，也更可能反映这两类跨器官投影相对可靠，而非脑内神经谱系整体向性成熟锚点收敛。
+- 与 A 轴关系：A 轴年轻向重置（冻结）与 M 轴向锚点移动仅在 6 类同时出现（['aNSC_NPC', 'endothelial', 'microglia', 'mural', 'neuroblast', 'proliferating']），A 单独有益 4 类（['astrocyte', 'oligodendrocyte', 'opc', 'qNSC']），M 单独向锚点 2 类（['ependymal', 'neuron']）。两轴在类型层面不完全重合，符合「A 轴年轻化与 M 轴成熟稳态锚点是正交维度」的框架，而不是同一批类型的同一效应；但其中 M 向锚点仅 2 类达到 q<0.05（endothelial、microglia），其余 4 类 both_favorable 仅为非显著方向性趋势。
+- per-mouse 复核：方向与细胞级一致 8/10；显著向锚点 0 类、显著远离 1 类（每组仅 5–6 只鼠，MWU 检验力有限，仅作描述性稳健性参考）。
+- 局限：
+  1) 脑 SVZ → 肾 M 轴模型属跨器官投影，无先例验证；模型以肾发育/衰老训练，latent 的绝对位置受器官域偏移支配，d5 绝对值不能解读为「距脑内性成熟锚点的距离」。
+  2) 锚点是肾 12w 上皮/基质 4 类型的质心，并非脑内细胞类型锚点；若脑 SVZ 没有对应的 M 轴成熟程序，则「向肾锚点收敛」本身不是脑生物学的直接检验，只能作为跨组织保守 M 轴的探索性证据。
+  3) 冻结 A 轴用脑衰老签名 top200（results/reprogram_a_axis_brain_v1.csv），与 M 轴签名/模型完全独立；两轴对照是并排比较，不是联合模型。
+  4) SVZ 条件嵌套于 lane（young L1/L4、old L2/L5、reprog L3/L6），条件与 lane 无法完全分离；per-mouse 复核部分缓解但不能消除批次混杂，且鼠身份来自作者 MULTI-seq 去多路分解标注（匹配率约 71.7%）。
+  5) 4F 肝（GSE144600）可选检验按任务约定跳过：results/ 仅 sm_anchor_liver_v1.csv（含 A_platform_rho），无肝锚点质心文件（sm_anchor_centroid_v1.csv 为肾锚点），无法定义肝 d5，故不硬造。
+
+== 6. 建议 Methods 补充句（英文，两句） ==
+To test whether partial reprogramming moves SVZ cells toward the kidney-derived sexual-maturity (SM) anchor rather than merely shifting them along the A axis, we projected the targeted SVZ cohort (GSE224438; young_control, old_control and old_reprogrammed, n=22,632 cells) into the frozen kidney M-axis scVI model (m_axis_kidney_v2) using the original raw-count layer, recomputed the kidney-reference z scores (5-dim M subspace, M0/M3/M10/M8/M1) from GSE252772_qc.h5ad exactly as in the anchor analysis, and quantified each cell's 5-dimensional Euclidean distance (d5) and scalar distance (dM) to the 12-week SM anchor centroid, testing reprogrammed versus old cells per cell type by two-sided Mann-Whitney tests with Benjamini-Hochberg correction and per-mouse pseudo-bulk replication (>=10 cells per mouse x type, group medians, author MULTI-seq mouse assignments). Because this brain-to-kidney projection is cross-organ and has no prior validation, absolute d5/dM values reflect organ-domain offset and cannot be interpreted as distances to an endogenous brain anchor, and condition is partially confounded with sequencing lane; we therefore report projection-quality metrics (gene-panel coverage, latent nearest-neighbour distance and organ separability AUC, kNN label fidelity) and treat condition contrasts as exploratory relative shifts only.

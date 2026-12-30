@@ -1,0 +1,5 @@
+test,n,stat1_name,stat1,stat2_name,stat2,stat3_name,stat3,note
+methAgeScore_vs_Aaxis_ALIGNED,18,spearman_rho,0.8308,p,1.96e-05,,,"修正 44 脚本位置错位伪影：对齐索引后重算（原报 ρ=0.046 p=0.86 为 spearmanr 位置错位，meth_score 行序=β文件 M14 开头乱序 vs a_axis 列序 M1..M18）"
+expr_vs_promoterBeta_all_ALIGNED,13617,median_rho,0.0134,frac_negative,0.48,wilcoxon_p,3.22e-05,"同上修正：基因级表达×启动子β耦合（背景微弱正向）"
+expr_vs_promoterBeta_sig_up_ALIGNED,177,median_rho,-0.0526,frac_negative,0.55,wilcoxon_p,0.0335,"A 签名 up 基因启动子耦合弱负向（显著）"
+expr_vs_promoterBeta_sig_dn_ALIGNED,155,median_rho,-0.0423,frac_negative,0.56,wilcoxon_p,0.00917,"A 签名 dn 基因启动子耦合弱负向（显著）"

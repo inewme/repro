@@ -1,0 +1,5 @@
+condition,count,median,min,max,std
+M_coord_noise(sigma=0.1xSD),30,0.2658,0.2553,0.2761,0.0055
+M_coord_noise(sigma=0.25xSD),30,0.251,0.2361,0.2638,0.0062
+M_coord_noise(sigma=0.5xSD),30,0.236,0.2265,0.2486,0.0057
+frozen_M_coords,1,0.2697,0.2697,0.2697,

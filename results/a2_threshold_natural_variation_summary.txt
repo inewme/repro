@@ -1,0 +1,130 @@
+A2：0.5 SD identity-cost 阈值的自然变异锚定（SVZ targeted + TMS 肾）
+执行日期：2026-12-19。脚本：scripts/80_a2_threshold_natural_variation.py。
+口径：所有数值均以 old_control（SVZ）或 old（TMS 肾，>=18m）细胞级 SD （ddof=1）为单位；identity cost 公式逐字复用 scripts/17_score_system.py（own_loss + prog_gain 取 max，阈值 0.5 SD）。冻结结果未改动。CSV 中 threshold_ratio = 0.5/|value_sd|（0.5 SD 相当于该尺度的多少倍）。
+
+========================================================================
+一、SVZ targeted（GSE224438；11 个 identity-assessed 类型；17 鼠：young 5 / old 6 / OSKM 6）
+========================================================================
+
+-- (a) 鼠间（个体间）变异：每鼠×类型 own-marker 得分 median（>=10 细胞/鼠×类型）换算成 old_control 细胞级 SD 单位 --
+- young_control 同组内跨鼠 SD: median 0.129 (range 0.004 to 0.435; n=11) SD 单位；0.5 SD ≈ 3.86 个鼠间 SD
+- old_control 同组内跨鼠 SD: median 0.246 (range 0.068 to 0.443; n=8) SD 单位；0.5 SD ≈ 2.03 个鼠间 SD
+- old_reprogrammed(OSKM) 同组内跨鼠 SD: median 0.223 (range 0.010 to 0.639; n=11) SD 单位；0.5 SD ≈ 2.25 个鼠间 SD
+- 跨全部 old 鼠（old_control+old_reprogrammed）SD: median 0.240 (range 0.010 to 0.822; n=11) SD 单位；0.5 SD ≈ 2.09 个鼠间 SD
+  注：old_control 中 aNSC_NPC、ependymal 仅 1 只鼠可用，neuron 0 只；这些类型同组 SD 不可计算（已如实列为 NaN），但 all_old 可计算。
+
+-- (b) 自然衰老漂移：young vs old own-marker 差（细胞级 mean，old_control 细胞级 SD 单位；正=old 高于 young，负=old 低于 young） --
+- 11 类型 signed drift: median 0.225 (range -0.145 to 0.749; n=11) SD
+- |drift|: median 0.225 (range 0.002 to 0.749; n=11) SD；0.5 SD ≈ 2.23 倍中位自然衰老漂移（0.5 SD 是中位 |drift| 的 2.23 倍；中位 |drift| 是 0.5 SD 的 44.9%）
+- |drift| > 0.5 SD 的类型数: 2/11
+- 各类型 drift (mean/median 敏感性):
+    aNSC_NPC         mean-based -0.066 SD | median-based +0.054 SD
+    astrocyte        mean-based +0.225 SD | median-based +0.022 SD
+    endothelial      mean-based +0.454 SD | median-based +0.360 SD
+    ependymal        mean-based +0.749 SD | median-based +0.691 SD
+    microglia        mean-based +0.567 SD | median-based +0.289 SD
+    mural            mean-based +0.347 SD | median-based +0.178 SD
+    neuroblast       mean-based -0.145 SD | median-based -0.118 SD
+    neuron           mean-based +0.232 SD | median-based +0.001 SD
+    oligodendrocyte  mean-based +0.015 SD | median-based -0.044 SD
+    proliferating    mean-based -0.078 SD | median-based -0.177 SD
+    qNSC             mean-based +0.002 SD | median-based -0.100 SD
+
+-- (c) 自然身份代价：把 young 当作「干预」，同一 identity_cost 公式 --
+- 11 类型自然身份代价: median 0.347 (range -0.078 to 0.749; n=11) SD
+- |natural cost|: median 0.347 (range 0.002 to 0.749; n=11) SD；0.5 SD ≈ 1.44 倍中位自然身份代价
+- natural identity cost >= 0.5 SD 的类型数: 3/11
+- 与冻结 OSKM 干预 identity cost 对照：
+    冻结 OSKM identity_cost: median 0.208 (range -0.232 to 1.053; n=11) SD；>=0.5 SD: 3/11 类型
+    自然代价中位 |0.347| vs 冻结 OSKM 中位 |0.232| SD
+
+  类型明细（SVZ，SD 单位）：
+  | 类型 | 鼠间SD(oc) | 鼠间SD(all old) | 自然漂移(mean) | 自然漂移(med) | 自然代价(own_loss) | 自然代价(prog_gain max) | 自然代价(max) | 冻结OSKM代价 |
+  |---|---|---|---|---|---|---|---|---|
+  | aNSC_NPC | n/a | 0.250 | -0.066 | +0.054 | -0.066 | n/a | -0.066 | +0.190 |
+  | astrocyte | 0.316 | 0.409 | +0.225 | +0.022 | +0.225 | +0.179 | +0.225 | +0.501 |
+  | endothelial | 0.218 | 0.217 | +0.454 | +0.360 | +0.454 | +0.023 | +0.454 | +0.112 |
+  | ependymal | n/a | 0.236 | +0.749 | +0.691 | +0.749 | -0.046 | +0.749 | +0.545 |
+  | microglia | 0.134 | 0.219 | +0.567 | +0.289 | +0.567 | +0.173 | +0.567 | +0.308 |
+  | mural | 0.245 | 0.251 | +0.347 | +0.178 | +0.347 | +0.303 | +0.347 | +0.429 |
+  | neuroblast | 0.248 | 0.240 | -0.145 | -0.118 | -0.145 | +0.408 | +0.408 | +0.208 |
+  | neuron | n/a | 0.010 | +0.232 | +0.001 | +0.232 | -0.422 | +0.232 | -0.232 |
+  | oligodendrocyte | 0.067 | 0.105 | +0.015 | -0.044 | +0.015 | +0.638 | +0.638 | -0.008 |
+  | proliferating | 0.306 | 0.269 | -0.078 | -0.177 | -0.078 | n/a | -0.078 | -0.027 |
+  | qNSC | 0.442 | 0.822 | +0.002 | -0.100 | +0.002 | n/a | +0.002 | +1.053 |
+
+========================================================================
+二、TMS 肾（16 鼠；6 年龄组；仅共享谱系映射到冻结 SVZ marker 面板）
+========================================================================
+
+映射（SVZ_MARKERS 逐字打分；TMS 肾无 score_* 列，本脚本 normalize_total(1e4)+log1p+score_genes 现场计算）：
+  - macrophage -> microglia (score_microglia)
+  - kidney capillary endothelial cell -> endothelial (score_endothelial)
+  - fenestrated cell -> endothelial (score_endothelial)
+  - kidney cortex artery cell -> endothelial (score_endothelial)
+  - kidney mesangial cell -> mural (score_mural)
+未映射（冻结 SVZ 面板无同类谱系，跳过）：podocyte、各类肾小管/集合管上皮、B/T/NK/淋巴/浆/白细胞、brush cell、fibroblast、kidney cell 等。
+
+-- (a) 鼠间变异（每鼠×类型 median，>=10 细胞；old 细胞级 SD 单位） --
+- 1m: median 0.093 (range 0.018 to 0.941; n=5) SD；0.5 SD ≈ 5.39 倍中位鼠间 SD
+- 3m: median 0.269 (range 0.025 to 0.680; n=5) SD；0.5 SD ≈ 1.86 倍中位鼠间 SD
+- 18m: median 0.352 (range 0.025 to 0.644; n=4) SD；0.5 SD ≈ 1.42 倍中位鼠间 SD
+- 21m: median 0.100 (range 0.026 to 0.280; n=4) SD；0.5 SD ≈ 5.01 倍中位鼠间 SD
+- 24m: median 0.330 (range 0.330 to 0.330; n=1) SD；0.5 SD ≈ 1.52 倍中位鼠间 SD
+- 30m: median 0.272 (range 0.271 to 0.338; n=3) SD；0.5 SD ≈ 1.84 倍中位鼠间 SD
+- young_all(1m+3m): median 0.285 (range 0.038 to 0.587; n=5) SD；0.5 SD ≈ 1.75 倍中位鼠间 SD
+- old_all(>=18m): median 0.358 (range 0.048 to 0.750; n=5) SD；0.5 SD ≈ 1.40 倍中位鼠间 SD
+  注：24m 样本仅含免疫细胞（无 fenestrated/endothelial/mesangial）；kidney capillary endothelial cell 在 old 组仅 2 只鼠有 >=10 细胞，kidney mesangial cell 在 30m 无 >=10 细胞鼠，估计很不稳定。
+
+-- (b) 自然衰老漂移（old>=18m vs young 1m/3m；own-marker 细胞级 mean 差） --
+- 映射类型 signed drift: median -0.271 (range -0.615 to 0.212; n=5) SD
+- |drift|: median 0.271 (range 0.012 to 0.615; n=5) SD；0.5 SD ≈ 1.85 倍中位自然衰老漂移
+
+-- (c) 自然身份代价（young 当作干预，同一 identity_cost 公式） --
+- 映射类型 own_loss（主口径）: median -0.271 (range -0.615 to 0.212; n=5) SD；0.5 SD ≈ 1.85 倍中位 own_loss
+- 映射类型自然身份代价（max(own_loss, prog_gain)，含非特异神经祖分数）: median 0.380 (range 0.147 to 0.510; n=5) SD；0.5 SD ≈ 1.32 倍中位自然代价
+  注意：TMS 肾无 qNSC/aNSC 神经祖细胞谱系，prog_gain 用冻结 SVZ 祖细胞打分计算仅为公式类比，qNSC/aNSC 标记在肾中非特异，4/5 类型的 max 由 prog_gain 主导；own_loss 为更可信口径（见下表）。
+
+  类型明细（TMS 肾，SD 单位）：
+  | 肾 cell_type | 映射谱系 | 鼠间SD(old_all) | 鼠间SD(young_all) | 自然漂移(mean) | 自然代价(own_loss) | 自然代价(prog_gain max) | 自然代价(max) |
+  |---|---|---|---|---|---|---|---|
+  | macrophage | microglia | 0.750 | 0.039 | -0.615 | -0.615 | +0.147 | +0.147 |
+  | kidney capillary endothelial cell | endothelial | 0.047 | 0.587 | -0.012 | -0.012 | +0.510 | +0.510 |
+  | fenestrated cell | endothelial | 0.358 | 0.285 | -0.271 | -0.271 | +0.500 | +0.500 |
+  | kidney cortex artery cell | endothelial | 0.353 | 0.557 | +0.212 | +0.212 | +0.159 | +0.212 |
+  | kidney mesangial cell | mural | 0.509 | 0.216 | -0.288 | -0.288 | +0.380 | +0.380 |
+
+========================================================================
+三、关键结论（数字）
+========================================================================
+- SVZ：同 old_control 组内跨鼠 SD 中位 0.246 SD 单位（范围 0.068–0.443，8 类型）；跨全部 old 鼠 SD 中位 0.240（0.010–0.822，11 类型）。因此 0.5 SD ≈ 2.0 倍同组鼠间 SD（all-old: 2.1 倍）。
+- SVZ 自然衰老漂移 |drift| 中位 0.225 SD（范围 0.002–0.749）：0.5 SD 是中位自然衰老漂移的 2.2 倍（中位漂移仅占 0.5 SD 的 44.9%）；2/11 类型自然漂移超过 0.5 SD。
+- SVZ 自然身份代价（young 当干预）|cost| 中位 0.347 SD（范围 0.002–0.749）：0.5 SD 是其 1.4 倍；3/11 类型达到 0.5 SD（冻结 OSKM 干预为 3/11 类型，中位 |cost| 0.232 SD）。
+- TMS 肾（3 条共享谱系、5 个肾 cell_type）：old_all 跨鼠 SD 中位 0.358 SD（0.048–0.750）；自然漂移/own_loss |drift| 中位 0.271 SD（0.5 SD ≈ 1.8 倍）；含非特异 prog_gain 的 max 自然代价 |cost| 中位 0.380 SD（0.5 SD ≈ 1.3 倍）；0.5 SD ≈ 1.4 倍鼠间 SD。
+
+========================================================================
+四、解读
+========================================================================
+- 0.5 SD 阈值在 SVZ 中约为同组鼠间自然波动的 2.0 倍、中位自然衰老漂移的 2.2 倍、中位自然老化 identity cost 的 1.4 倍：即阈值约为典型自然个体间波动/典型自然衰老漂移的 2 倍量级，不是「噪声水平」的截断。
+- 但自然老化并非全部低于 0.5 SD：自然衰老漂移超过 0.5 SD 的类型 2/11（ependymal, microglia）；把 young 当干预的自然 identity cost >=0.5 SD 的类型 3/11（ependymal, microglia, oligodendrocyte）——其中 ependymal/microglia 由 own_loss 主导（old 高于 young），oligodendrocyte 由 prog_gain(score_aNSC_NPC) 主导。因此 0.5 SD 与部分类型的自然衰老漂移同量级，不能宣称「远大于一切自然衰老漂移」；它是典型自然变异的约 1.4–2.2 倍，并且冻结 OSKM 干预同样有 3/11 类型（astrocyte/ependymal/qNSC）>=0.5 SD。
+- 冻结 OSKM 与自然老化都出现 >=0.5 SD 的类型（如 ependymal），说明 0.5 SD 是「与自然变异同量级」的经验阈值；其区分力主要来自安全窗联合判据（A 轴 reset 且 identity cost <0.5 SD），而非阈值本身远高于自然漂移。
+- TMS 肾的 3 条共享谱系给出同量级的外部参照（0.5 SD 约为 old_all 鼠间 SD 的 1.4 倍、own_loss 自然漂移的 1.8 倍、含非特异 prog_gain 的 max 自然代价的 1.3 倍）；own_loss 方向以 old 低于 young（负漂移）为主（macrophage -0.615 SD），与 SVZ 中 ependymal/microglia 的正漂移方向相反，提示自然衰老漂移具细胞类型特异性；TMS 映射类型少、老年组鼠数少，仅作支持性外部锚定。
+
+========================================================================
+五、局限（如实）
+========================================================================
+- SVZ targeted 每条件仅 5–6 只鼠（old_control 中部分类型仅 0–1 只鼠满足>=10 细胞/鼠×类型），鼠间 SD 由 2–6 个点估计，极不稳定；本分析只作描述性量级锚定，不做显著性推断。
+- SVZ 鼠身份来自作者 MULTI-seq 去多路分解的 per-cell 标注（Zenodo 12613762 v2），冻结 targeted 细胞中 71.7% 匹配到 singlet 鼠 ID；未匹配细胞不进入鼠间分析，可能引入选择偏差。
+- TMS 肾：16 只鼠分 6 个年龄组，每组 2–4 只鼠；24m 仅含免疫细胞；kidney capillary endothelial cell 老年可用鼠仅 2 只、mesangial 在 30m 无 >=10 细胞鼠——TMS 鼠间 SD 尤其不稳定。
+- TMS 肾的 marker 打分是现场按 SVZ_MARKERS 同一基因集与同一调用计算的（TMS 肾原文件无 score_* 列）；仅 macrophage/内皮/系膜 3 条谱系可映射，其余肾类型（足细胞、肾小管上皮、淋巴细胞、成纤维等）因冻结 SVZ 面板无同类谱系而跳过；microglia 标记含 Tmem119/Sall1 等脑小胶质特异基因，在肾巨噬细胞中可能非特异。
+- TMS 肾自然身份代价的 prog_gain 用冻结 SVZ 祖细胞打分（qNSC/aNSC_NPC/tac1_tap）计算，qNSC/aNSC 为神经标记、在肾中非特异；TMS 以 own_loss 为主口径，prog_gain 仅作公式类比，解读需谨慎。
+- SVZ 的 young vs old 差用细胞级 mean（与冻结 identity_cost 分子口径一致），未按鼠加权；鼠级 median 的敏感性结果见 CSV。
+- 本分析只新增脚本与结果文件，不改 docs/、不改冻结 results、不下载数据。
+
+========================================================================
+六、建议 Methods 英文（2 句，含数字与口径）
+========================================================================
+Sentence 1: To anchor the 0.5-SD identity-cost threshold against natural variation, we expressed mouse-level marker-score medians (>=10 cells per mouse x cell type) and young-versus-old marker-score differences in old-control cell-level SD units (ddof=1): across the 11 SVZ identity-assessed cell types, the median between-mouse SD was 0.25 SD units within old controls (0.24 SD units across all old mice), the median absolute young-versus-old own-marker drift was 0.22 SD units, and the median natural ageing identity cost (treating young as the intervention in the same max(own_loss, prog_gain) formula) was 0.35 SD units, so the 0.5-SD threshold corresponded to approximately 2.0x the between-mouse SD, 2.2x the median natural ageing drift, and 1.4x the median natural ageing identity cost, although natural ageing itself reached >=0.5 SD in 3 of 11 cell types (ependymal, microglia, oligodendrocyte).
+
+Sentence 2: In an independent TMS kidney dataset (16 mice, 6 age groups; three shared lineages mapped onto the same marker panel: macrophage to microglia, endothelial cells to endothelial, and mesangial cells to mural), the median between-mouse SD was 0.36 SD units and the median young-versus-old own-marker drift (the own-loss component when young is treated as the intervention) was 0.27 SD units, corresponding to approximately 1.4x and 1.8x the 0.5-SD threshold; these anchors are descriptive and rest on only 5-6 (SVZ) or 2-4 (TMS kidney) mice per group, so the variance estimates are imprecise.
+

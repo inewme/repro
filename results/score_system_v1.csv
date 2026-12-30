@@ -1,0 +1,12 @@
+ct,n_young,n_old,n_reprog,young_median,old_median,reprog_median,young_ci_lo,young_ci_hi,shift_to_young,reprog_vs_old_p,A_reset_ok,identity_cost,identity_cost_lineage,efficiency,safe_window
+aNSC_NPC,508,99,122,0.084,0.096,0.071,-0.204,0.214,2.095,0.22342151826655743,True,0.19,own_loss(score_aNSC_NPC),11.02,True
+astrocyte,631,166,96,0.273,0.323,0.292,-0.288,0.4,0.626,0.013462458628599608,True,0.501,own_loss(score_astrocyte),1.25,False
+endothelial,1137,850,452,0.002,0.022,0.015,-0.282,0.083,0.316,0.0082342012331264,True,0.112,own_loss(score_endothelial),2.83,True
+ependymal,375,61,227,-0.207,0.035,0.045,-0.304,0.138,-0.043,0.8191955514142166,True,0.545,own_loss(score_ependymal),-0.08,False
+microglia,3948,1743,1549,-0.114,-0.085,-0.095,-0.268,0.026,0.352,1.170251571705299e-15,True,0.308,own_loss(score_microglia),1.14,True
+mural,478,274,209,0.041,0.049,0.049,-0.216,0.185,0.023,0.20050286318283594,True,0.429,own_loss(score_mural),0.05,True
+neuroblast,1243,314,331,0.149,0.167,0.159,0.013,0.244,0.399,0.023490101009474736,True,0.208,prog_gain(score_tac1_tap),1.92,True
+neuron,771,51,318,-0.196,-0.144,0.046,-0.31,0.018,-3.661,5.495230551010044e-07,False,-0.232,own_loss(score_neuron),-36.61,False
+oligodendrocyte,1588,1147,659,0.013,0.024,0.022,-0.092,0.112,0.177,0.021656660971301495,True,-0.008,prog_gain(score_tac1_tap),1.77,True
+proliferating,1302,218,320,0.052,0.061,0.036,-0.233,0.192,2.913,1.2159977148252742e-06,True,-0.027,own_loss(score_tac1_tap),29.13,True
+qNSC,469,197,161,0.187,0.238,0.052,-0.171,0.398,3.613,1.1564299410358633e-06,True,1.053,own_loss(score_qNSC),3.43,False

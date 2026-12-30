@@ -1,0 +1,137 @@
+======================================================================
+M9（第五轮审稿）：whole-body OSKM 盲测队列 × A-500 签名
+post-hoc 敏感性重打分 —— 结果摘要
+日期: 2026-12-19    脚本: scripts/77_m9_a500_blind_sensitivity.py
+======================================================================
+
+== 诚实口径声明（必须先读） ==
+- 本分析为 post-hoc exploratory，非预注册内容：预注册盲测（results/blindtest_preregistered.md，2026-12-02）冻结的 A 轴读数是
+  脑衰老签名 top200；改用 A-500 签名重打分是第五轮审稿意见（M9）提出的
+  敏感性检验，发生在盲测结局数据已产出并写入结果记录之后（2026-12-19）。
+  因此其结果不进入预注册判定，不改变盲测主结论，仅回答审稿人「为何盲测不用 A-500」的敏感性问句。
+- 除签名外一切冻结参数逐字照抄 48 脚本：QC n_genes 200–6000、mt≤15%；
+  log1p-CP10K + sc.tl.score_genes（控制基因校正）；sig_score = up−dn；
+  shift_to_young = (med_rp−med_oc)/(med_yc−med_oc)；A_reset = shift>0 且
+  双侧 MWU p<0.05；identity_cost = max(own_loss, prog_gain)（old_control
+  SD 参照，阈值 0.5 SD）；每类型 ≥20 old + ≥20 reprogrammed；置换种子 0。
+- 细胞集与冻结盲测完全相同（同一 48a 导出；QC 与签名无关）。
+- identity_cost 由构造与签名无关（用 SVZ 谱系 marker 得分，不用 A 签名），
+  故 identity 腿在两签名下逐值相同——本敏感性只检验 A 读数腿。
+- 队列约束照旧：cohort1 无 young 对照（shift/安全窗不可算，只做 rp-vs-oc
+  MWU + 置换 + identity cost）；cohort2 年龄×测序 lane 完全混杂
+  （within-lane rp-vs-oc 为可靠读数，shift/安全窗数值不可认证）。
+
+== harness 验证（Arm0） ==
+- 用冻结脑签名 top200 重跑两队列，与 results/blindtest_wholebody_v1.csv
+  逐值比对（p 全精度 round_trip 解析、其余按冻结舍入位）：
+  一致 = True；不一致处 = 0
+- 验证通过：A-500 腿与冻结结果唯一差异即签名本身（置换标签流
+  亦逐位相同：每 arm 前重置种子 0、cohort1 先耗流、cohort2 续流）。
+
+== 两签名谱系与重叠（Supplementary Table 3 口径） ==
+- A-500 = results/a_axis_signature_v3.csv（TMS kidney，M/ct/src 残差化
+  age-Spearman，全量 4,022 基因）top500 up/dn；脑签名 =
+  results/brain_aging_signature.csv（TMS brain 残差化 age-Spearman，
+  4,026 基因）top200 up/dn。两签名构造对象近乎不相交（不同组织、
+  不同细胞样本集），见 m7_signature_lineage 谱系表。
+- 重叠（小鼠符号直配）：A-500(top500) ∩ 脑(top200) 合计 = 33
+  （up∩up = 13，dn∩dn = 4，跨方向 = 16）；
+  A-500(top200 口径) ∩ 脑(top200) = 11（重叠数对截断档
+  敏感，引用须注明档位——m7 谱系表登记 top500 口径 33，本脚本复算
+  与谱系表一致（33）。
+  重叠基因: Acsbg1, Acta2, C1qa, C1qb, C1qc, Cst7, Ctss, Dclk1, Dgkb, Dkk3, Fam107a, Fgfr3, Ggt5, Gria2, H2-Aa, H2-Ab1, H2-Eb1, Itih5, Klhdc8b, Lgals3, Lhfp, Lilra5, Ly9, Mylk, Ndn, Ntrk2, Prelp, Rasd1, Slc5a6, Syn2, Tnfaip3, Tubb3, Zcchc18
+- 在盲测特征集中的命中率（基因在特征集内 = 可被扫描打分，
+  不代表该基因在脑/全身体细胞中有表达）：cohort1 A-500 up 491/500,
+  dn 493/500（脑签名 up 190/200,
+  dn 176/200）；cohort2 A-500 up 491/500,
+  dn 493/500（脑签名 up 190/200,
+  dn 176/200）。A-500 构造自肾组织，特征命中率高
+  不消除组织错配——跨组织读数的生物学有效性仍受限，解读时保留。
+
+== cohort1 ==
+- 无 young 对照 → shift_to_young / A_reset_ok / 安全窗不可计算
+  （冻结口径照抄，留空）；判定 = MWU 双侧 p + 方向 + 置换 p
+  + identity cost（old_control SD 参照，不需要 young）。
+- 方向语义（两签名同）：签名得分升高 = 更老（agedward）；
+  年轻向（youngward）= rp 得分降低 / 向 young 中位数靠拢。
+
+| 类型 | n_old/n_rp | A-500 MWU p (med oc→rp) | A-500 perm p(年轻向) | 脑 MWU p (med diff) |
+|---|---|---|---|---|
+| Astrocyte_qNSC | 72/69 | 0.00348 (0.05→0.057) | 0.999 | 0.251 (+0.019) |
+| Oligodendrocyte | 154/169 | 0.0437 (0.074→0.078) | 0.969 | 0.123 (-0.006) |
+| Neuroblast | 27/42 | 0.103 (0.056→0.07) | 0.976 | 0.83 (-0.013) |
+| Microglia | 220/263 | 0.184 (0.067→0.066) | 0.0929 | 0.0689 (-0.006) |
+| Endothelial | 38/53 | 0.744 (0.059→0.057) | 0.424 | 0.512 (+0.002) |
+
+- 判定：A-500 0/5 可评估类型达「MWU p<0.05 且年轻向」（脑签名冻结 0/5）。
+  MWU p<0.05（不计方向）：A-500 2/5（脑 0/5）。
+  A-500 MWU p 最小类型：Astrocyte_qNSC（p=0.00348，该类型置换年轻向 p=0.999）；置换 p 最小（最年轻向）类型：Microglia（0.0929）。
+  |中位差| 最大 0.014（脑签名冻结上限 0.019 签名 SD 量级）。
+- identity cost：4/5 类型 < 0.5 SD（最大 0.653 @ Neuroblast，与冻结值逐字相同）；两签名下逐值相同（构造与签名无关）。
+
+== cohort2 ==
+- young×lane 完全混杂 → shift 数值不可认证；判读以同批 rp-vs-oc
+  MWU/置换为准（冻结口径照抄）。
+- 方向语义（两签名同）：签名得分升高 = 更老（agedward）；
+  年轻向（youngward）= rp 得分降低 / 向 young 中位数靠拢。
+
+| 类型 | n_old/n_rp/n_yc | A-500 MWU p (med oc→rp, yc) | shift* | A-500 perm p(年轻向) | 脑 MWU p (med diff) |
+|---|---|---|---|---|---|
+| Oligodendrocyte | 338/196/480 | 0.000155 (0.082→0.086, yc 0.081) | -5.92 | 0.999 | 0.892 (+0.002) |
+| Endothelial | 89/47/103 | 0.0131 (0.057→0.068, yc 0.059) | 4.80 | 0.996 | 0.217 (+0.007) |
+| Microglia | 411/235/343 | 0.0879 (0.074→0.075, yc 0.073) | -1.68 | 0.927 | 0.194 (-0.007) |
+| Astrocyte_qNSC | 157/89/295 | 0.131 (0.068→0.071, yc 0.071) | 1.09 | 0.835 | 0.301 (+0.006) |
+| Neuroblast | 77/77/274 | 0.444 (0.076→0.078, yc 0.074) | -1.37 | 0.738 | 0.147 (-0.012) |
+| Mural | 24/20/47 | 0.487 (0.087→0.096, yc 0.104) | 0.51 | 0.71 | 0.273 (-0.020) |
+| aNSC_NPC | 75/43/232 | 0.663 (0.091→0.09, yc 0.086) | 0.17 | 0.422 | 0.797 (+0.000) |
+
+* shift 分母 |med_yc−med_oc|（A-500）依次为 Oligodendrocyte 0.001, Endothelial 0.002, Microglia 0.001, Astrocyte_qNSC 0.003, Neuroblast 0.002, Mural 0.017, aNSC_NPC 0.005——最大仅 0.017 签名 SD（趋零分母；年龄×lane 混杂下
+  shift 数值不可认证，为 prereg 预先声明；A_reset_ok 的机械判定
+  在此分母下不具证据效力，见下文逐一诊断）。
+
+- 判定：A-500 1/7 可评估类型机械性达 A_reset_ok（shift>0 且 MWU p<0.05；脑签名冻结 0/7）——旗标类型逐一诊断见下节。
+  MWU p<0.05（不计方向）：A-500 2/7（脑 0/7）。
+  A-500 MWU p 最小类型：Oligodendrocyte（p=0.000155，该类型置换年轻向 p=0.999）；置换 p 最小（最年轻向）类型：aNSC_NPC（0.422）。
+  |中位差| 最大 0.011（脑签名冻结上限 0.020 签名 SD 量级）。
+- identity cost：7/7 类型 < 0.5 SD（最大 0.147 @ Mural，与冻结值逐字相同）；两签名下逐值相同（构造与签名无关）。
+- 安全窗：A-500 1/7 机械性入窗（脑冻结 0/7）——入窗腿依赖 shift，
+  不可认证。
+
+== 机械性 A_reset_ok 旗标类型逐一诊断（诚实口径） ==
+- cohort2 / Endothelial：MWU p=0.0131、shift=4.80，分母 med_yc−med_oc=+0.002（趋零）；rp 中位 0.068 甚至高于 young 中位 0.059，置换年轻向 p=0.996（within-batch 位移实为老年向）
+  → 属 prereg 预先声明的「趋零分母噪声放大」伪影（与冻结脑签名
+  cohort2 Astrocyte_qNSC shift=2.32 同类），不可认证为重置。
+
+== 并排判定 ==
+- cohort1：脑签名 0/5 → A-500 0/5；
+- cohort2：脑签名 0/7 → A-500 1/7（可评估类型 = 7，见下方口径注记）。
+- 方向一致性：5/12 类型 A-500 与脑签名中位差方向一致（各类型 |中位差| 均 ≤ 0.02 签名 SD，方向翻转多在噪声量级）。
+- 名义显著（MWU p<0.05）方向拆分：A-500 老年向 4 类 / 年轻向 0 类（脑签名冻结 0 类）。
+- 口径注记（如实）：prereg 结果记录行文写「0/8（cohort2）」，其表内实列
+  7 个入检类型 + 1 行「数字聚类 27-30 未入检验」；冻结 v1 CSV 与作者
+  metadata 交叉表均证实可评估类型 = 7（Ependymal/Macrophage/OPC/数字聚类
+  均不满足 ≥20/≥20）。引用时以 0/7 为准并注明该行文滑动。
+
+== 诚实结论 ==
+- 年轻复位判定：A-500 cohort1 0/5、cohort2 1/7（唯一旗标为趋零分母伪影，见逐一诊断）——无可认证的年轻复位，与脑签名冻结判定（0/5、0/7）一致。
+- 名义显著位移（MWU p<0.05，4 类）：cohort2/Oligodendrocyte p=0.000155 (med diff +0.004); cohort1/Astrocyte_qNSC p=0.00348 (med diff +0.007); cohort2/Endothelial p=0.0131 (med diff +0.011); cohort1/Oligodendrocyte p=0.0437 (med diff +0.004)。方向上全部为老年向（4 老年向 / 0 年轻向；签名得分升高 = 更老）——即按 A-500 读数重编程细胞反而更「老」，方向与年轻复位相反，不构成任何年轻化证据。
+- 因此盲测叙事不需要修改：A-500 敏感性未产生可认证的阳性信号，其名义信号方向（老年向）反而与脑签名全阴性判定相容——冻结 0/5+0/7 阴性判定对签名选择稳健。
+- 诚实边界：本分析为 post-hoc exploratory；A-500 的名义显著读数
+  若被断章取义引用（如 cohort2 Oligodendrocyte p=1.6e-4）必须同时
+  说明其方向为老年向、非重置，且 post-hoc 签名选择 + cohort1 无 young + cohort2 年龄×lane 混杂使任何认证都不成立。
+- 与主稿关系：主稿 SVZ targeted 队列 8/9 阳性主张（A-500 口径）不受
+  本分析影响；盲测腿部仍为阴性。两签名在盲测队列上的判定一致性
+  只说明签名选择在该数据上的敏感性有限，不构成对 targeted 队列
+  结论的复核。
+- 解释注意：两签名构造对象近乎不相交（A-500 top500 ∩ 脑 top200 重叠
+  仅 33 基因，见谱系节），逐类型中位差方向仅 5/12 一致——「判定一致」是不同基因集对同一数据的收敛，
+  不是同一读数的重复测量。A-500 特征集命中率虽高（~98%），但包含 ≠
+  有表达；肾组织签名跨组织用于全身体细胞，读数有效性仍受组织错配
+  限制（exploratory 解读的另一重保留）。
+
+== 建议的 Methods 补句（英文两句，含 post-hoc 声明） ==
+1. "As a post-hoc, exploratory sensitivity analysis requested during review -- and explicitly not part of the pre-registered blind test -- we re-scored both whole-body OSKM cohorts with the A-500 signature (TMS kidney M-residualized age-Spearman top 500 up/down) substituted for the pre-registered brain-aging signature, holding every other frozen parameter (QC thresholds, scoring, shift and identity-cost definitions, minimum cell counts, permutation seed) unchanged."
+2. "This substitution mechanically flagged 1 type(s) -- cohort2 Endothelial (shift = 4.80 on a near-zero age-confounded denominator, within-batch displacement aged-ward, permutation p = 0.996) -- which we report verbatim but treat as non-certifiable, and certified no reset in any remaining evaluable type (0/5 and 0/7 young-ward); every nominal within-batch displacement under A-500 was aged-ward rather than young-ward (all |median differences| <= 0.014 signature-SD units); identity costs -- signature-independent by construction -- were unchanged (all cohort-2 types below the 0.5 SD window), and given the post-hoc choice of signature together with the complete age-by-lane confounding in cohort 2 and the absence of young controls in cohort 1, no A-axis reset in the whole-body cohorts can be certified under any signature; the pre-registered brain-signature result remains the primary blind-test readout."
+
+环境: scanpy 1.11.5, numpy 2.2.6, pandas 2.3.3, scipy 1.14.1
+输出: results/m9_a500_blind_sensitivity.csv（并排对照逐类型）

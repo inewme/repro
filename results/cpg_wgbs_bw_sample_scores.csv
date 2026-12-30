@@ -1,0 +1,13 @@
+gsm,group,title,global_age_score
+GSM7295273,young,Young_Skin_Control_1,0.0736
+GSM7295274,young,Young_Skin_Control_3,-0.0005
+GSM7295275,young,Young_Skin_Control_4,-0.0731
+GSM7295276,old,Old_Skin_Control_5760,0.6742
+GSM7295277,old,Old_Skin_Control_5761,1.1913
+GSM7295278,old,Old_Skin_Control_5762,1.1735
+GSM7295279,old,Old_Skin_Control_5764,0.961
+GSM7295280,dox,Old_Skin_Dox_253,0.5327
+GSM7295281,dox,Old_Skin_Dox_284,0.2963
+GSM7295282,dox,Old_Skin_Dox_285,0.369
+GSM7295283,dox,Old_Skin_Dox_288,0.311
+GSM7295284,dox,Old_Skin_Dox_904,0.5838

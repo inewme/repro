@@ -1,0 +1,12 @@
+# 来源：axis2 独立预注册审计的冻结逐字转写（D:\code\bioinformatics\axis2\docs\final_harvest.md §1.3 与 §2–§4，tag v1.0-harvest）。
+# 双钟平面三情形（co-reset / 整体年龄交换 / 病理性贴龄）+ 目标象限缺席；逐字转写，禁止改写数值。
+scenario,dataset,quantity,value,p_value_or_note
+co_reset,D-2 GSE54848 (HDF→iPSC reprogramming; 30 samples),samples in two-clock co-decline (co-reset) quadrant,25/30,
+co_reset,D-2 GSE54848,aging-clock total displacement day0→day28 (horvath2013),-54.6 y,
+co_reset,D-2 GSE54848,developmental-clock total displacement day0→day28 (bohlin),-8.44 wk (24.71→16.27),
+co_reset,D-2 GSE54848,developmental-clock total displacement day0→day28 (knight),-10.74 wk (24.76→14.02),
+whole_age_exchange,D-4 GSE224361 (heterochronic parabiosis liver; mammalian1),OldHet vs OldIso median age difference,-0.29,p=0.032
+whole_age_exchange,D-4 GSE224361 (heterochronic parabiosis liver; mammalian1),YoungHet vs YoungIso median age difference,+0.18,p=0.008
+whole_age_exchange,D-4 GSE224361 (heterochronic parabiosis liver; mammalian1),group-median ordering YoungIso<YoungHet<OldHet<OldIso,0.54<0.73<1.53<1.81,midpoint invariant
+pathological_on_target,D-1 GSE182991 (HGPS blood EPIC; 27 samples),horvath2013 acceleration median HGPS vs CTRL,+0.5 vs +0.4,no separation; consistent with the Horvath 2018 (skin&blood) reading
+target_quadrant,all F5 audit datasets,selective functional rejuvenation (eAge down and devAge flat),absent,WGBS descriptive singleton 1/32 without test support

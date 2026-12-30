@@ -1,0 +1,11 @@
+cell_type,n_peaks,marker_hit,frac
+B cells,17,0,0.0
+Kupffer 01,48,0,0.0
+Kupffer 02,252,0,0.0
+T/ILC cells,11,0,0.0
+cholangiocyte 01,158,0,0.0
+cholangiocyte 02,26,0,0.0
+endothelial,71,0,0.0
+hepatocyte,300,0,0.0
+mesenchymal,41,0,0.0
+non-resident myeloid,31,0,0.0

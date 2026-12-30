@@ -1,0 +1,64 @@
+M8(b) Perturb-seq 盲测 42 个 safe-window calls：经验置换 FDR / precision 估计
+脚本 scripts/76_m8b_safe_window_fdr.py；N_PERM=1000（4×250 分块幂等执行，seed(perm_id)=20261202+perm_id-1，逐置换可复现）
+
+== 口径与假设 ==
+1) 冻结判定（37 脚本 map 口径，逐字未改）：safe = A_shift<0 & MWU p<0.05（双侧）
+   & identity_cost<0.5 & n>=20（QC 后）；identity_cost=max(own_loss,prog_gain)，
+   NT 参照=同库 NT，std ddof=1。42 个 safe 全部复现（含 4 个验证 TF）。
+2) 置换设计：QC-passed 且 guide+（非 WT）的细胞池（27966 细胞 / 401 标签 = 371 评估扰动 + 2 NT + 28 个 n<20 小扰动标签），
+   按「库内重排」（CRA 标签只在 CRA 池内重排、CRI 同理）随机重排扰动标签；
+   每个标签的细胞数、库构成、标签多重集严格不变。理由：冻结比较全部是
+   同库内（pert vs 同库 NT）进行的，库/批次效应是与标签无关的噪声，
+   应被零分布吸收，故库内置换是最忠实的零假设。
+3) 计算量声明（精确等价，非近似）：逐细胞 A_sig/own/prog 与扰动标签无关
+   （标签=guide UMI argmax，正是被置换的对象；QC 门控只依赖细胞自身），
+   故逐细胞分数一次计算、全部置换共用；每次置换全量重算全部标签依赖量
+   （分组、A_shift、MWU p、identity_cost、safe 判定与计数）。cellmeta 的
+   逐位正确性已由 70 脚本对 h5ad 流式重扫验证（max|Δ|<1e-6），本脚本另将
+   371 个扰动的冻结统计量全部对表复现通过（见下）。
+4) N_PERM=1000：与 38/70 脚本冻结置换口径一致；因单进程长跑被环境中断过，
+   改为 4×250 分块、逐置换确定性种子、按 perm_id 幂等续算（结果与单次长跑等价）。
+
+== 观测复现校验 ==
+371 扰动 n_cells/A_shift/MWU p/identity_cost/safety_call 与冻结 map 逐一对表通过；max|Δshift|=5.00e-04，max|Δp|=2.78e-17，max|Δcost|=4.99e-04
+safe=42 与冻结名单逐字一致；4 个验证 TF（CRI_STAT3, CRI_ZFX, CRA_E2F3, CRA_EZH2）均为 safe
+
+== 置换结果（纯噪声下的 safe 窗命中数）==
+E_null = 9.23（sd 4.92；95% 区间 [2, 21]；四分位 [6, 12]；范围 [0, 33]）
+MWU 校准：n_reset_sig_nominal 均值 9.30，与理论 9.3（=371×2.5%，双侧 5% 的负向半区）一致——置换零分布按预期工作
+经验 P(n_safe ≥ 42) = 0/1000（add-one p = 0.0010）：观测 42 远超纯噪声期望（富集 4.6×）
+identity_break（cost≥0.5）在零下均数 0.93（成本判据在零下几乎不触发，符合其小样本量敏感性设计意图）
+逐扰动 null-safe 概率：均值 2.49%，最大 3.90%（n 小的扰动更高）；4 个验证 TF 对应 1.90%–2.90%
+
+== precision（置换口径，保守下界）==
+precision = 1 − E_null/42 = 78.03%（点估计）
+更保守取 E_null 的 95% 上界：≥ 1 − q97.5/42 = 50.00%
+口径声明：该值假设「FP 仅源于标签噪声、且非噪声 safe calls 均为真复位」，
+是置换口径下的保守下界，不是真值；E_null 将全部 371 个扰动都当作零效应，
+对噪声 FP 数偏保守（若部分扰动有真实效应，噪声 FP 实际更少）。
+
+== base-rate 算术（验证锚定口径，纯算术）==
+假设A1：4 个验证阳性（CRISPRi-STAT3/ZFX、CRISPRa-E2F3/EZH2）均为真且都在 42 内（成立）
+假设A2：真阳性 TF 全部落入 safe 窗（对真复位无假阴）
+假设A3：验证覆盖相当于 recall r∈[0.5,1.0] 的真阳性份额，即 371 个扰动中
+        真阳性总数 T = 4/r ∈ [4, 8]
+→ precision = T/42 ∈ [9.52%, 19.05%]
+无条件下界（仅凭已验证 4 个，不需 A2/A3）：precision ≥ 4/42 = 9.52%
+若放宽 A2（真阳性未必全部落窗），被检出的真阳性即 4 个，precision = 9.52%
+
+== 两口径的关系（诚实声明）==
+置换口径度量「可归因于标签噪声的假阳性被排除后的占比」，base-rate 口径度量
+「可确认为真复位体的真阳性占比」；两者之间的差额对应「A-shift 真实存在
+（置换下不可归因于噪声）但复位表型未经独立验证」的 calls。precision 真值
+介于 [4/42, 1−E_null/42]（置换噪声模型下），其中验证锚定子区间为
+[9.5%, 19.0%]；本分析不对该差额作超出上述口径的担保。
+
+== 建议 Methods 补充句（英文，两句）==
+To estimate the empirical false-positive rate of the 42 safe-window calls, we
+permuted perturbation labels within each library (preserving per-label cell
+counts) and re-ran the full frozen scoring pipeline 1000 times; under pure
+label noise the safe window yields E_null = 9.2 expected calls
+(P(n_safe ≥ 42) = 0.0010), giving a permutation-based precision lower
+bound of 1 − E_null/42 = 0.78. Validation-anchored base-rate
+arithmetic—treating the four experimentally validated TFs as 50–100% recall of
+all true positives—bounds precision between 9.52% and 19.05%, with an assumption-free floor of 4/42 = 0.095.

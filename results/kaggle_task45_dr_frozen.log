@@ -1,0 +1,45 @@
+[{"stream_name":"stdout","time":4.501899819,"data":"entries: 86\n"}
+,{"stream_name":"stdout","time":4.5022598160000005,"data":"grid: {'Blood/LTDR': 2, 'Blood/Old': 2, 'Blood/STDR': 3, 'Blood/Young': 3, 'Brain/LTDR': 2, 'Brain/Old': 2, 'Brain/STDR': 2, 'Brain/Young': 3, 'Heart/LTDR': 3, 'Heart/Old': 3, 'Heart/STDR': 3, 'Heart/Young': 3, 'Kidney/LTDR': 3, 'Kidney/Old': 3, 'Kidney/STDR': 3, 'Kidney/Young': 3, 'Liver/LTDR': 3, 'Liver/Old': 3, 'Liver/STDR': 3, 'Liver/Young': 3, 'Lung/LTDR': 3, 'Lung/Old': 2, 'Lung/STDR': 3, 'Lung/Young': 3, 'Muscle/LTDR': 3, 'Muscle/Old': 2, 'Muscle/STDR': 2, 'Muscle/Young': 3, 'Skin/LTDR': 2, 'Skin/Old': 2, 'Skin/STDR': 3, 'Skin/Young': 3}\n"}
+,{"stream_name":"stdout","time":6.191846065,"data":"  downloaded 10/86\n"}
+,{"stream_name":"stdout","time":7.806971876,"data":"  downloaded 20/86\n"}
+,{"stream_name":"stdout","time":10.28516497,"data":"  downloaded 30/86\n"}
+,{"stream_name":"stdout","time":12.305666736,"data":"  downloaded 40/86\n"}
+,{"stream_name":"stdout","time":14.123783648,"data":"  downloaded 50/86\n"}
+,{"stream_name":"stdout","time":15.654223052,"data":"  downloaded 60/86\n"}
+,{"stream_name":"stdout","time":18.255608384,"data":"  downloaded 70/86\n"}
+,{"stream_name":"stdout","time":21.280825096,"data":"  downloaded 80/86\n"}
+,{"stream_name":"stdout","time":22.341125243,"data":"all downloaded\n"}
+,{"stream_name":"stdout","time":22.341163404,"data":"\n"}
+,{"stream_name":"stdout","time":22.341174212,"data":"sample grid:\n"}
+,{"stream_name":"stdout","time":22.341177978,"data":"  Blood: {'LTDR': 2, 'Old': 2, 'STDR': 3, 'Young': 3} (n=10)\n"}
+,{"stream_name":"stdout","time":22.341180881,"data":"  Brain: {'LTDR': 2, 'Old': 2, 'STDR': 2, 'Young': 3} (n=9)\n"}
+,{"stream_name":"stdout","time":22.341184398,"data":"  Heart: {'LTDR': 3, 'Old': 3, 'STDR': 3, 'Young': 3} (n=12)\n"}
+,{"stream_name":"stdout","time":22.341202578,"data":"  Kidney: {'LTDR': 3, 'Old': 3, 'STDR': 3, 'Young': 3} (n=12)\n"}
+,{"stream_name":"stdout","time":22.341207238,"data":"  Liver: {'LTDR': 3, 'Old': 3, 'STDR': 3, 'Young': 3} (n=12)\n"}
+,{"stream_name":"stdout","time":22.341212046,"data":"  Lung: {'LTDR': 3, 'Old': 2, 'STDR': 3, 'Young': 3} (n=11)\n"}
+,{"stream_name":"stdout","time":22.341216841,"data":"  Muscle: {'LTDR': 3, 'Old': 2, 'STDR': 2, 'Young': 3} (n=10)\n"}
+,{"stream_name":"stdout","time":22.341221126,"data":"  Skin: {'LTDR': 2, 'Old': 2, 'STDR': 3, 'Young': 3} (n=10)\n"}
+,{"stream_name":"stdout","time":22.638091152,"data":"Blood: d_oy=+0.440 d_lt=-0.043 (p=0.43792839819396356) d_st=+0.217 (p=0.9235692447995346)\n"}
+,{"stream_name":"stdout","time":22.887154736,"data":"Brain: d_oy=+0.146 d_lt=-0.064 (p=0.42098948843836415) d_st=+0.249 (p=0.7515221052279093)\n"}
+,{"stream_name":"stdout","time":23.213586413,"data":"Heart: d_oy=+0.692 d_lt=+0.268 (p=0.7588588657856614) d_st=+0.138 (p=0.6677011876936902)\n"}
+,{"stream_name":"stdout","time":23.579554239,"data":"Kidney: d_oy=+0.523 d_lt=+0.098 (p=0.7122720626183368) d_st=+0.412 (p=0.9420803860919091)\n"}
+,{"stream_name":"stdout","time":23.901151288,"data":"Liver: d_oy=+0.444 d_lt=+0.222 (p=0.7522872903144199) d_st=+0.221 (p=0.7462284299582054)\n"}
+,{"stream_name":"stdout","time":24.187962905,"data":"Lung: d_oy=+0.929 d_lt=-0.244 (p=0.1420722998330618) d_st=+0.052 (p=0.5724168758325934)\n"}
+,{"stream_name":"stdout","time":24.464317187,"data":"Muscle: d_oy=+0.712 d_lt=-0.194 (p=0.3655003955833744) d_st=+0.086 (p=0.563559001332504)\n"}
+,{"stream_name":"stdout","time":24.732126784,"data":"Skin: d_oy=+0.044 d_lt=+0.089 (p=0.9182879812229935) d_st=+0.287 (p=0.8957939569176444)\n"}
+,{"stream_name":"stdout","time":24.737654638,"data":"\n"}
+,{"stream_name":"stdout","time":24.737712671,"data":"=== P19 VERDICT ===\n"}
+,{"stream_name":"stdout","time":24.737737351,"data":"pred1 aging recapture: pos tissues 8/8 (\u003e=5 needed)\n"}
+,{"stream_name":"stdout","time":24.740104167,"data":"pred2 LTDR: merged z=-0.554 (one-sided p=0.7103; need z\u003e=1.96) mean_d=+0.017\n"}
+,{"stream_name":"stdout","time":24.740137842,"data":"pred2 STDR: merged z=-2.255 mean_d=+0.208 (same-direction needed: mean_d\u003c0)\n"}
+,{"stream_name":"stdout","time":24.740143326,"data":"pred2 depth: |d_lt|=0.017 vs |d_st|=0.208 (need LTDR\u003e=STDR)\n"}
+,{"stream_name":"stdout","time":24.740429719,"data":"pred1=True pred2=False (dir=False weak-band=False)\n"}
+,{"stream_name":"stdout","time":24.740449936,"data":"VERDICT: NOT SUPPORTED\n"}
+,{"stream_name":"stdout","time":24.740776068,"data":"DONE\n"}
+,{"stream_name":"stderr","time":28.218563578,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":28.218608075,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":28.695574346,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":28.69560626,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":31.449730337,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":33.171121806,"data":"[NbConvertApp] Writing 354559 bytes to __results__.html\n"}
+]

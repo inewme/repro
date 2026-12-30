@@ -1,0 +1,12 @@
+{
+ "id": "williamhlq/task44-gtex-audit",
+ "title": "Task44 gtex audit",
+ "code_file": "task44_gtex_audit.py",
+ "language": "python",
+ "kernel_type": "script",
+ "enable_gpu": false,
+ "enable_internet": true,
+ "competition_sources": [],
+ "kernel_sources": [],
+ "dataset_sources": []
+}

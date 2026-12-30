@@ -1,0 +1,170 @@
+[{"stream_name":"stdout","time":4.368219094,"data":"annotated RNA samples with age: 22951\n"}
+,{"stream_name":"stdout","time":4.383065984,"data":"SMTSD units: 55\n"}
+,{"stream_name":"stdout","time":4.383162287,"data":"candidate units (annotation prefilter): 47\n"}
+,{"stream_name":"stdout","time":4.38318212,"data":"  CAND Adipose - Subcutaneous {'60-69': 239, '50-59': 251, '40-49': 122, '20-29': 64, '30-39': 65, '70-79': 22}\n"}
+,{"stream_name":"stdout","time":4.38320033,"data":"  CAND Adipose - Visceral (Omentum) {'60-69': 173, '50-59': 191, '20-29': 46, '30-39': 45, '40-49': 90, '70-79': 19}\n"}
+,{"stream_name":"stdout","time":4.383285939,"data":"  CAND Adrenal Gland {'50-59': 92, '60-69': 82, '20-29': 22, '30-39': 21, '40-49': 51, '70-79': 7}\n"}
+,{"stream_name":"stdout","time":4.383294493,"data":"  CAND Artery - Aorta {'60-69': 136, '50-59': 156, '20-29': 39, '30-39': 40, '40-49': 70, '70-79': 9}\n"}
+,{"stream_name":"stdout","time":4.383578733,"data":"  CAND Artery - Coronary {'60-69': 80, '50-59': 97, '20-29': 16, '30-39': 13, '40-49': 41, '70-79': 6}\n"}
+,{"stream_name":"stdout","time":4.383591404,"data":"  CAND Artery - Tibial {'60-69': 220, '50-59': 260, '40-49': 135, '20-29': 70, '30-39': 65, '70-79': 20}\n"}
+,{"stream_name":"stdout","time":4.383597911,"data":"  CAND Brain - Amygdala {'50-59': 55, '60-69': 85, '70-79': 10, '40-49': 16, '20-29': 6, '30-39': 5}\n"}
+,{"stream_name":"stdout","time":4.383603512,"data":"  CAND Brain - Caudate (basal ganglia) {'50-59': 87, '40-49': 31, '60-69': 141, '70-79': 18, '20-29': 7, '30-39': 7}\n"}
+,{"stream_name":"stdout","time":4.383609348,"data":"  CAND Brain - Cerebellar Hemisphere {'50-59': 79, '60-69': 124, '30-39': 6, '20-29': 10, '70-79': 20, '40-49': 24}\n"}
+,{"stream_name":"stdout","time":4.38361483,"data":"  CAND Brain - Cerebellum {'60-69': 146, '50-59': 88, '40-49': 30, '30-39': 11, '20-29': 8, '70-79': 15}\n"}
+,{"stream_name":"stdout","time":4.383620445,"data":"  CAND Brain - Cortex {'60-69': 157, '50-59': 96, '40-49': 35, '30-39': 10, '20-29': 9, '70-79': 18}\n"}
+,{"stream_name":"stdout","time":4.383626005,"data":"  CAND Brain - Frontal Cortex (BA9) {'60-69': 201, '50-59': 141, '40-49': 40, '30-39': 9, '20-29': 10, '70-79': 24}\n"}
+,{"stream_name":"stdout","time":4.383631044,"data":"  CAND Brain - Hippocampus {'40-49': 27, '60-69': 119, '50-59': 71, '20-29': 6, '70-79': 14, '30-39': 6}\n"}
+,{"stream_name":"stdout","time":4.383636726,"data":"  CAND Brain - Hypothalamus {'50-59': 71, '60-69': 123, '30-39': 5, '40-49': 19, '70-79': 13, '20-29': 5}\n"}
+,{"stream_name":"stdout","time":4.383641991,"data":"  CAND Brain - Nucleus accumbens (basal ganglia) {'50-59': 86, '40-49': 28, '60-69': 132, '20-29': 10, '70-79': 15, '30-39': 6}\n"}
+,{"stream_name":"stdout","time":4.383647583,"data":"  CAND Brain - Putamen (basal ganglia) {'50-59': 75, '40-49': 21, '60-69': 115, '20-29': 6, '70-79': 9, '30-39': 6}\n"}
+,{"stream_name":"stdout","time":4.383652742,"data":"  CAND Brain - Spinal cord (cervical c-1) {'50-59': 54, '60-69': 88, '30-39': 4, '20-29': 5, '40-49': 19, '70-79': 12}\n"}
+,{"stream_name":"stdout","time":4.383663723,"data":"  CAND Brain - Substantia nigra {'50-59': 45, '60-69': 88, '40-49': 16, '70-79': 5, '20-29': 5, '30-39': 5}\n"}
+,{"stream_name":"stdout","time":4.383669372,"data":"  CAND Breast - Mammary Tissue {'60-69': 145, '50-59': 145, '40-49': 81, '20-29': 41, '30-39': 50, '70-79': 18}\n"}
+,{"stream_name":"stdout","time":4.383674652,"data":"  CAND Cells - Cultured fibroblasts {'60-69': 161, '50-59': 174, '40-49': 94, '30-39': 39, '20-29': 46, '70-79': 13}\n"}
+,{"stream_name":"stdout","time":4.38368018,"data":"  CAND Cells - EBV-transformed lymphocytes {'60-69': 49, '20-29': 23, '30-39': 12, '50-59': 62, '40-49': 42, '70-79': 4}\n"}
+,{"stream_name":"stdout","time":4.383711494,"data":"  CAND Colon - Sigmoid {'50-59': 115, '60-69': 127, '20-29': 39, '30-39': 39, '40-49': 56, '70-79': 13}\n"}
+,{"stream_name":"stdout","time":4.383717712,"data":"  CAND Colon - Transverse {'50-59': 145, '60-69': 104, '20-29': 44, '30-39': 49, '40-49': 79, '70-79': 11}\n"}
+,{"stream_name":"stdout","time":4.383724693,"data":"  CAND Esophagus - Gastroesophageal Junction {'50-59': 148, '60-69': 98, '20-29': 34, '30-39': 35, '40-49': 74, '70-79': 12}\n"}
+,{"stream_name":"stdout","time":4.383753605,"data":"  CAND Esophagus - Mucosa {'50-59': 199, '60-69': 174, '20-29': 62, '30-39': 59, '40-49': 111, '70-79': 17}\n"}
+,{"stream_name":"stdout","time":4.383790001,"data":"  CAND Esophagus - Muscularis {'50-59': 176, '60-69': 147, '20-29': 65, '30-39': 55, '40-49': 106, '70-79': 10}\n"}
+,{"stream_name":"stdout","time":4.38379658,"data":"  CAND Heart - Atrial Appendage {'60-69': 170, '50-59': 166, '20-29': 15, '40-49': 65, '30-39': 19, '70-79': 17}\n"}
+,{"stream_name":"stdout","time":4.383810825,"data":"  CAND Heart - Left Ventricle {'60-69': 227, '50-59': 241, '20-29': 44, '30-39': 52, '40-49': 107, '70-79': 18}\n"}
+,{"stream_name":"stdout","time":4.383833325,"data":"  CAND Liver {'50-59': 89, '60-69': 86, '30-39': 19, '20-29': 8, '40-49': 43, '70-79': 6}\n"}
+,{"stream_name":"stdout","time":4.383870842,"data":"  CAND Lung {'50-59': 292, '60-69': 266, '30-39': 63, '40-49': 159, '20-29': 60, '70-79': 27}\n"}
+,{"stream_name":"stdout","time":4.383914921,"data":"  CAND Minor Salivary Gland {'60-69': 62, '50-59': 54, '30-39': 16, '20-29': 14, '40-49': 33, '70-79': 2}\n"}
+,{"stream_name":"stdout","time":4.383922143,"data":"  CAND Muscle - Skeletal {'60-69': 360, '50-59': 366, '40-49': 180, '20-29': 94, '30-39': 95, '70-79': 37}\n"}
+,{"stream_name":"stdout","time":4.384026699,"data":"  CAND Nerve - Tibial {'50-59': 226, '60-69': 229, '40-49': 121, '30-39': 62, '20-29': 60, '70-79': 24}\n"}
+,{"stream_name":"stdout","time":4.384048977,"data":"  CAND Ovary {'60-69': 48, '20-29': 22, '50-59': 62, '30-39': 15, '40-49': 44, '70-79': 4}\n"}
+,{"stream_name":"stdout","time":4.384055254,"data":"  CAND Pancreas {'50-59': 129, '60-69': 87, '30-39': 32, '40-49': 74, '20-29': 30, '70-79': 8}\n"}
+,{"stream_name":"stdout","time":4.384059924,"data":"  CAND Pituitary {'60-69': 145, '50-59': 91, '40-49': 28, '30-39': 8, '20-29': 9, '70-79': 20}\n"}
+,{"stream_name":"stdout","time":4.384067165,"data":"  CAND Prostate {'50-59': 76, '60-69': 81, '30-39': 28, '20-29': 31, '40-49': 39, '70-79': 7}\n"}
+,{"stream_name":"stdout","time":4.384071799,"data":"  CAND Skin - Not Sun Exposed (Suprapubic) {'60-69': 212, '50-59': 202, '40-49': 97, '20-29': 50, '30-39': 52, '70-79': 25}\n"}
+,{"stream_name":"stdout","time":4.384078351,"data":"  CAND Skin - Sun Exposed (Lower leg) {'50-59': 273, '60-69': 269, '40-49': 135, '20-29': 77, '30-39': 66, '70-79': 29}\n"}
+,{"stream_name":"stdout","time":4.384140362,"data":"  CAND Small Intestine - Terminal Ileum {'50-59': 59, '60-69': 42, '30-39': 22, '20-29': 28, '40-49': 38, '70-79': 4}\n"}
+,{"stream_name":"stdout","time":4.384151539,"data":"  CAND Spleen {'50-59': 90, '60-69': 58, '30-39': 32, '20-29': 24, '40-49': 52, '70-79': 4}\n"}
+,{"stream_name":"stdout","time":4.384207913,"data":"  CAND Stomach {'50-59': 137, '60-69': 86, '20-29': 45, '30-39': 39, '40-49': 68, '70-79': 6}\n"}
+,{"stream_name":"stdout","time":4.384214298,"data":"  CAND Testis {'50-59': 130, '60-69': 133, '30-39': 35, '20-29': 38, '40-49': 58, '70-79': 12}\n"}
+,{"stream_name":"stdout","time":4.384218831,"data":"  CAND Thyroid {'50-59': 269, '60-69': 254, '20-29': 67, '30-39': 59, '40-49': 140, '70-79': 23}\n"}
+,{"stream_name":"stdout","time":4.384297458,"data":"  CAND Uterus {'60-69': 37, '50-59': 49, '20-29': 23, '30-39': 20, '40-49': 36, '70-79': 1}\n"}
+,{"stream_name":"stdout","time":4.384316983,"data":"  CAND Vagina {'60-69': 42, '50-59': 52, '20-29': 18, '30-39': 13, '40-49': 42, '70-79': 6}\n"}
+,{"stream_name":"stdout","time":4.384322654,"data":"  CAND Whole Blood {'60-69': 1018, '50-59': 1092, '40-49': 527, '20-29': 311, '30-39': 251, '70-79': 89}\n"}
+,{"stream_name":"stdout","time":4.384342543,"data":"excluded units: 8\n"}
+,{"stream_name":"stdout","time":4.3843487230000004,"data":"  EXCL Bladder tot=21 nbins\u003e=5=2\n"}
+,{"stream_name":"stdout","time":4.384355287,"data":"  EXCL Brain - Anterior cingulate cortex (BA24) tot=213 nbins\u003e=5=4\n"}
+,{"stream_name":"stdout","time":4.384373706,"data":"  EXCL Cells - Leukemia cell line (CML) tot=217 nbins\u003e=5=1\n"}
+,{"stream_name":"stdout","time":4.3843799279999995,"data":"  EXCL Cervix - Ectocervix tot=9 nbins\u003e=5=0\n"}
+,{"stream_name":"stdout","time":4.384385058,"data":"  EXCL Cervix - Endocervix tot=10 nbins\u003e=5=1\n"}
+,{"stream_name":"stdout","time":4.384390118,"data":"  EXCL Fallopian Tube tot=9 nbins\u003e=5=0\n"}
+,{"stream_name":"stdout","time":4.384403671,"data":"  EXCL Kidney - Cortex tot=100 nbins\u003e=5=4\n"}
+,{"stream_name":"stdout","time":4.384408225,"data":"  EXCL Kidney - Medulla tot=4 nbins\u003e=5=0\n"}
+,{"stream_name":"stdout","time":6.363756166,"data":"[1/47] Adipose - Subcutaneous n=663/663 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":6.36999362,"data":"  rho=0.0943 p=1.519e-02\n"}
+,{"stream_name":"stdout","time":8.19424402,"data":"[2/47] Adipose - Visceral (Omentum) n=541/541 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":8.196789646,"data":"  rho=-0.0776 p=7.127e-02\n"}
+,{"stream_name":"stdout","time":9.408466841,"data":"[3/47] Adrenal Gland n=258/258 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":9.410373383,"data":"  rho=0.2330 p=1.592e-04\n"}
+,{"stream_name":"stdout","time":11.010089954,"data":"[4/47] Artery - Aorta n=432/432 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":11.013545561,"data":"  rho=0.0440 p=3.615e-01\n"}
+,{"stream_name":"stdout","time":12.154835005,"data":"[5/47] Artery - Coronary n=240/240 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":12.156730333,"data":"  rho=0.0518 p=4.243e-01\n"}
+,{"stream_name":"stdout","time":14.217646615,"data":"[6/47] Artery - Tibial n=663/663 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":14.220046699,"data":"  rho=0.2423 p=2.606e-10\n"}
+,{"stream_name":"stdout","time":14.998953941,"data":"[7/47] Brain - Amygdala n=152/152 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":15.000604011,"data":"  rho=0.3333 p=2.723e-05\n"}
+,{"stream_name":"stdout","time":16.14963178,"data":"[8/47] Brain - Caudate (basal ganglia) n=246/246 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":16.151353827,"data":"  rho=0.2446 p=1.062e-04\n"}
+,{"stream_name":"stdout","time":17.256932025,"data":"[9/47] Brain - Cerebellar Hemisphere n=215/215 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":17.259016193,"data":"  rho=0.2846 p=2.265e-05\n"}
+,{"stream_name":"stdout","time":18.239235702,"data":"[10/47] Brain - Cerebellum n=241/241 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":18.241132774,"data":"  rho=0.3324 p=1.265e-07\n"}
+,{"stream_name":"stdout","time":19.384838409,"data":"[11/47] Brain - Cortex n=255/255 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":19.386786604,"data":"  rho=0.0746 p=2.355e-01\n"}
+,{"stream_name":"stdout","time":20.526717818,"data":"[12/47] Brain - Frontal Cortex (BA9) n=209/209 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":20.528922292,"data":"  rho=0.1292 p=6.220e-02\n"}
+,{"stream_name":"stdout","time":21.436711874,"data":"[13/47] Brain - Hippocampus n=197/197 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":21.438444003,"data":"  rho=0.1985 p=5.178e-03\n"}
+,{"stream_name":"stdout","time":22.486500064,"data":"[14/47] Brain - Hypothalamus n=202/202 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":22.488255703,"data":"  rho=0.3614 p=1.261e-07\n"}
+,{"stream_name":"stdout","time":23.457420685,"data":"[15/47] Brain - Nucleus accumbens (basal ganglia) n=246/246 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":23.4593227,"data":"  rho=0.1862 p=3.370e-03\n"}
+,{"stream_name":"stdout","time":24.557465385,"data":"[16/47] Brain - Putamen (basal ganglia) n=205/205 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":24.55916913,"data":"  rho=0.2514 p=2.764e-04\n"}
+,{"stream_name":"stdout","time":25.550245414,"data":"[17/47] Brain - Spinal cord (cervical c-1) n=159/159 up_hit=291 dn_hit=208 adm=False\n"}
+,{"stream_name":"stdout","time":25.550284342,"data":"  -\u003e excluded at final stage (bins={'50-59': 47, '60-69': 78, '30-39': 2, '20-29': 4, '40-49': 16, '70-79': 12})\n"}
+,{"stream_name":"stdout","time":26.447665021,"data":"[18/47] Brain - Substantia nigra n=139/139 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":26.44938364,"data":"  rho=0.2079 p=1.404e-02\n"}
+,{"stream_name":"stdout","time":28.101750254,"data":"[19/47] Breast - Mammary Tissue n=459/459 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":28.103812403,"data":"  rho=0.0873 p=6.170e-02\n"}
+,{"stream_name":"stdout","time":29.858142374,"data":"[20/47] Cells - Cultured fibroblasts n=504/504 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":29.860367564,"data":"  rho=-0.1070 p=1.622e-02\n"}
+,{"stream_name":"stdout","time":30.860585748,"data":"[21/47] Cells - EBV-transformed lymphocytes n=174/174 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":30.862077355,"data":"  rho=-0.0314 p=6.804e-01\n"}
+,{"stream_name":"stdout","time":32.307655817,"data":"[22/47] Colon - Sigmoid n=373/373 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":32.309650991,"data":"  rho=-0.1648 p=1.404e-03\n"}
+,{"stream_name":"stdout","time":33.85704303,"data":"[23/47] Colon - Transverse n=406/406 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":33.859447109,"data":"  rho=-0.2252 p=4.592e-06\n"}
+,{"stream_name":"stdout","time":35.34549483,"data":"[24/47] Esophagus - Gastroesophageal Junction n=375/375 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":35.34724897,"data":"  rho=-0.0341 p=5.100e-01\n"}
+,{"stream_name":"stdout","time":37.311567663,"data":"[25/47] Esophagus - Mucosa n=555/555 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":37.313604763,"data":"  rho=-0.2946 p=1.409e-12\n"}
+,{"stream_name":"stdout","time":39.077465462,"data":"[26/47] Esophagus - Muscularis n=515/515 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":39.08006542,"data":"  rho=0.0066 p=8.815e-01\n"}
+,{"stream_name":"stdout","time":40.472928736,"data":"[27/47] Heart - Atrial Appendage n=429/429 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":40.475083332,"data":"  rho=-0.0612 p=2.062e-01\n"}
+,{"stream_name":"stdout","time":41.8691391,"data":"[28/47] Heart - Left Ventricle n=432/432 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":41.871407204,"data":"  rho=0.0684 p=1.556e-01\n"}
+,{"stream_name":"stdout","time":42.81411441,"data":"[29/47] Liver n=226/226 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":42.815884496,"data":"  rho=-0.1362 p=4.072e-02\n"}
+,{"stream_name":"stdout","time":44.983405588,"data":"[30/47] Lung n=578/578 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":44.98602996,"data":"  rho=-0.0866 p=3.729e-02\n"}
+,{"stream_name":"stdout","time":45.935135734,"data":"[31/47] Minor Salivary Gland n=162/162 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":45.936864393,"data":"  rho=-0.0874 p=2.686e-01\n"}
+,{"stream_name":"stdout","time":48.326589434,"data":"[32/47] Muscle - Skeletal n=803/803 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":48.329047136,"data":"  rho=-0.0195 p=5.816e-01\n"}
+,{"stream_name":"stdout","time":50.355768012,"data":"[33/47] Nerve - Tibial n=619/619 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":50.358405499,"data":"  rho=0.1711 p=1.868e-05\n"}
+,{"stream_name":"stdout","time":51.407098344,"data":"[34/47] Ovary n=180/180 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":51.408960627,"data":"  rho=0.1014 p=1.758e-01\n"}
+,{"stream_name":"stdout","time":52.736645697,"data":"[35/47] Pancreas n=328/328 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":52.739087867,"data":"  rho=0.1222 p=2.684e-02\n"}
+,{"stream_name":"stdout","time":53.830533907,"data":"[36/47] Pituitary n=283/283 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":53.832533661,"data":"  rho=0.1635 p=5.820e-03\n"}
+,{"stream_name":"stdout","time":54.809551557,"data":"[37/47] Prostate n=245/245 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":54.811312586,"data":"  rho=0.1263 p=4.823e-02\n"}
+,{"stream_name":"stdout","time":56.842093722,"data":"[38/47] Skin - Not Sun Exposed (Suprapubic) n=604/604 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":56.844326285,"data":"  rho=-0.0914 p=2.466e-02\n"}
+,{"stream_name":"stdout","time":58.912134884,"data":"[39/47] Skin - Sun Exposed (Lower leg) n=701/701 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":58.914913079,"data":"  rho=-0.0571 p=1.309e-01\n"}
+,{"stream_name":"stdout","time":59.950438471,"data":"[40/47] Small Intestine - Terminal Ileum n=187/187 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":59.952250963,"data":"  rho=-0.2048 p=4.930e-03\n"}
+,{"stream_name":"stdout","time":61.130049377,"data":"[41/47] Spleen n=241/241 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":61.131955966,"data":"  rho=-0.0124 p=8.484e-01\n"}
+,{"stream_name":"stdout","time":62.500099309,"data":"[42/47] Stomach n=359/359 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":62.502712715,"data":"  rho=-0.0135 p=7.990e-01\n"}
+,{"stream_name":"stdout","time":63.954623138,"data":"[43/47] Testis n=361/361 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":63.956622181,"data":"  rho=0.1730 p=9.683e-04\n"}
+,{"stream_name":"stdout","time":66.174099732,"data":"[44/47] Thyroid n=653/653 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":66.176401831,"data":"  rho=-0.0247 p=5.284e-01\n"}
+,{"stream_name":"stdout","time":66.873786608,"data":"[45/47] Uterus n=142/142 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":66.875637077,"data":"  rho=0.1114 p=1.867e-01\n"}
+,{"stream_name":"stdout","time":67.814955433,"data":"[46/47] Vagina n=156/156 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":67.817039756,"data":"  rho=-0.0698 p=3.868e-01\n"}
+,{"stream_name":"stdout","time":70.064613296,"data":"[47/47] Whole Blood n=755/755 up_hit=291 dn_hit=208 adm=True\n"}
+,{"stream_name":"stdout","time":70.066979517,"data":"  rho=-0.0125 p=7.316e-01\n"}
+,{"stream_name":"stdout","time":70.076308811,"data":"\n"}
+,{"stream_name":"stdout","time":70.076360209,"data":"=== MAIN VERDICT ===\n"}
+,{"stream_name":"stdout","time":70.076367817,"data":"N_t=46  sig_pos(q\u003c0.05)=15  sig_neg=5  pos_dir=26/46\n"}
+,{"stream_name":"stdout","time":70.076373742,"data":"VERDICT: SUPPORTED\n"}
+,{"stream_name":"stdout","time":70.165965066,"data":"sex split: units both-sex=46 same-positive-dir=19\n"}
+,{"stream_name":"stderr","time":71.840648863,"data":"/kaggle/src/script.py:287: FutureWarning: factorize with argument that is not not a Series, Index, ExtensionArray, or np.ndarray is deprecated and will raise in a future version.\n"}
+,{"stream_name":"stderr","time":71.840678722,"data":"  bi = _pd.factorize(batch)[0].astype(np.float64)\n"}
+,{"stream_name":"stdout","time":71.950963372,"data":"\n"}
+,{"stream_name":"stdout","time":71.951035616,"data":"FINAL VERDICT: SUPPORTED\n"}
+,{"stream_name":"stdout","time":71.951044459,"data":"DONE\n"}
+,{"stream_name":"stderr","time":75.236314384,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":75.236356596,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":75.627598146,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":75.627627682,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":77.742050111,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":79.290251464,"data":"[NbConvertApp] Writing 379836 bytes to __results__.html\n"}
+]

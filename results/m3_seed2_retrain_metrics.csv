@@ -1,0 +1,2 @@
+seed,top5_dims,overlap_with_frozen,jaccard_vs_frozen,top1_abs_corr,mcoord_spearman_vs_frozen_own_top5,mcoord_spearman_vs_frozen_frozendims,asig_weighted_rho,wall_min,epochs
+2,"[3, 4, 1, 9, 6]",2,0.25,0.5549,0.3041,0.3548,0.2675,72.5,200.0

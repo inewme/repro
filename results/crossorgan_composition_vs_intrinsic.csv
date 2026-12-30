@@ -1,0 +1,13 @@
+metric,kidney,liver
+organ,GSE252772 kidney multiome,GSE328206 liver archR
+mature_age_span,12w/52w/92w (3 stages),11w-122w (5 stages)
+n_mature_samples,4,40
+age_sample_confound,52w/92w 各 1 样本（完全混淆）,每档 8 样本（4M/4F）
+largest_type_composition_change_pp,13.2,36.0
+type_with_largest_change,talm,hepatocyte
+type_median_rho_range_raw,"[-0.286, +0.346]","[-0.0172, +0.0534]"
+max_q999_abs_type_rho,0.5849,0.1632
+total_closing_per_type_corr,7157,82
+pool_close_raw_vs_corr,3792 vs 84,n/a
+module3_old_closing_survival,"493/raw, 66/corr, 86/bin",n/a
+intrinsic_support_of_pool_sig,816,n/a

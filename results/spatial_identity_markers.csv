@@ -1,0 +1,8 @@
+marker_set,n_panel,old_ctrl,reprog,young
+qNSC,1,0.046,-0.04,-0.006
+astro,4,0.092,0.054,-0.151
+neuroblast,3,-0.002,-0.04,0.043
+neuron,3,0.014,-0.03,0.016
+oligo,2,0.013,0.015,-0.029
+endothelial,2,-0.008,-0.028,0.037
+microglia,3,0.044,0.04,-0.087

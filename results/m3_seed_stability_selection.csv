@@ -1,0 +1,10 @@
+condition,sigma,n_draws,exact_recovery_rate,mean_jaccard_vs_frozen,min_jaccard_vs_frozen,mean_pairwise_jaccard,mmean_spearman_median,mmean_spearman_min,mmean_spearman_max,wall_min,epochs
+cell_bootstrap,,200,1.0,1.0,1.0,1.0,,,,,
+latent_noise(sigma=0.1xSD),0.1,50,1.0,1.0,1.0,1.0,0.9961,0.996,0.9962,,
+latent_noise(sigma=0.25xSD),0.25,50,1.0,1.0,1.0,1.0,0.9766,0.976,0.977,,
+latent_noise(sigma=0.5xSD),0.5,50,1.0,1.0,1.0,1.0,0.9159,0.9133,0.9175,,
+input_dropout(10%),0.1,30,1.0,1.0,1.0,1.0,0.9898,0.9896,0.99,,
+input_dropout(20%),0.2,30,1.0,1.0,1.0,1.0,0.9775,0.9768,0.978,,
+real_retrain_seed0,,1,0.0,0.25,,,0.545,,,141.8,200.0
+real_retrain_seed1,,1,0.0,0.4286,,,0.2402,,,76.3,200.0
+real_retrain_seed2,,1,0.0,0.25,,,0.3041,,,72.5,200.0

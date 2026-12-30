@@ -1,0 +1,33 @@
+dataset,level,group,n,rho,p,weighted_rho
+kupffer,per_donor,overall,38,-0.288,0.07954183800707111,
+kupffer,subtype,Kupffer,21530,-0.101,1.1955178924392269e-49,
+kupffer,subtype,Kupffer cycling,1912,-0.076,0.0009248385517212516,
+kupffer,subtype,LAM,1733,0.035,0.14561707818827535,
+kupffer,subtype,LSEC-like,3071,-0.282,3.1326242464965697e-57,
+kupffer,subtype,_weighted,28246,,,-0.11
+endothelial,per_donor,overall,40,-0.395,0.011628680445165256,
+endothelial,subtype,LSEC,30032,-0.128,3.3390613990023645e-110,
+endothelial,subtype,LSEC cycling,404,-0.116,0.020027949064764128,
+endothelial,subtype,MV portal,924,0.03,0.3669474730773852,
+endothelial,subtype,MV central,850,-0.039,0.2593197180106733,
+endothelial,subtype,Kupffer-like,4175,-0.261,3.5936573711047196e-66,
+endothelial,subtype,_weighted,36385,,,-0.137
+myeloid,per_donor,overall,38,-0.449,0.0047106450732909335,
+myeloid,subtype,Kupffer,21564,-0.128,3.597906136747148e-79,
+myeloid,subtype,Kupffer cycling,1156,-0.141,1.4227985755608398e-06,
+myeloid,subtype,LAM,1867,-0.13,1.8209424604026504e-08,
+myeloid,subtype,MoMF,6062,0.098,1.9466403177421465e-14,
+myeloid,subtype,Neutrophil,1222,-0.06,0.03748575536885242,
+myeloid,subtype,cDC1,1463,0.027,0.3040531265567253,
+myeloid,subtype,pDC,407,-0.152,0.0021051680294764345,
+myeloid,subtype,_weighted,33741,,,-0.079
+t_ilc,per_donor,overall,14,0.313,0.2751244905169726,
+t_ilc,subtype,CD4T,2540,-0.026,0.18559762668974997,
+t_ilc,subtype,CD8T,4843,-0.048,0.0008986501129914584,
+t_ilc,subtype,ILC1,751,0.1,0.006219287943339587,
+t_ilc,subtype,NK,526,0.204,2.399578365216278e-06,
+t_ilc,subtype,neutrophil,262,0.086,0.1653801235606502,
+t_ilc,subtype,Treg,1327,-0.066,0.016450854035957772,
+t_ilc,subtype,gdT,392,0.101,0.046090954880090185,
+t_ilc,subtype,iNKT,1262,0.025,0.37159557118602804,
+t_ilc,subtype,_weighted,11903,,,-0.009

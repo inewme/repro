@@ -1,0 +1,15 @@
+{
+  "id": "williamhlq/task37-young-pancreas-v2",
+  "title": "task37-young-pancreas-v2",
+  "code_file": "task37_young_pancreas_v2.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "williamhlq/task37-young-pancreas"
+  ]
+}

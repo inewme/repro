@@ -1,0 +1,50 @@
+P5 体外体系 A/M 回放（GSE246954 化学 2c/7c；GSE176206 SOKM 脂肪/MSC）
+==============================================================================
+口径：A_pan/A_kid 为 pan-organ core / kidney A500 签名；Mmat=mean(z_mature)-mean(z_immature)（高=更成熟），Mimm=mean(z_immature)（高=更幼稚）。
+均为体外/非体内同组织体系，只作探索性回放，不构成 P23 验证。
+
+1) GSE246954（bulk RNA；4mo/20mo × untreated/2c/7c，n=4/组）
+treatment score  young_untreated  old_untreated  old_treated  delta_old_young  delta_treat_old   R_SM    p_age  p_treat
+       2c A_pan          -0.1445         0.0360       0.1407          -0.1805           0.1047  0.580 0.115395 0.434954
+       2c A_kid           0.1840         0.1109      -0.2006           0.0732          -0.3114  4.255 0.248614 0.005475
+       2c  Mmat           0.3644         0.2264      -0.1451           0.1380          -0.3716  2.693 0.080041 0.002480
+       2c  Mimm          -0.0032         0.1573      -0.1880          -0.1604          -0.3453 -2.152 0.013053 0.025097
+       7c A_pan          -0.1445         0.0360       0.0636          -0.1805           0.0275  0.152 0.115395 0.766533
+       7c A_kid           0.1840         0.1109       0.0231           0.0732          -0.0878  1.199 0.248614 0.175061
+       7c  Mmat           0.3644         0.2264      -0.1497           0.1380          -0.3761  2.726 0.080041 0.002116
+       7c  Mimm          -0.0032         0.1573       0.1505          -0.1604          -0.0068 -0.042 0.013053 0.928622
+判读：见逐行；若 A_pan/A_kid 在 20mo 相对 4mo 老向且 2c/7c 处理后年轻向，
+同时 Mmat 不向幼稚方向移动，才与 A-only 走廊方向一致；否则仅记录。
+
+2) GSE176206（scRNA；52663 细胞；数据集：['GSE176206_adipo_sokm.h5ad.gz', 'GSE176206_msc_sokm.h5ad.gz']）
+                     dataset   age condition    n  A_pan_mean  A_kid_mean  Mmat_mean  Mimm_mean
+GSE176206_adipo_sokm.h5ad.gz  Aged  Aged_Tg+ 8878      0.0640      0.0664     0.1755    -0.1282
+GSE176206_adipo_sokm.h5ad.gz  Aged  Aged_Tg- 7322     -0.0191     -0.0347    -0.0739     0.0744
+GSE176206_adipo_sokm.h5ad.gz Young Young_Tg+ 8113     -0.0316      0.0572     0.0514    -0.0221
+GSE176206_adipo_sokm.h5ad.gz Young Young_Tg- 7689     -0.0223     -0.1041    -0.1866     0.1005
+  GSE176206_msc_sokm.h5ad.gz  Aged   NegCtrl 3038     -0.0412     -0.0538    -0.1377     0.1575
+  GSE176206_msc_sokm.h5ad.gz  Aged    Tg_Dox 8231      0.0153      0.0073     0.0357    -0.0705
+  GSE176206_msc_sokm.h5ad.gz Young   NegCtrl 2556     -0.0263     -0.0409    -0.1481     0.2119
+  GSE176206_msc_sokm.h5ad.gz Young    Tg_Dox 6836      0.0098      0.0304     0.0736    -0.0643
+
+判读：
+- 脂肪（adipo）：condition = Aged/Young × Tg+/Tg-（Tg+ 为 SOKM 转基因诱导）；
+- MSC：condition = Tg_Dox（SOKM 诱导）/ NegCtrl；另见 Tg+/Dox-、Tg-/Dox+ 对照。
+  [GSE176206_adipo_sokm.h5ad.gz]
+    Aged_ctrl: n=7322, A_pan=-0.019, A_kid=-0.035, Mmat=-0.074, Mimm=0.074
+    Aged_Tg+: n=8878, A_pan=0.064, A_kid=0.066, Mmat=0.175, Mimm=-0.128
+    Young_ctrl: n=7689, A_pan=-0.022, A_kid=-0.104, Mmat=-0.187, Mimm=0.101
+    Young_Tg+: n=8113, A_pan=-0.032, A_kid=0.057, Mmat=0.051, Mimm=-0.022
+    Δ(Aged_SOKM − Aged_ctrl): A_pan=+0.083, A_kid=+0.101, Mmat=+0.249, Mimm=-0.203
+    Δ(Aged_ctrl − Young_ctrl): A_pan=+0.003, A_kid=+0.069, Mmat=+0.113, Mimm=-0.026
+  [GSE176206_msc_sokm.h5ad.gz]
+    Aged_ctrl: n=3038, A_pan=-0.041, A_kid=-0.054, Mmat=-0.138, Mimm=0.158
+    Aged_SOKM: n=8231, A_pan=0.015, A_kid=0.007, Mmat=0.036, Mimm=-0.070
+    Young_ctrl: n=2556, A_pan=-0.026, A_kid=-0.041, Mmat=-0.148, Mimm=0.212
+    Young_SOKM: n=6836, A_pan=0.010, A_kid=0.030, Mmat=0.074, Mimm=-0.064
+    Δ(Aged_SOKM − Aged_ctrl): A_pan=+0.057, A_kid=+0.061, Mmat=+0.173, Mimm=-0.228
+    Δ(Aged_ctrl − Young_ctrl): A_pan=-0.015, A_kid=-0.013, Mmat=+0.010, Mimm=-0.054
+
+判读：仅作探索性体外回放；GSE176206 为 Tg+ 诱导的 SOKM 体系，
+不同 dataset 条件编码不同（adipo 为 Tg+ vs Tg-；MSC 为 Tg_Dox vs NegCtrl），
+且未做逐鼠/批次检验，不能当作 P23 体内验证。

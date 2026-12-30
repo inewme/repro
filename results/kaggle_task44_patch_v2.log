@@ -1,0 +1,104 @@
+[{"stream_name":"stdout","time":7.801159546,"data":"annotated RNA samples with age: 22951\n"}
+,{"stream_name":"stdout","time":7.810481906,"data":"candidate units (annotation prefilter): 47\n"}
+,{"stream_name":"stdout","time":12.680600146,"data":"[1/47] Adipose - Subcutaneous n=663 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.0943\n"}
+,{"stream_name":"stdout","time":17.109248772,"data":"[2/47] Adipose - Visceral (Omentum) n=541 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.0776\n"}
+,{"stream_name":"stdout","time":20.325333929,"data":"[3/47] Adrenal Gland n=258 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.2330\n"}
+,{"stream_name":"stdout","time":24.260540775,"data":"[4/47] Artery - Aorta n=432 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.0440\n"}
+,{"stream_name":"stdout","time":27.780327937,"data":"[5/47] Artery - Coronary n=240 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.0518\n"}
+,{"stream_name":"stdout","time":32.627129828,"data":"[6/47] Artery - Tibial n=663 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.2423\n"}
+,{"stream_name":"stdout","time":35.528183724,"data":"[7/47] Brain - Amygdala n=152 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.3333\n"}
+,{"stream_name":"stdout","time":38.708154104,"data":"[8/47] Brain - Caudate (basal ganglia) n=246 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.2446\n"}
+,{"stream_name":"stdout","time":42.057067701,"data":"[9/47] Brain - Cerebellar Hemisphere n=215 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.2846\n"}
+,{"stream_name":"stdout","time":45.654999169,"data":"[10/47] Brain - Cerebellum n=241 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.3324\n"}
+,{"stream_name":"stdout","time":49.390637389,"data":"[11/47] Brain - Cortex n=255 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.0746\n"}
+,{"stream_name":"stdout","time":52.775062582,"data":"[12/47] Brain - Frontal Cortex (BA9) n=209 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.1292\n"}
+,{"stream_name":"stdout","time":56.090667934,"data":"[13/47] Brain - Hippocampus n=197 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.1985\n"}
+,{"stream_name":"stdout","time":59.189514972,"data":"[14/47] Brain - Hypothalamus n=202 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.3614\n"}
+,{"stream_name":"stdout","time":62.630772354,"data":"[15/47] Brain - Nucleus accumbens (basal ganglia) n=246 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.1862\n"}
+,{"stream_name":"stdout","time":65.067273672,"data":"[16/47] Brain - Putamen (basal ganglia) n=205 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.2514\n"}
+,{"stream_name":"stdout","time":68.149208659,"data":"[17/47] Brain - Spinal cord (cervical c-1) n=159 excl (final stage)\n"}
+,{"stream_name":"stdout","time":71.110996316,"data":"[18/47] Brain - Substantia nigra n=139 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.2079\n"}
+,{"stream_name":"stdout","time":75.318346626,"data":"[19/47] Breast - Mammary Tissue n=459 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.0873\n"}
+,{"stream_name":"stdout","time":79.378032477,"data":"[20/47] Cells - Cultured fibroblasts n=504 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.1070\n"}
+,{"stream_name":"stdout","time":82.492176488,"data":"[21/47] Cells - EBV-transformed lymphocytes n=174 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.0314\n"}
+,{"stream_name":"stdout","time":86.233433702,"data":"[22/47] Colon - Sigmoid n=373 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.1648\n"}
+,{"stream_name":"stdout","time":89.431740824,"data":"[23/47] Colon - Transverse n=406 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.2252\n"}
+,{"stream_name":"stdout","time":93.475333608,"data":"[24/47] Esophagus - Gastroesophageal Junction n=375 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.0341\n"}
+,{"stream_name":"stdout","time":98.214289399,"data":"[25/47] Esophagus - Mucosa n=555 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.2946\n"}
+,{"stream_name":"stdout","time":102.668661975,"data":"[26/47] Esophagus - Muscularis n=515 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.0066\n"}
+,{"stream_name":"stdout","time":106.376741376,"data":"[27/47] Heart - Atrial Appendage n=429 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.0612\n"}
+,{"stream_name":"stdout","time":110.381497283,"data":"[28/47] Heart - Left Ventricle n=432 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.0684\n"}
+,{"stream_name":"stdout","time":113.716502433,"data":"[29/47] Liver n=226 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.1362\n"}
+,{"stream_name":"stdout","time":118.216675069,"data":"[30/47] Lung n=578 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.0866\n"}
+,{"stream_name":"stdout","time":120.481943431,"data":"[31/47] Minor Salivary Gland n=162 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.0874\n"}
+,{"stream_name":"stdout","time":125.667791863,"data":"[32/47] Muscle - Skeletal n=803 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.0195\n"}
+,{"stream_name":"stdout","time":130.404273996,"data":"[33/47] Nerve - Tibial n=619 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.1711\n"}
+,{"stream_name":"stdout","time":133.543333077,"data":"[34/47] Ovary n=180 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.1014\n"}
+,{"stream_name":"stdout","time":137.22437621,"data":"[35/47] Pancreas n=328 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.1222\n"}
+,{"stream_name":"stdout","time":141.041938181,"data":"[36/47] Pituitary n=283 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.1635\n"}
+,{"stream_name":"stdout","time":144.538569787,"data":"[37/47] Prostate n=245 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.1263\n"}
+,{"stream_name":"stdout","time":149.066638856,"data":"[38/47] Skin - Not Sun Exposed (Suprapubic) n=604 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.0914\n"}
+,{"stream_name":"stdout","time":154.12548421,"data":"[39/47] Skin - Sun Exposed (Lower leg) n=701 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.0571\n"}
+,{"stream_name":"stdout","time":156.513180435,"data":"[40/47] Small Intestine - Terminal Ileum n=187 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.2048\n"}
+,{"stream_name":"stdout","time":160.067811472,"data":"[41/47] Spleen n=241 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.0124\n"}
+,{"stream_name":"stdout","time":164.697262465,"data":"[42/47] Stomach n=359 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.0135\n"}
+,{"stream_name":"stdout","time":169.160504564,"data":"[43/47] Testis n=361 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.1730\n"}
+,{"stream_name":"stdout","time":174.268581909,"data":"[44/47] Thyroid n=653 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.0247\n"}
+,{"stream_name":"stdout","time":177.284432784,"data":"[45/47] Uterus n=142 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=0.1114\n"}
+,{"stream_name":"stdout","time":180.418975701,"data":"[46/47] Vagina n=156 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.0698\n"}
+,{"stream_name":"stdout","time":185.565457793,"data":"[47/47] Whole Blood n=755 up_hit=291 dn_hit=208 mk_hit={'immune': 4, 'epithelial': 4, 'proliferation': 3, 'stroma': 3, 'goblet': 2} rho=-0.0125\n"}
+,{"stream_name":"stdout","time":185.565494993,"data":"\n"}
+,{"stream_name":"stdout","time":185.565693383,"data":"v4 rho mismatch: NONE (逐位一致)\n"}
+,{"stream_name":"stdout","time":185.931822732,"data":"per-sample scores written: 16909\n"}
+,{"stream_name":"stdout","time":185.961782658,"data":"\n"}
+,{"stream_name":"stdout","time":185.961808078,"data":"=== P18s1 BATCH SENSITIVITY ===\n"}
+,{"stream_name":"stdout","time":185.961814688,"data":"sig_pos: raw(v4)=15 -\u003e resid=16 (delta=+1); sig_neg_resid=2\n"}
+,{"stream_name":"stdout","time":185.961820178,"data":"verdict: v4=SUPPORTED -\u003e resid=SUPPORTED\n"}
+,{"stream_name":"stdout","time":185.961824948,"data":"P18s1 VERDICT: ROBUST（正显著变化\u003c=±3 且判定格不变）\n"}
+,{"stream_name":"stdout","time":185.997649825,"data":"\n"}
+,{"stream_name":"stdout","time":185.997673715,"data":"=== P18s2 GI COMPOSITION DECOMPOSITION ===\n"}
+,{"stream_name":"stdout","time":185.997678615,"data":"\n"}
+,{"stream_name":"stdout","time":185.997682885,"data":"Colon - Transverse  rho_age_raw=-0.2252\n"}
+,{"stream_name":"stdout","time":185.997687045,"data":"  immune        comp~age rho=-0.157 (p=1.54e-03) | partial rho=-0.1639 (p=9.28e-04) drop=27% -\u003e INTRINSIC\n"}
+,{"stream_name":"stdout","time":185.997691615,"data":"  epithelial    comp~age rho=-0.302 (p=5.49e-10) | partial rho=-0.0515 (p=3.02e-01) drop=77% -\u003e COMPOSITION-DOMINANT\n"}
+,{"stream_name":"stdout","time":185.997695895,"data":"  proliferation comp~age rho=+0.270 (p=3.46e-08) | partial rho=-0.0542 (p=2.76e-01) drop=76% -\u003e COMPOSITION-DOMINANT\n"}
+,{"stream_name":"stdout","time":185.997708865,"data":"  stroma        comp~age rho=-0.286 (p=4.48e-09) | partial rho=-0.1085 (p=2.90e-02) drop=52% -\u003e COMPOSITION-DOMINANT\n"}
+,{"stream_name":"stdout","time":185.997712165,"data":"  goblet        comp~age rho=-0.311 (p=1.40e-10) | partial rho=-0.0635 (p=2.02e-01) drop=72% -\u003e COMPOSITION-DOMINANT\n"}
+,{"stream_name":"stdout","time":185.997715215,"data":"\n"}
+,{"stream_name":"stdout","time":185.997718005,"data":"Colon - Sigmoid  rho_age_raw=-0.1648\n"}
+,{"stream_name":"stdout","time":185.997720825,"data":"  immune        comp~age rho=-0.134 (p=9.44e-03) | partial rho=-0.1098 (p=3.43e-02) drop=33% -\u003e MIXED\n"}
+,{"stream_name":"stdout","time":185.997723745,"data":"  epithelial    comp~age rho=-0.160 (p=1.88e-03) | partial rho=-0.1238 (p=1.69e-02) drop=25% -\u003e INTRINSIC\n"}
+,{"stream_name":"stdout","time":185.997726635,"data":"  proliferation comp~age rho=+0.157 (p=2.36e-03) | partial rho=-0.1175 (p=2.34e-02) drop=29% -\u003e INTRINSIC\n"}
+,{"stream_name":"stdout","time":185.997729555,"data":"  stroma        comp~age rho=-0.240 (p=2.88e-06) | partial rho=-0.1003 (p=5.32e-02) drop=39% -\u003e COMPOSITION-DOMINANT\n"}
+,{"stream_name":"stdout","time":185.997732555,"data":"  goblet        comp~age rho=-0.071 (p=1.71e-01) | partial rho=-0.1507 (p=3.58e-03) drop=9% -\u003e INTRINSIC\n"}
+,{"stream_name":"stdout","time":185.997735555,"data":"\n"}
+,{"stream_name":"stdout","time":185.997738155,"data":"Esophagus - Mucosa  rho_age_raw=-0.2946\n"}
+,{"stream_name":"stdout","time":185.997740795,"data":"  immune        comp~age rho=-0.260 (p=4.83e-10) | partial rho=-0.1759 (p=3.13e-05) drop=40% -\u003e MIXED\n"}
+,{"stream_name":"stdout","time":185.997743475,"data":"  epithelial    comp~age rho=-0.055 (p=1.93e-01) | partial rho=-0.2966 (p=1.03e-12) drop=-1% -\u003e INTRINSIC\n"}
+,{"stream_name":"stdout","time":185.997746435,"data":"  proliferation comp~age rho=+0.248 (p=3.24e-09) | partial rho=-0.2017 (p=1.70e-06) drop=32% -\u003e MIXED\n"}
+,{"stream_name":"stdout","time":185.997749435,"data":"  stroma        comp~age rho=-0.116 (p=6.14e-03) | partial rho=-0.2855 (p=7.55e-12) drop=3% -\u003e INTRINSIC\n"}
+,{"stream_name":"stdout","time":185.997752285,"data":"  goblet        comp~age rho=+0.172 (p=4.58e-05) | partial rho=-0.2530 (p=1.55e-09) drop=14% -\u003e INTRINSIC\n"}
+,{"stream_name":"stdout","time":185.997755235,"data":"\n"}
+,{"stream_name":"stdout","time":185.997757885,"data":"Small Intestine - Terminal Ileum  rho_age_raw=-0.2048\n"}
+,{"stream_name":"stdout","time":185.997760895,"data":"  immune        comp~age rho=-0.251 (p=5.34e-04) | partial rho=-0.0214 (p=7.72e-01) drop=90% -\u003e COMPOSITION-DOMINANT\n"}
+,{"stream_name":"stdout","time":185.997765375,"data":"  epithelial    comp~age rho=-0.029 (p=6.90e-01) | partial rho=-0.2044 (p=5.14e-03) drop=0% -\u003e INTRINSIC\n"}
+,{"stream_name":"stdout","time":185.997768385,"data":"  proliferation comp~age rho=-0.013 (p=8.58e-01) | partial rho=-0.2426 (p=8.49e-04) drop=-18% -\u003e INTRINSIC\n"}
+,{"stream_name":"stdout","time":185.997771405,"data":"  stroma        comp~age rho=-0.271 (p=1.81e-04) | partial rho=-0.1108 (p=1.32e-01) drop=46% -\u003e COMPOSITION-DOMINANT\n"}
+,{"stream_name":"stdout","time":185.997774305,"data":"  goblet        comp~age rho=+0.013 (p=8.65e-01) | partial rho=-0.2148 (p=3.24e-03) drop=-5% -\u003e INTRINSIC\n"}
+,{"stream_name":"stdout","time":185.997777515,"data":"\n"}
+,{"stream_name":"stdout","time":185.997780525,"data":"Cells - Cultured fibroblasts  rho_age_raw=-0.1070\n"}
+,{"stream_name":"stdout","time":185.997783485,"data":"  immune        comp~age rho=+0.040 (p=3.74e-01) | partial rho=-0.1107 (p=1.30e-02) drop=-3% -\u003e INTRINSIC\n"}
+,{"stream_name":"stdout","time":185.997786635,"data":"  epithelial    comp~age rho=-0.133 (p=2.71e-03) | partial rho=-0.0910 (p=4.14e-02) drop=15% -\u003e INTRINSIC\n"}
+,{"stream_name":"stdout","time":185.997794805,"data":"  proliferation comp~age rho=+0.158 (p=3.55e-04) | partial rho=-0.0299 (p=5.04e-01) drop=72% -\u003e COMPOSITION-DOMINANT\n"}
+,{"stream_name":"stdout","time":185.997798125,"data":"  stroma        comp~age rho=+0.098 (p=2.84e-02) | partial rho=-0.0730 (p=1.02e-01) drop=32% -\u003e COMPOSITION-DOMINANT\n"}
+,{"stream_name":"stdout","time":185.997801395,"data":"  goblet        comp~age rho=-0.161 (p=2.80e-04) | partial rho=-0.0423 (p=3.44e-01) drop=60% -\u003e COMPOSITION-DOMINANT\n"}
+,{"stream_name":"stdout","time":185.997804775,"data":"\n"}
+,{"stream_name":"stdout","time":185.997807755,"data":"FINAL: P18s1 ROBUST（正显著变化\u003c=±3 且判定格不变）\n"}
+,{"stream_name":"stdout","time":185.997811755,"data":"DONE\n"}
+,{"stream_name":"stderr","time":188.54172457,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":188.54175765,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":188.929109684,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":188.929143064,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":191.096917317,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":192.384504872,"data":"[NbConvertApp] Writing 406087 bytes to __results__.html\n"}
+]

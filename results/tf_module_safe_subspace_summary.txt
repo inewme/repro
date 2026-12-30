@@ -1,0 +1,102 @@
+P1 TF/基因模块级安全子空间（task118）
+模块：A_IMR90（冻结 A_shift）、A_pan（pan-organ core 292/208 命中）、A_kid（肾 A top500 443/425 命中）、Mmod（M 发育签名 imm 478/mat 457 命中；高=更成熟）
+口径：每扰动 vs 同库 NT；M_shift_SD = ΔMmod / SD_NT；identity_cost 冻结
+
+== 1. 371 扰动模块统计 ==
+评估扰动 371；冻结 call：{'no_reset': 323, 'safe': 42, 'identity_break': 6}
+module_safe（动 A + 不动 M + identity<0.5）: 41/371
+safe calls 中 module_safe: 41/42
+safe calls 分层：{'Tier3_nominal_safe': 36, 'Tier1_high_confidence': 6}
+
+== 2. 相关性（Spearman，371 扰动） ==
+  A_IMR90_shift    vs Mmod_delta_SD    rho=+0.498 p=1.27e-24
+  identity_cost    vs Mmod_delta_SD    rho=-0.053 p=0.304
+  identity_cost    vs A_pan_delta      rho=+0.256 p=5.68e-07
+  A_IMR90_shift    vs A_pan_delta      rho=-0.038 p=0.466
+  A_IMR90_shift    vs A_kid_delta      rho=-0.171 p=0.000912
+
+== 3. 冻结 safe calls（42）模块表 ==
+      tf mode  n_cells  A_IMR90_shift  A_mwu_p  A_pan_delta  A_kid_delta  Mmod_delta  Mmod_delta_SD  identity_cost             safe_tier  paper_validated
+   STAT3  CRA       26         -0.542 0.001397      -0.0138       0.0116     -0.0605         -0.421          0.150    Tier3_nominal_safe            False
+    RXRB  CRI       39         -0.403 0.003959      -0.0173       0.0135      0.0002          0.002          0.088    Tier3_nominal_safe            False
+PPARGC1A  CRA       44         -0.391 0.001781       0.0333       0.0119      0.0769          0.535          0.423    Tier3_nominal_safe            False
+   SOX10  CRI       35         -0.379 0.015804      -0.0369      -0.0390     -0.0188         -0.142          0.000 Tier1_high_confidence            False
+    MITF  CRI       56         -0.369 0.000377       0.0197      -0.0103     -0.0599         -0.452          0.017    Tier3_nominal_safe            False
+   FOXM1  CRA       40         -0.363 0.010062      -0.0147       0.0274     -0.0249         -0.173          0.314    Tier3_nominal_safe            False
+  HOXD11  CRI       54         -0.361 0.003083       0.0369      -0.0082     -0.0367         -0.277          0.327    Tier3_nominal_safe            False
+     PGR  CRI       91         -0.346 0.000073      -0.0153      -0.0082     -0.0215         -0.163          0.117 Tier1_high_confidence            False
+    ATF4  CRI       82         -0.339 0.000626       0.0076       0.0151     -0.0226         -0.171          0.144    Tier3_nominal_safe            False
+   GATA1  CRI       57         -0.334 0.001014       0.0397       0.0016     -0.0349         -0.263          0.376    Tier3_nominal_safe            False
+    DLX6  CRA       97         -0.327 0.000085       0.0100       0.0187     -0.0299         -0.208          0.175    Tier3_nominal_safe            False
+    SOX5  CRI       73         -0.312 0.000668       0.0417       0.0088     -0.0101         -0.076          0.398    Tier3_nominal_safe            False
+    TCF3  CRA       47         -0.307 0.024067      -0.0670       0.0064     -0.0384         -0.267          0.269    Tier3_nominal_safe            False
+  SREBF1  CRI       53         -0.305 0.003237       0.0131      -0.0147     -0.0477         -0.360          0.129    Tier3_nominal_safe            False
+  FERD3L  CRI      101         -0.304 0.000070       0.0430       0.0076     -0.0215         -0.162          0.216    Tier3_nominal_safe            False
+    E2F5  CRI       66         -0.300 0.006390       0.0217       0.0108     -0.0110         -0.083          0.467    Tier3_nominal_safe            False
+   ZFHX3  CRI      141         -0.297 0.000050       0.0126       0.0108     -0.0001         -0.001          0.209    Tier3_nominal_safe            False
+     ZFX  CRI      160         -0.279 0.000004       0.0673      -0.0141     -0.0486         -0.367          0.301    Tier3_nominal_safe             True
+   MEF2C  CRA       69         -0.278 0.005135      -0.0227       0.0085     -0.0118         -0.082          0.000    Tier3_nominal_safe            False
+    EGR2  CRI       53         -0.270 0.034425       0.0156       0.0267      0.0020          0.015          0.374    Tier3_nominal_safe            False
+   PPARG  CRI       51         -0.260 0.035109       0.0035      -0.0013     -0.0123         -0.093          0.048    Tier3_nominal_safe            False
+    SOX2  CRI      158         -0.259 0.000096       0.1576      -0.0049     -0.0622         -0.469          0.427    Tier3_nominal_safe            False
+    E2F3  CRA      143         -0.253 0.000602       0.0394       0.0074     -0.0148         -0.103          0.248    Tier3_nominal_safe             True
+    LCOR  CRI       95         -0.244 0.004457       0.0241       0.0156     -0.0062         -0.047          0.309    Tier3_nominal_safe            False
+    ATG5  CRI       61         -0.242 0.021863      -0.0412       0.0005     -0.0039         -0.030          0.180    Tier3_nominal_safe            False
+    TLX2  CRI       85         -0.240 0.027386      -0.0064      -0.0018      0.0078          0.059          0.152 Tier1_high_confidence            False
+   FOXP1  CRI       64         -0.233 0.033689       0.0485      -0.0178     -0.0042         -0.031          0.183    Tier3_nominal_safe            False
+     MAZ  CRI       91         -0.230 0.009620       0.0840       0.0173      0.0007          0.005          0.473    Tier3_nominal_safe            False
+    DUXA  CRI       55         -0.229 0.027429       0.0135      -0.0158      0.0167          0.126          0.000    Tier3_nominal_safe            False
+    VAX1  CRA       81         -0.228 0.016043       0.0083      -0.0059     -0.0295         -0.205          0.020    Tier3_nominal_safe            False
+    EZH2  CRA      121         -0.224 0.002715      -0.0049       0.0255     -0.0082         -0.057          0.307    Tier3_nominal_safe             True
+    MRRF  CRI       74         -0.217 0.028893       0.0637       0.0184     -0.0119         -0.090          0.234    Tier3_nominal_safe            False
+   FOXP2  CRI      125         -0.202 0.001923      -0.0001      -0.0020     -0.0033         -0.025          0.227 Tier1_high_confidence            False
+   ATG4C  CRI       87         -0.187 0.042987       0.0199       0.0144     -0.0215         -0.162          0.178    Tier3_nominal_safe            False
+   STAT3  CRI       92         -0.187 0.026798       0.0337       0.0019     -0.0084         -0.063          0.416    Tier3_nominal_safe             True
+    PAX8  CRI      102         -0.186 0.013800       0.0260      -0.0097      0.0117          0.088          0.168    Tier3_nominal_safe            False
+    SIM2  CRA      103         -0.179 0.033762       0.0058       0.0235     -0.0101         -0.070          0.174    Tier3_nominal_safe            False
+   FOSL1  CRA      159         -0.173 0.004926       0.0123       0.0035      0.0028          0.019          0.314    Tier3_nominal_safe            False
+   FOXA3  CRI       87         -0.162 0.046800      -0.0592      -0.0275     -0.0097         -0.073          0.120 Tier1_high_confidence            False
+     BSX  CRI      100         -0.158 0.025009      -0.0156      -0.0001     -0.0083         -0.063          0.095 Tier1_high_confidence            False
+   GATA3  CRA       90         -0.150 0.045844      -0.0160       0.0085     -0.0050         -0.035          0.267    Tier3_nominal_safe            False
+   HOXA6  CRI      129         -0.118 0.031307       0.0769      -0.0103     -0.0535         -0.404          0.059    Tier3_nominal_safe            False
+
+== 4. 4 个原文验证 TF ==
+   tf mode  n_cells  A_IMR90_shift  A_mwu_p  A_pan_delta  A_kid_delta  Mmod_delta  Mmod_delta_SD  identity_cost          safe_tier  paper_validated
+  ZFX  CRI      160         -0.279 0.000004       0.0673      -0.0141     -0.0486         -0.367          0.301 Tier3_nominal_safe             True
+ E2F3  CRA      143         -0.253 0.000602       0.0394       0.0074     -0.0148         -0.103          0.248 Tier3_nominal_safe             True
+ EZH2  CRA      121         -0.224 0.002715      -0.0049       0.0255     -0.0082         -0.057          0.307 Tier3_nominal_safe             True
+STAT3  CRI       92         -0.187 0.026798       0.0337       0.0019     -0.0084         -0.063          0.416 Tier3_nominal_safe             True
+
+== 5. identity_break（6）模块表 ==
+   tf mode  n_cells  A_IMR90_shift  A_mwu_p  A_pan_delta  A_kid_delta  Mmod_delta  Mmod_delta_SD  identity_cost safe_tier  paper_validated
+CTCFL  CRI       71         -0.410 0.000007       0.0260       0.0155     -0.0281         -0.212          0.592  not_safe            False
+STAT4  CRA       46         -0.287 0.022144      -0.0307       0.0214      0.0079          0.055          0.511  not_safe            False
+ EGR1  CRI       69         -0.254 0.002357       0.0725       0.0186      0.0119          0.090          0.778  not_safe            False
+HOXA1  CRI       29         -0.225 0.186285       0.0836      -0.0085     -0.0037         -0.028          0.595  not_safe            False
+  JUN  CRA       33         -0.211 0.087445       0.0701       0.0082      0.0322          0.224          0.844  not_safe            False
+  MYC  CRA      191         -0.132 0.106564      -0.0136       0.0386     -0.0056         -0.039          0.532  not_safe            False
+
+== 6. M 位移最大扰动（|M_shift_SD| top 15） ==
+      tf mode  n_cells  A_IMR90_shift  A_mwu_p  A_pan_delta  A_kid_delta  Mmod_delta  Mmod_delta_SD  identity_cost          safe_tier  paper_validated
+   HOXB9  CRI       26          0.380 0.013207       0.0125      -0.0071      0.1110          0.838          0.000           not_safe            False
+PPARGC1B  CRA      145          0.032 0.671171      -0.0059       0.0232      0.1151          0.801          0.193           not_safe            False
+  ZBTB7A  CRA       22          0.524 0.000069      -0.0312       0.0385      0.0907          0.631          0.078           not_safe            False
+  ZNF367  CRA       36          0.272 0.016706       0.0638       0.0002      0.0770          0.536          0.000           not_safe            False
+PPARGC1A  CRA       44         -0.391 0.001781       0.0333       0.0119      0.0769          0.535          0.423 Tier3_nominal_safe            False
+   EOMES  CRA       29          0.512 0.000123       0.1182       0.0048      0.0755          0.525          0.267           not_safe            False
+    THRA  CRA       49          0.186 0.019204      -0.0212       0.0100      0.0699          0.486          0.000           not_safe            False
+ ONECUT1  CRA       41          0.115 0.214564      -0.0088       0.0101      0.0696          0.484          0.000           not_safe            False
+   GATA5  CRI       58          0.283 0.000305      -0.0349      -0.0015      0.0637          0.481          0.000           not_safe            False
+    DUXA  CRA       21          0.448 0.003270       0.1079       0.0269      0.0681          0.474          0.126           not_safe            False
+    SOX2  CRI      158         -0.259 0.000096       0.1576      -0.0049     -0.0622         -0.469          0.427 Tier3_nominal_safe            False
+    CDX2  CRA       53          0.159 0.081131       0.0575       0.0001      0.0665          0.462          0.028           not_safe            False
+    MITF  CRI       56         -0.369 0.000377       0.0197      -0.0103     -0.0599         -0.452          0.017 Tier3_nominal_safe            False
+    KLF6  CRA       42          0.095 0.484720       0.0304       0.0144      0.0617          0.429          0.110           not_safe            False
+   STAT3  CRA       26         -0.542 0.001397      -0.0138       0.0116     -0.0605         -0.421          0.150 Tier3_nominal_safe            False
+
+解读（如实）：
+- A_IMR90 年轻向与 Mmod 向幼稚方向显著相关（rho=+0.498, p=1.3e-24）：扰动层 A 复位与 M 幼稚方向并非正交，提示 IMR90 A 签名部分捕捉了去分化/成熟可塑性方向；safe calls 只是 |Mmod|<0.5 SD，并非 M 完全不动。
+- 4 个原文验证 TF 均为 Tier3：IMR90 A 签名支持，但多签名不一致（ZFX/E2F3 A_pan 为正，EZH2/STAT3 A_kid 为正）；Tier1 高置信 6 个（SOX10/PGR/TLX2/FOXP2/FOXA3/BSX）均未经原文验证。
+- identity_break 的 identity_cost 由 own/prog 驱动，与 Mmod 位移无关（rho=-0.053, p=0.30）；identity module 与 developmental M module 在本数据中不是同一读数。
+- 高置信层需同时满足多签名（A_pan/A_kid 同向）、M 稳定（|Δ|<0.5 SD）、m6 去重叠后仍 safe；其余仅名义 safe，不能当作已验证安全子空间。
+- 局限：Mmod 为鼠发育 M 签名映射人符号（跨物种/跨细胞类型）；Perturb-seq 为 IMR90 单一细胞类型；Mmod 与 A_IMR90 并非完全独立；M_shift_SD 阈值 0.5 为操作性，非预注册等效检验。

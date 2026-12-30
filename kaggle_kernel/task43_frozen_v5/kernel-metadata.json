@@ -1,0 +1,12 @@
+{
+ "id": "williamhlq/task43-frozen-v6",
+ "title": "task43 frozen v6",
+ "code_file": "task43_frozen_v5.py",
+ "language": "python",
+ "kernel_type": "script",
+ "enable_gpu": false,
+ "enable_internet": true,
+ "kernel_sources": [
+  "williamhlq/task43-frozen"
+ ]
+}

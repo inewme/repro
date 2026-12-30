@@ -1,0 +1,15 @@
+study,system,endpoint,contrast,n_ctrl,n_treat,delta,delta_bio,delta_noise,hw,tost_verdict,direction
+GSE155740,mouse_pancreas,A_pan,old+OSKM vs old,5,4,0.2005,0.0691,0.1863,0.3971,insufficient_power,oldward
+GSE155740,mouse_pancreas,A_kid,old+OSKM vs old,5,4,-0.4916,0.0211,0.2252,0.4802,insufficient_power,youngward
+GSE155740,mouse_pancreas,Mmat,old+OSKM vs old,5,4,-0.1024,0.0013,0.1594,0.3398,insufficient_power,youngward
+GSE165177_part2,human_fibroblast,Mmat,MPTR vs Fib,3,7,0.3103,0.026,0.0396,0.1156,insufficient_power,more_mature
+GSE165177_part2,human_fibroblast,A_pan,MPTR vs Fib,3,7,-0.0447,,,,not_testable_no_span,youngward
+GSE165177_exp1,human_fibroblast,A_pan,MPTR vs NC,9,6,-0.195,,,,not_testable_no_span,youngward
+GSE201710,mouse_bone_marrow,A_pan,OSK vs control,3,3,-0.4718,,,,not_testable_no_span,youngward
+GSE201710,mouse_bone_marrow,Mmat,OSK vs control,3,3,-0.2268,,,,not_testable_no_span,immature
+GSE201710,mouse_liver,A_pan,OSK vs control,4,5,-0.0743,,,,not_testable_no_span,youngward
+GSE201710,mouse_liver,Mmat,OSK vs control,4,5,-0.0641,,,,not_testable_no_span,immature
+GSE201710,mouse_skin,A_pan,OSK vs control,4,5,-0.1488,,,,not_testable_no_span,youngward
+GSE201710,mouse_skin,Mmat,OSK vs control,4,5,0.0194,,,,not_testable_no_span,more_mature
+GSE201710,mouse_spleen,A_pan,OSK vs control,4,5,0.1416,,,,not_testable_no_span,oldward
+GSE201710,mouse_spleen,Mmat,OSK vs control,4,5,-0.2848,,,,not_testable_no_span,immature

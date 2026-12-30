@@ -1,0 +1,38 @@
+[{"stream_name":"stdout","time":7.546788478,"data":"[part2-PRIMARY] samples=71 groups=defaultdict(\u003cclass 'int'\u003e, {'MPTR': 7, 'iPSC': 2, 'failed': 12, 'intermediate': 35, 'Fib': 3, 'NC': 12})\n"}
+,{"stream_name":"stdout","time":7.720665923,"data":"[part2-PRIMARY] hit up=282/363 dn=201/227\n"}
+,{"stream_name":"stdout","time":7.737097659,"data":"  [part2] MPTR O1: n=1 d=-0.593 p=nan\n"}
+,{"stream_name":"stdout","time":7.737176789,"data":"  [part2] MPTR O2: n=2 d=+0.019 p=nan\n"}
+,{"stream_name":"stdout","time":7.737186737,"data":"  [part2] MPTR O3: n=4 d=+0.156 p=nan\n"}
+,{"stream_name":"stdout","time":7.737191473,"data":"  [part2] NC O1: n=4 d=-0.231 p=nan\n"}
+,{"stream_name":"stdout","time":7.7371953,"data":"  [part2] NC O2: n=4 d=+0.189 p=nan\n"}
+,{"stream_name":"stdout","time":7.737213213,"data":"  [part2] NC O3: n=4 d=+0.101 p=nan\n"}
+,{"stream_name":"stdout","time":7.737218407,"data":"  [part2] failed O1: n=4 d=-0.186 p=nan\n"}
+,{"stream_name":"stdout","time":7.737294426,"data":"  [part2] failed O2: n=4 d=+0.020 p=nan\n"}
+,{"stream_name":"stdout","time":7.737332705,"data":"  [part2] failed O3: n=4 d=+0.092 p=nan\n"}
+,{"stream_name":"stdout","time":7.7373386029999995,"data":"  [part2] POOLED MPTR vs Fib: delta=-0.045\n"}
+,{"stream_name":"stdout","time":7.737444096,"data":"  [part2] POOLED NC vs Fib: delta=+0.020\n"}
+,{"stream_name":"stdout","time":7.737462359,"data":"  [part2] POOLED failed vs Fib: delta=-0.025\n"}
+,{"stream_name":"stdout","time":7.738020474,"data":"  [part2] POOLED iPSC: delta=+0.166\n"}
+,{"stream_name":"stdout","time":7.738034545,"data":"  [part2] MPTR donors: neg=1/3 sig=0/3\n"}
+,{"stream_name":"stdout","time":9.867506736,"data":"[exp1-REPL] samples=24 groups=defaultdict(\u003cclass 'int'\u003e, {'NC': 9, 'MPTR': 6, 'failed': 9})\n"}
+,{"stream_name":"stdout","time":9.945052107,"data":"[exp1-REPL] hit up=282/363 dn=201/227\n"}
+,{"stream_name":"stdout","time":9.964483977,"data":"  [exp1] MPTR O1: n=1 d=-0.055 p=nan\n"}
+,{"stream_name":"stdout","time":9.971829062,"data":"  [exp1] MPTR O2: n=2 d=-0.015 p=0.48658403032938335\n"}
+,{"stream_name":"stdout","time":9.973221458,"data":"  [exp1] MPTR O3: n=3 d=-0.354 p=0.029925541419692166\n"}
+,{"stream_name":"stdout","time":9.973256156,"data":"  [exp1] POOLED MPTR vs NC: delta=-0.195\n"}
+,{"stream_name":"stdout","time":9.97326191,"data":"  [exp1] MPTR donors: neg=3/3 sig=1/3\n"}
+,{"stream_name":"stdout","time":9.977057333,"data":"\n"}
+,{"stream_name":"stdout","time":9.97709636,"data":"=== P20 VERDICT (primary=part2) ===\n"}
+,{"stream_name":"stdout","time":9.977100959,"data":"pred1 MPTR reset: pooled d=-0.045 in [-2.2,-0.3]; donor sig=0 / neg-dir=1/3 (donor p NOT-TESTABLE: Fib n=1/donor -\u003e 方向计数降级) -\u003e False\n"}
+,{"stream_name":"stdout","time":9.977105544,"data":"pred2 controls flat: NC d=+0.020 fail d=-0.025 (|d|\u003c=0.15) -\u003e True\n"}
+,{"stream_name":"stdout","time":9.977109674,"data":"pred3 iPSC no-reset: iPSC d=+0.166 (|d|\u003c=0.5) -\u003e True\n"}
+,{"stream_name":"stdout","time":9.977113419,"data":"exp1 replication: d=-0.195 \u003c0 -\u003e True\n"}
+,{"stream_name":"stdout","time":9.977117,"data":"VERDICT: NOT SUPPORTED\n"}
+,{"stream_name":"stdout","time":9.977120394,"data":"DONE\n"}
+,{"stream_name":"stderr","time":13.764019966,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":13.764063006,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":14.255166282,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":14.255210951,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":16.730647289,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":18.341971683,"data":"[NbConvertApp] Writing 357180 bytes to __results__.html\n"}
+]

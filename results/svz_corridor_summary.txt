@@ -1,0 +1,47 @@
+P23 走廊分析 (ii)：SVZ 统一度量走廊 + 全重编程边界（task107）
+SVZ 投影：真实 counts 层 → m_axis_kidney_v2 → 肾参照 z（A1 冻结 mu/sd）
+重投影与 A1 冻结中位最大差：M 0, d5 0
+全重编程（GSE106340，肾参照 z）：D0 中位 escape=0.935，iPSC=2.159；20% 边界=0.432 z
+（与 16 脚本原值 1.41/3.35/0.67 的差异来自 z 参照不同：本表用肾参照 z，原值用查询集内 z）
+
+== SVZ 逐类型走廊 ==
+可评估类型：12 类
+A 复位显著（R_SM>0 且 p<0.05）：7/12 类
+|ΔM_coord| < 0.1 z：9/12 类；|ΔM_coord| < 边界(0.43 z)：12/12 类
+|Δescape| < 边界：12/12 类
+ΔM_coord 中位=+0.0221 z；Δescape 中位=+0.0716 z；R_SM 中位=+0.352
+
+相关（Spearman，可评估类型）：
+  identity_cost vs ΔM_coord: rho=+0.427 (p=0.19)
+  identity_cost vs Δescape:  rho=-0.009 (p=0.979)
+  R_SM vs ΔM_coord:          rho=-0.355 (p=0.285)
+  R_SM vs Δescape:           rho=+0.018 (p=0.958)
+
+逐类型表：
+             ct  n_young_control  n_old_control  n_old_reprogrammed  med_M_young_control  med_M_old_control  med_M_old_reprogrammed  dM_reprog_old  dE_reprog_old  dE_young_old  p_escape_reprog_vs_old   R_SM  identity_cost safe_window  boundary_ratio_absdM  boundary_ratio_absdE
+       aNSC_NPC              508             99                 122               1.1740             1.2531                  1.2397        -0.0134        -0.0981       -0.1784            1.035481e-01  2.095          0.190        True                 0.031                 0.227
+      astrocyte              631            166                  96               0.5639             0.6394                  0.6734         0.0340         0.1174        0.0605            2.579218e-02  0.626          0.501       False                 0.079                 0.272
+    endothelial             1137            850                 452               0.3568             0.3357                  0.3344        -0.0013         0.1123        0.2124            1.359684e-07  0.316          0.112        True                 0.003                 0.260
+      ependymal              375             61                 227               0.8955             1.0068                  1.0671         0.0603        -0.3181       -0.0975            4.780414e-04 -0.043          0.545       False                 0.140                 0.737
+      microglia             3948           1743                1549               0.8493             1.0464                  1.0014        -0.0450         0.0862        0.4326            4.953062e-05  0.352          0.308        True                 0.104                 0.200
+          mural              478            274                 209               0.2083             0.1926                  0.2338         0.0412        -0.0892        0.0785            3.564381e-01  0.023          0.429        True                 0.095                 0.207
+     neuroblast             1243            314                 331               1.1947             1.2232                  1.2291         0.0059         0.0570        0.1644            2.564491e-02  0.399          0.208        True                 0.014                 0.132
+         neuron              771             51                 318               0.9557             1.0416                  1.1487         0.1071         0.3903        0.4435            4.486141e-02 -3.661         -0.232       False                 0.248                 0.904
+oligodendrocyte             1588           1147                 659               0.5579             0.5748                  0.5849         0.0101         0.0161        0.1258            5.588761e-01  0.177         -0.008        True                 0.023                 0.037
+            opc               46             38                  27               0.5804             0.6088                  0.8388         0.2300         0.3769        0.2683            1.813310e-02    NaN            NaN         NaN                 0.533                 0.873
+  proliferating             1302            218                 320               1.2893             1.2921                  1.2459        -0.0462        -0.1369       -0.6030            1.389190e-01  2.913         -0.027        True                 0.107                 0.317
+           qNSC              469            197                 161               0.4617             0.5331                  0.6574         0.1243         0.3595       -0.0277            5.090583e-08  3.613          1.053       False                 0.288                 0.832
+
+全重编程统一尺度 escape（GSE106340，肾参照 z）：
+  tp route    n  med_escape  iqr_lo  iqr_hi
+  D0 serum 3000      0.9349  0.7056  1.2733
+  D8 serum 3000      2.3419  1.9944  2.6951
+iPSC    2i 2915      1.8088  1.5352  2.1117
+iPSC serum 3000      2.1593  1.8672  2.5156
+
+解读（如实）：
+- SVZ 脉冲在统一肾参照 z 尺度下的 Δescape 与 ΔM 幅度与 20% 全重编程边界的关系见上；
+- identity_cost 与 ΔM/Δescape 的相关方向与显著性见上（不预设结论）；
+- 局限：SVZ→肾为跨器官投影（A1：15 维 latent AUC 0.995），绝对 escape 受器官域偏移影响；
+  R_SM 沿用冻结 score_system_v1 的 shift_to_young（young=3 月龄）；
+  GSE106340 肾参照 z 的边界与查询集内 z 边界尺度不同，不可混用数值。

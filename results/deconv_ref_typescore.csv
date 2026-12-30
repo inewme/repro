@@ -1,0 +1,29 @@
+column,source,ctype,n_cells_young,a_score
+Liver|Kupffer cell,Liver,Kupffer cell,614,0.2322160005569458
+Liver|NK cell,Liver,NK cell,247,0.18065352737903595
+Liver|endothelial cell of hepatic sinusoid,Liver,endothelial cell of hepatic sinusoid,520,-0.07928614318370819
+Liver|hepatocyte,Liver,hepatocyte,1315,-0.11422011256217957
+Lung|alveolar macrophage,Lung,alveolar macrophage,577,0.00511752488091588
+Lung|bronchial smooth muscle cell,Lung,bronchial smooth muscle cell,321,-0.1708272099494934
+Lung|classical monocyte,Lung,classical monocyte,486,0.09006989002227783
+Lung|non-classical monocyte,Lung,non-classical monocyte,157,0.08118367940187454
+Muscle|B cell,Muscle,B cell,287,0.3141019642353058
+Muscle|T cell,Muscle,T cell,319,0.2524387538433075
+Muscle|endothelial cell,Muscle,endothelial cell,1504,0.036518778651952744
+Muscle|macrophage,Muscle,macrophage,306,0.3856312334537506
+Muscle|mesenchymal stem cell,Muscle,mesenchymal stem cell,2356,-0.15698644518852234
+Muscle|skeletal muscle satellite cell,Muscle,skeletal muscle satellite cell,509,0.011295052245259285
+Muscle|smooth muscle cell,Muscle,smooth muscle cell,370,0.02550969272851944
+Kidney|epithelial cell of proximal tubule,Kidney,epithelial cell of proximal tubule,169,-0.04173590615391731
+Kidney|fenestrated cell,Kidney,fenestrated cell,206,-0.05907341092824936
+Kidney|kidney loop of Henle thick ascending limb epithelial cell,Kidney,kidney loop of Henle thick ascending limb epithelial cell,459,0.01091352291405201
+Kidney|kidney proximal convoluted tubule epithelial cell,Kidney,kidney proximal convoluted tubule epithelial cell,938,-0.04790456220507622
+Heart|coronary vascular endothelial cell,Heart,coronary vascular endothelial cell,310,-0.04356473684310913
+Heart|fibroblast,Heart,fibroblast,261,-0.135995015501976
+Brain_Myeloid|microglial cell,Brain_Myeloid,microglial cell,4488,-0.002499394351616502
+Brain_NonMyeloid|astrocyte,Brain_NonMyeloid,astrocyte,454,0.021019792184233665
+Brain_NonMyeloid|brain pericyte,Brain_NonMyeloid,brain pericyte,179,-0.029680386185646057
+Brain_NonMyeloid|endothelial cell,Brain_NonMyeloid,endothelial cell,723,-0.04162570834159851
+Brain_NonMyeloid|neuron,Brain_NonMyeloid,neuron,154,0.058679625391960144
+Brain_NonMyeloid|oligodendrocyte,Brain_NonMyeloid,oligodendrocyte,1396,-0.01295851543545723
+Brain_NonMyeloid|oligodendrocyte precursor cell,Brain_NonMyeloid,oligodendrocyte precursor cell,206,0.012353077530860901

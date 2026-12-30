@@ -1,0 +1,5 @@
+threshold_SD,one_sided_p_if_null,n_safe_oskm,safe_members,n_4F_break,n_4F_total,qNSC_verdict,astrocyte_verdict
+0.3,0.382,5,aNSC_NPC; endothelial; neuroblast; oligodendrocyte; proliferating,4,4,break,break
+0.5,0.309,7,aNSC_NPC; endothelial; microglia; mural; neuroblast; oligodendrocyte; proliferating,4,4,break,break
+0.7,0.242,9,aNSC_NPC; astrocyte; endothelial; ependymal; microglia; mural; neuroblast; oligodendrocyte; proliferating,4,4,break,safe
+1.0,0.159,9,aNSC_NPC; astrocyte; endothelial; ependymal; microglia; mural; neuroblast; oligodendrocyte; proliferating,3,4,break,safe

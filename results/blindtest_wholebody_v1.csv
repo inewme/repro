@@ -1,0 +1,13 @@
+cohort,ct,n_young,n_old,n_reprog,reprog_vs_old_p,med_old,med_reprog,perm_p_youngward,identity_cost,identity_cost_lineage,med_young,shift_to_young,A_reset_ok,efficiency,safe_window
+cohort1,Astrocyte_qNSC,0,72,69,0.25070781558855615,0.256,0.275,0.9101,0.352,prog_gain(score_aNSC_NPC),,,,,
+cohort1,Endothelial,0,38,53,0.5119011460943396,0.022,0.024,0.6234,0.185,own_loss(score_endothelial),,,,,
+cohort1,Microglia,0,220,263,0.06893927473943168,-0.075,-0.081,0.0819,-0.047,prog_gain(score_tac1_tap),,,,,
+cohort1,Neuroblast,0,27,42,0.8296380997190267,0.137,0.124,0.2507,0.653,prog_gain(score_qNSC),,,,,
+cohort1,Oligodendrocyte,0,154,169,0.12339782176474917,0.002,-0.004,0.0979,0.141,prog_gain(score_tac1_tap),,,,,
+cohort2,Astrocyte_qNSC,295,157,89,0.3007246152382631,0.281,0.287,0.6753,0.04,prog_gain(score_aNSC_NPC),0.283,2.315,False,23.15,False
+cohort2,Endothelial,103,89,47,0.21663662363381453,0.037,0.044,0.8312,-0.02,prog_gain(score_aNSC_NPC),0.032,-1.306,False,-13.06,False
+cohort2,Microglia,343,411,235,0.1941429520187078,-0.077,-0.084,0.0589,0.086,own_loss(score_microglia),-0.062,-0.417,False,-4.17,False
+cohort2,Mural,47,24,20,0.273071986644674,0.064,0.044,0.0839,0.147,own_loss(score_mural),0.071,-2.69,False,-18.26,False
+cohort2,Neuroblast,274,77,77,0.14732823168583878,0.157,0.145,0.0999,-0.016,prog_gain(score_tac1_tap),0.141,0.745,False,7.45,False
+cohort2,Oligodendrocyte,480,338,196,0.8923863823973457,-0.018,-0.016,0.7962,-0.059,own_loss(score_oligodendrocyte),-0.018,3.704,False,37.04,False
+cohort2,aNSC_NPC,232,75,43,0.7970064855721225,0.041,0.041,0.5495,-0.369,own_loss(score_aNSC_NPC),0.042,0.078,False,0.78,False

@@ -1,0 +1,251 @@
+gsm,cell_type,age,region,grp,sex,pmi_hr,score,n
+GSM8838349,OPC,18.0,Middle frontal gyrus,Young,male,8.0,-1.0848666578420039,519
+GSM8838349,astrocyte,18.0,Middle frontal gyrus,Young,male,8.0,-0.5354096503854209,487
+GSM8838349,endothelial,18.0,Middle frontal gyrus,Young,male,8.0,-0.054516694652173917,46
+GSM8838349,excitatory neuron,18.0,Middle frontal gyrus,Young,male,8.0,-1.1760526773636364,77
+GSM8838349,inhibitory neuron,18.0,Middle frontal gyrus,Young,male,8.0,-1.3112487682608696,230
+GSM8838349,microglia,18.0,Middle frontal gyrus,Young,male,8.0,0.17176294836788544,454
+GSM8838349,mural,18.0,Middle frontal gyrus,Young,male,8.0,-0.40861250748809524,84
+GSM8838349,oligodendrocyte,18.0,Middle frontal gyrus,Young,male,8.0,-0.34120542906254797,1303
+GSM8838350,OPC,22.0,Middle frontal gyrus,Young,male,8.0,-0.8278821845528456,123
+GSM8838350,astrocyte,22.0,Middle frontal gyrus,Young,male,8.0,-0.15521972834177217,79
+GSM8838350,excitatory neuron,22.0,Middle frontal gyrus,Young,male,8.0,-0.8215220759090909,22
+GSM8838350,microglia,22.0,Middle frontal gyrus,Young,male,8.0,0.2647548566081081,74
+GSM8838350,oligodendrocyte,22.0,Middle frontal gyrus,Young,male,8.0,-0.18614168103444015,1545
+GSM8838351,OPC,25.0,Middle frontal gyrus,Young,male,8.0,-0.9052426447901786,224
+GSM8838351,astrocyte,25.0,Middle frontal gyrus,Young,male,8.0,-0.45943686319642857,252
+GSM8838351,endothelial,25.0,Middle frontal gyrus,Young,male,8.0,-0.48102317183809523,21
+GSM8838351,excitatory neuron,25.0,Middle frontal gyrus,Young,male,8.0,-1.4268343640201007,199
+GSM8838351,inhibitory neuron,25.0,Middle frontal gyrus,Young,male,8.0,-1.3704695866371683,113
+GSM8838351,microglia,25.0,Middle frontal gyrus,Young,male,8.0,0.19083561964580645,186
+GSM8838351,mural,25.0,Middle frontal gyrus,Young,male,8.0,-0.366593103684375,32
+GSM8838351,oligodendrocyte,25.0,Middle frontal gyrus,Young,male,8.0,-0.35392222691400943,2120
+GSM8838352,OPC,31.0,Middle frontal gyrus,Young,male,8.0,-1.1695557560731706,246
+GSM8838352,astrocyte,31.0,Middle frontal gyrus,Young,male,8.0,-0.6108532829144894,421
+GSM8838352,excitatory neuron,31.0,Middle frontal gyrus,Young,male,8.0,-1.305876849401227,163
+GSM8838352,inhibitory neuron,31.0,Middle frontal gyrus,Young,male,8.0,-1.2909240721896553,174
+GSM8838352,microglia,31.0,Middle frontal gyrus,Young,male,8.0,0.15204960308759616,208
+GSM8838352,mural,31.0,Middle frontal gyrus,Young,male,8.0,-0.4080108545,39
+GSM8838352,oligodendrocyte,31.0,Middle frontal gyrus,Young,male,8.0,-0.3365142236403372,1815
+GSM8838353,OPC,31.0,Middle frontal gyrus,Young,male,7.0,-1.017295862512488,619
+GSM8838353,astrocyte,31.0,Middle frontal gyrus,Young,male,7.0,-0.56671549165689,836
+GSM8838353,endothelial,31.0,Middle frontal gyrus,Young,male,7.0,-0.4510282198043478,46
+GSM8838353,excitatory neuron,31.0,Middle frontal gyrus,Young,male,7.0,-1.6825780918076152,499
+GSM8838353,inhibitory neuron,31.0,Middle frontal gyrus,Young,male,7.0,-1.3881374986328257,591
+GSM8838353,microglia,31.0,Middle frontal gyrus,Young,male,7.0,0.10486659265396825,252
+GSM8838353,mural,31.0,Middle frontal gyrus,Young,male,7.0,-0.48976042354430377,79
+GSM8838353,oligodendrocyte,31.0,Middle frontal gyrus,Young,male,7.0,-0.2641507778859629,701
+GSM8838353,unannotated,31.0,Middle frontal gyrus,Young,male,7.0,-0.21962318255714286,35
+GSM8838354,OPC,35.0,Middle frontal gyrus,Young,male,6.0,-0.9606099621565088,338
+GSM8838354,astrocyte,35.0,Middle frontal gyrus,Young,male,6.0,-0.3042265830236053,380
+GSM8838354,endothelial,35.0,Middle frontal gyrus,Young,male,6.0,-0.3806054292416666,36
+GSM8838354,excitatory neuron,35.0,Middle frontal gyrus,Young,male,6.0,-1.563428760282609,414
+GSM8838354,inhibitory neuron,35.0,Middle frontal gyrus,Young,male,6.0,-1.3217836771760798,301
+GSM8838354,microglia,35.0,Middle frontal gyrus,Young,male,6.0,0.14303560927083334,216
+GSM8838354,mural,35.0,Middle frontal gyrus,Young,male,6.0,-0.4244598383265306,49
+GSM8838354,oligodendrocyte,35.0,Middle frontal gyrus,Young,male,6.0,-0.377627613353401,394
+GSM8838354,unannotated,35.0,Middle frontal gyrus,Young,male,6.0,-0.23576687931666665,24
+GSM8838355,OPC,36.0,Middle frontal gyrus,Young,female,2.0,-0.955815636723618,199
+GSM8838355,astrocyte,36.0,Middle frontal gyrus,Young,female,2.0,-0.561777916214394,264
+GSM8838355,excitatory neuron,36.0,Middle frontal gyrus,Young,female,2.0,-1.2196436725287356,174
+GSM8838355,inhibitory neuron,36.0,Middle frontal gyrus,Young,female,2.0,-1.0378707582432434,74
+GSM8838355,microglia,36.0,Middle frontal gyrus,Young,female,2.0,0.08494876747123288,73
+GSM8838355,mural,36.0,Middle frontal gyrus,Young,female,2.0,-0.43997442307391305,23
+GSM8838355,oligodendrocyte,36.0,Middle frontal gyrus,Young,female,2.0,-0.42628594586387797,1016
+GSM8838356,OPC,36.0,Ventrolateral prefrontal cortex,Young,male,6.0,-0.7032058499851852,270
+GSM8838356,astrocyte,36.0,Ventrolateral prefrontal cortex,Young,male,6.0,-0.35120004999786586,328
+GSM8838356,excitatory neuron,36.0,Ventrolateral prefrontal cortex,Young,male,6.0,-1.4414786467325669,261
+GSM8838356,inhibitory neuron,36.0,Ventrolateral prefrontal cortex,Young,male,6.0,-1.1805009944848486,165
+GSM8838356,microglia,36.0,Ventrolateral prefrontal cortex,Young,male,6.0,0.12427539970930232,43
+GSM8838356,mural,36.0,Ventrolateral prefrontal cortex,Young,male,6.0,-0.36992915885454547,44
+GSM8838356,oligodendrocyte,36.0,Ventrolateral prefrontal cortex,Young,male,6.0,-0.13491656115360603,929
+GSM8838356,unannotated,36.0,Ventrolateral prefrontal cortex,Young,male,6.0,-0.10768626836298245,57
+GSM8838357,OPC,39.0,Middle frontal gyrus,Young,female,12.0,-1.1850829183333333,42
+GSM8838357,astrocyte,39.0,Middle frontal gyrus,Young,female,12.0,-0.619821704546875,64
+GSM8838357,excitatory neuron,39.0,Middle frontal gyrus,Young,female,12.0,-1.4724418025000001,20
+GSM8838357,microglia,39.0,Middle frontal gyrus,Young,female,12.0,0.15698092763548388,31
+GSM8838357,oligodendrocyte,39.0,Middle frontal gyrus,Young,female,12.0,-0.4258330326738964,521
+GSM8838358,OPC,42.0,Ventrolateral prefrontal cortex,Middle,male,3.5,-1.1995791266058426,445
+GSM8838358,astrocyte,42.0,Ventrolateral prefrontal cortex,Middle,male,3.5,-0.748309412820393,738
+GSM8838358,endothelial,42.0,Ventrolateral prefrontal cortex,Middle,male,3.5,-0.07116607842455697,79
+GSM8838358,ependymal,42.0,Ventrolateral prefrontal cortex,Middle,male,3.5,-0.4355912060628571,35
+GSM8838358,excitatory neuron,42.0,Ventrolateral prefrontal cortex,Middle,male,3.5,-1.3445122249558825,68
+GSM8838358,inhibitory neuron,42.0,Ventrolateral prefrontal cortex,Middle,male,3.5,-1.3038723300935673,171
+GSM8838358,microglia,42.0,Ventrolateral prefrontal cortex,Middle,male,3.5,0.13274702436818533,259
+GSM8838358,mural,42.0,Ventrolateral prefrontal cortex,Middle,male,3.5,-0.43717714085,38
+GSM8838358,oligodendrocyte,42.0,Ventrolateral prefrontal cortex,Middle,male,3.5,-0.44647671894213126,1417
+GSM8838359,OPC,44.0,Dorsolateral prefrontal cortex,Middle,female,5.0,-0.6430103514,82
+GSM8838359,astrocyte,44.0,Dorsolateral prefrontal cortex,Middle,female,5.0,-0.5565486161969697,66
+GSM8838359,excitatory neuron,44.0,Dorsolateral prefrontal cortex,Middle,female,5.0,-1.0607315686046512,129
+GSM8838359,inhibitory neuron,44.0,Dorsolateral prefrontal cortex,Middle,female,5.0,-0.8684425424489797,49
+GSM8838359,microglia,44.0,Dorsolateral prefrontal cortex,Middle,female,5.0,0.1276772707869231,26
+GSM8838359,oligodendrocyte,44.0,Dorsolateral prefrontal cortex,Middle,female,5.0,-0.4092858755929412,85
+GSM8838359,unannotated,44.0,Dorsolateral prefrontal cortex,Middle,female,5.0,-0.4838178373116883,77
+GSM8838360,OPC,47.0,Ventrolateral prefrontal cortex,Middle,male,1.0,-0.9184346865335051,388
+GSM8838360,astrocyte,47.0,Ventrolateral prefrontal cortex,Middle,male,1.0,-0.4938985392365972,720
+GSM8838360,endothelial,47.0,Ventrolateral prefrontal cortex,Middle,male,1.0,-0.6699543423772464,69
+GSM8838360,ependymal,47.0,Ventrolateral prefrontal cortex,Middle,male,1.0,-1.0402983383333333,24
+GSM8838360,excitatory neuron,47.0,Ventrolateral prefrontal cortex,Middle,male,1.0,-1.5083535466339524,377
+GSM8838360,inhibitory neuron,47.0,Ventrolateral prefrontal cortex,Middle,male,1.0,-1.2685874994117647,476
+GSM8838360,microglia,47.0,Ventrolateral prefrontal cortex,Middle,male,1.0,0.0511948251416309,233
+GSM8838360,mural,47.0,Ventrolateral prefrontal cortex,Middle,male,1.0,-0.6313752442040816,49
+GSM8838360,oligodendrocyte,47.0,Ventrolateral prefrontal cortex,Middle,male,1.0,-0.29594641401323424,807
+GSM8838360,unannotated,47.0,Ventrolateral prefrontal cortex,Middle,male,1.0,-0.6103065089111112,45
+GSM8838361,OPC,49.0,Ventrolateral prefrontal cortex,Middle,female,6.0,-1.112046651062992,127
+GSM8838361,astrocyte,49.0,Ventrolateral prefrontal cortex,Middle,female,6.0,-0.758974143750204,245
+GSM8838361,excitatory neuron,49.0,Ventrolateral prefrontal cortex,Middle,female,6.0,-1.1276597083064517,124
+GSM8838361,inhibitory neuron,49.0,Ventrolateral prefrontal cortex,Middle,female,6.0,-1.142419370882353,102
+GSM8838361,microglia,49.0,Ventrolateral prefrontal cortex,Middle,female,6.0,0.15644308019230768,78
+GSM8838361,mural,49.0,Ventrolateral prefrontal cortex,Middle,female,6.0,-0.5145668004545455,22
+GSM8838361,oligodendrocyte,49.0,Ventrolateral prefrontal cortex,Middle,female,6.0,-0.3875939416746821,519
+GSM8838361,unannotated,49.0,Ventrolateral prefrontal cortex,Middle,female,6.0,-0.5265523299166666,36
+GSM8838362,OPC,50.0,Ventrolateral prefrontal cortex,Middle,male,2.0,-0.7616756634893976,581
+GSM8838362,astrocyte,50.0,Ventrolateral prefrontal cortex,Middle,male,2.0,-0.5864667129379918,1225
+GSM8838362,ependymal,50.0,Ventrolateral prefrontal cortex,Middle,male,2.0,-0.2243294963716667,120
+GSM8838362,excitatory neuron,50.0,Ventrolateral prefrontal cortex,Middle,male,2.0,-0.7392948768958236,431
+GSM8838362,inhibitory neuron,50.0,Ventrolateral prefrontal cortex,Middle,male,2.0,-0.8180146411078432,510
+GSM8838362,microglia,50.0,Ventrolateral prefrontal cortex,Middle,male,2.0,0.11093457291167665,334
+GSM8838362,mural,50.0,Ventrolateral prefrontal cortex,Middle,male,2.0,-0.42426631422772276,101
+GSM8838362,oligodendrocyte,50.0,Ventrolateral prefrontal cortex,Middle,male,2.0,-0.34074592186419655,2228
+GSM8838362,unannotated,50.0,Ventrolateral prefrontal cortex,Middle,male,2.0,-0.250136253979375,144
+GSM8838363,OPC,53.0,Ventrolateral prefrontal cortex,Middle,male,5.0,-1.0764370652781954,133
+GSM8838363,astrocyte,53.0,Ventrolateral prefrontal cortex,Middle,male,5.0,-0.48929935109875,240
+GSM8838363,ependymal,53.0,Ventrolateral prefrontal cortex,Middle,male,5.0,-0.4109610913055556,36
+GSM8838363,excitatory neuron,53.0,Ventrolateral prefrontal cortex,Middle,male,5.0,-1.0082644636170213,235
+GSM8838363,inhibitory neuron,53.0,Ventrolateral prefrontal cortex,Middle,male,5.0,-1.1774889227228915,83
+GSM8838363,microglia,53.0,Ventrolateral prefrontal cortex,Middle,male,5.0,0.24117804178989247,93
+GSM8838363,mural,53.0,Ventrolateral prefrontal cortex,Middle,male,5.0,-0.41028347299999995,20
+GSM8838363,oligodendrocyte,53.0,Ventrolateral prefrontal cortex,Middle,male,5.0,-0.46538855481354163,1632
+GSM8838363,unannotated,53.0,Ventrolateral prefrontal cortex,Middle,male,5.0,-0.27491160400000003,20
+GSM8838364,OPC,55.0,Ventrolateral prefrontal cortex,Middle,male,1.0,-1.1927123669234694,392
+GSM8838364,astrocyte,55.0,Ventrolateral prefrontal cortex,Middle,male,1.0,-0.6816172844049587,363
+GSM8838364,endothelial,55.0,Ventrolateral prefrontal cortex,Middle,male,1.0,0.05655775695161291,31
+GSM8838364,ependymal,55.0,Ventrolateral prefrontal cortex,Middle,male,1.0,-0.22623637776190478,21
+GSM8838364,excitatory neuron,55.0,Ventrolateral prefrontal cortex,Middle,male,1.0,-1.2147311165290697,86
+GSM8838364,inhibitory neuron,55.0,Ventrolateral prefrontal cortex,Middle,male,1.0,-1.2880766011392406,158
+GSM8838364,microglia,55.0,Ventrolateral prefrontal cortex,Middle,male,1.0,0.19245628202467627,278
+GSM8838364,mural,55.0,Ventrolateral prefrontal cortex,Middle,male,1.0,-0.21617602427599997,25
+GSM8838364,oligodendrocyte,55.0,Ventrolateral prefrontal cortex,Middle,male,1.0,-0.4226289745251256,1990
+GSM8838365,OPC,56.0,Ventrolateral prefrontal cortex,Middle,female,6.0,-0.4953452222613636,44
+GSM8838365,excitatory neuron,56.0,Ventrolateral prefrontal cortex,Middle,female,6.0,-1.1423742981751825,137
+GSM8838365,inhibitory neuron,56.0,Ventrolateral prefrontal cortex,Middle,female,6.0,-0.9999360949152543,59
+GSM8838365,oligodendrocyte,56.0,Ventrolateral prefrontal cortex,Middle,female,6.0,-0.4055787993315789,38
+GSM8838365,unannotated,56.0,Ventrolateral prefrontal cortex,Middle,female,6.0,-0.3939524856734694,49
+GSM8838366,OPC,70.0,Ventrolateral prefrontal cortex,Old,female,7.0,-0.9559056131860465,258
+GSM8838366,astrocyte,70.0,Ventrolateral prefrontal cortex,Old,female,7.0,-0.5333705846249672,761
+GSM8838366,endothelial,70.0,Ventrolateral prefrontal cortex,Old,female,7.0,0.00517796297368421,76
+GSM8838366,excitatory neuron,70.0,Ventrolateral prefrontal cortex,Old,female,7.0,-1.1365276863276836,354
+GSM8838366,inhibitory neuron,70.0,Ventrolateral prefrontal cortex,Old,female,7.0,-1.0800682617391304,138
+GSM8838366,microglia,70.0,Ventrolateral prefrontal cortex,Old,female,7.0,0.11476883619583333,96
+GSM8838366,mural,70.0,Ventrolateral prefrontal cortex,Old,female,7.0,-0.5310712735087719,57
+GSM8838366,oligodendrocyte,70.0,Ventrolateral prefrontal cortex,Old,female,7.0,-0.2429870558669399,366
+GSM8838366,unannotated,70.0,Ventrolateral prefrontal cortex,Old,female,7.0,-0.42206787590490197,102
+GSM8838367,OPC,72.0,Ventrolateral prefrontal cortex,Old,female,1.0,-1.021994373264535,344
+GSM8838367,astrocyte,72.0,Ventrolateral prefrontal cortex,Old,female,1.0,-0.3314893466572328,524
+GSM8838367,endothelial,72.0,Ventrolateral prefrontal cortex,Old,female,1.0,-0.21778052188545455,55
+GSM8838367,ependymal,72.0,Ventrolateral prefrontal cortex,Old,female,1.0,-0.971944771718,25
+GSM8838367,excitatory neuron,72.0,Ventrolateral prefrontal cortex,Old,female,1.0,-1.3464002221171172,222
+GSM8838367,inhibitory neuron,72.0,Ventrolateral prefrontal cortex,Old,female,1.0,-1.2456867311754067,553
+GSM8838367,microglia,72.0,Ventrolateral prefrontal cortex,Old,female,1.0,0.16772126246680366,219
+GSM8838367,mural,72.0,Ventrolateral prefrontal cortex,Old,female,1.0,-0.5455806480206897,29
+GSM8838367,oligodendrocyte,72.0,Ventrolateral prefrontal cortex,Old,female,1.0,-0.3858627036059983,1167
+GSM8838367,unannotated,72.0,Ventrolateral prefrontal cortex,Old,female,1.0,-0.47499402879687497,32
+GSM8838368,OPC,73.0,Ventrolateral prefrontal cortex,Old,male,6.0,-1.0638266081818182,165
+GSM8838368,astrocyte,73.0,Ventrolateral prefrontal cortex,Old,male,6.0,-0.4779744598,110
+GSM8838368,excitatory neuron,73.0,Ventrolateral prefrontal cortex,Old,male,6.0,-1.2569235466666666,30
+GSM8838368,inhibitory neuron,73.0,Ventrolateral prefrontal cortex,Old,male,6.0,-1.3393991935135137,37
+GSM8838368,microglia,73.0,Ventrolateral prefrontal cortex,Old,male,6.0,0.25495874274342106,76
+GSM8838368,oligodendrocyte,73.0,Ventrolateral prefrontal cortex,Old,male,6.0,-0.3246651337408275,1861
+GSM8838369,OPC,74.0,Ventrolateral prefrontal cortex,Old,female,1.5,-0.5458033848873239,284
+GSM8838369,astrocyte,74.0,Ventrolateral prefrontal cortex,Old,female,1.5,-0.25938675043471326,558
+GSM8838369,endothelial,74.0,Ventrolateral prefrontal cortex,Old,female,1.5,-0.5901753483947368,38
+GSM8838369,ependymal,74.0,Ventrolateral prefrontal cortex,Old,female,1.5,-0.7916587414285714,49
+GSM8838369,excitatory neuron,74.0,Ventrolateral prefrontal cortex,Old,female,1.5,-0.9035833556451612,434
+GSM8838369,inhibitory neuron,74.0,Ventrolateral prefrontal cortex,Old,female,1.5,-0.7094224071542553,376
+GSM8838369,microglia,74.0,Ventrolateral prefrontal cortex,Old,female,1.5,0.017176665786486484,37
+GSM8838369,mural,74.0,Ventrolateral prefrontal cortex,Old,female,1.5,-0.49125171623925235,107
+GSM8838369,oligodendrocyte,74.0,Ventrolateral prefrontal cortex,Old,female,1.5,-0.3265249901949261,203
+GSM8838369,unannotated,74.0,Ventrolateral prefrontal cortex,Old,female,1.5,-0.5133293317060773,362
+GSM8838370,OPC,74.0,Ventrolateral prefrontal cortex,Old,male,1.0,-0.9887880344979593,245
+GSM8838370,astrocyte,74.0,Ventrolateral prefrontal cortex,Old,male,1.0,-0.21054955081912569,183
+GSM8838370,endothelial,74.0,Ventrolateral prefrontal cortex,Old,male,1.0,-0.13137954373030303,33
+GSM8838370,excitatory neuron,74.0,Ventrolateral prefrontal cortex,Old,male,1.0,-1.419891799527559,127
+GSM8838370,inhibitory neuron,74.0,Ventrolateral prefrontal cortex,Old,male,1.0,-1.3551443011461988,171
+GSM8838370,microglia,74.0,Ventrolateral prefrontal cortex,Old,male,1.0,0.18901292694094488,127
+GSM8838370,oligodendrocyte,74.0,Ventrolateral prefrontal cortex,Old,male,1.0,-0.26469408569160346,2532
+GSM8838371,OPC,75.0,Ventrolateral prefrontal cortex,Old,male,8.0,-0.6137072542913907,151
+GSM8838371,astrocyte,75.0,Ventrolateral prefrontal cortex,Old,male,8.0,-0.22806670453040667,150
+GSM8838371,ependymal,75.0,Ventrolateral prefrontal cortex,Old,male,8.0,-0.313539748625,24
+GSM8838371,excitatory neuron,75.0,Ventrolateral prefrontal cortex,Old,male,8.0,-0.9957233420425532,235
+GSM8838371,inhibitory neuron,75.0,Ventrolateral prefrontal cortex,Old,male,8.0,-0.7406347127058823,85
+GSM8838371,oligodendrocyte,75.0,Ventrolateral prefrontal cortex,Old,male,8.0,-0.16286813392827545,1641
+GSM8838371,unannotated,75.0,Ventrolateral prefrontal cortex,Old,male,8.0,-0.535996929074375,160
+GSM8838372,OPC,76.0,Ventrolateral prefrontal cortex,Old,male,5.5,-0.8834893360940741,135
+GSM8838372,astrocyte,76.0,Ventrolateral prefrontal cortex,Old,male,5.5,-0.18264316401702896,552
+GSM8838372,endothelial,76.0,Ventrolateral prefrontal cortex,Old,male,5.5,0.19908348623,80
+GSM8838372,excitatory neuron,76.0,Ventrolateral prefrontal cortex,Old,male,5.5,-1.4805826739285715,168
+GSM8838372,inhibitory neuron,76.0,Ventrolateral prefrontal cortex,Old,male,5.5,-1.3948190522869566,230
+GSM8838372,microglia,76.0,Ventrolateral prefrontal cortex,Old,male,5.5,0.4716586520666667,75
+GSM8838372,oligodendrocyte,76.0,Ventrolateral prefrontal cortex,Old,male,5.5,-0.2741467200598015,655
+GSM8838372,unannotated,76.0,Ventrolateral prefrontal cortex,Old,male,5.5,-0.22704579083333334,30
+GSM8838373,OPC,80.0,Ventrolateral prefrontal cortex,Old,male,4.5,-1.1003834905547618,84
+GSM8838373,astrocyte,80.0,Ventrolateral prefrontal cortex,Old,male,4.5,-0.11150361134146342,41
+GSM8838373,excitatory neuron,80.0,Ventrolateral prefrontal cortex,Old,male,4.5,-1.475659374559322,59
+GSM8838373,inhibitory neuron,80.0,Ventrolateral prefrontal cortex,Old,male,4.5,-1.3333221902040815,49
+GSM8838373,microglia,80.0,Ventrolateral prefrontal cortex,Old,male,4.5,0.42538516507142854,56
+GSM8838373,mural,80.0,Ventrolateral prefrontal cortex,Old,male,4.5,-0.2813523238818182,22
+GSM8838373,oligodendrocyte,80.0,Ventrolateral prefrontal cortex,Old,male,4.5,-0.347972831219033,2275
+GSM8838374,OPC,80.0,Ventrolateral prefrontal cortex,Old,female,1.0,-0.9949237107243478,230
+GSM8838374,astrocyte,80.0,Ventrolateral prefrontal cortex,Old,female,1.0,-0.3105501632830882,408
+GSM8838374,endothelial,80.0,Ventrolateral prefrontal cortex,Old,female,1.0,-0.06808584352917808,73
+GSM8838374,ependymal,80.0,Ventrolateral prefrontal cortex,Old,female,1.0,-0.7333335268333333,30
+GSM8838374,excitatory neuron,80.0,Ventrolateral prefrontal cortex,Old,female,1.0,-1.5131085135233644,214
+GSM8838374,inhibitory neuron,80.0,Ventrolateral prefrontal cortex,Old,female,1.0,-1.3913916611382977,376
+GSM8838374,microglia,80.0,Ventrolateral prefrontal cortex,Old,female,1.0,0.18938958604028303,106
+GSM8838374,mural,80.0,Ventrolateral prefrontal cortex,Old,female,1.0,-0.7217241980703226,62
+GSM8838374,oligodendrocyte,80.0,Ventrolateral prefrontal cortex,Old,female,1.0,-0.3296128702868,1725
+GSM8838374,unannotated,80.0,Ventrolateral prefrontal cortex,Old,female,1.0,-0.20439542490877194,57
+GSM8838375,OPC,81.0,Ventrolateral prefrontal cortex,Old,male,5.0,-0.8114953451545976,174
+GSM8838375,astrocyte,81.0,Ventrolateral prefrontal cortex,Old,male,5.0,-0.2980869896424,125
+GSM8838375,ependymal,81.0,Ventrolateral prefrontal cortex,Old,male,5.0,-0.618772748876,25
+GSM8838375,excitatory neuron,81.0,Ventrolateral prefrontal cortex,Old,male,5.0,-1.1117192003999998,150
+GSM8838375,inhibitory neuron,81.0,Ventrolateral prefrontal cortex,Old,male,5.0,-1.1126536203370787,89
+GSM8838375,microglia,81.0,Ventrolateral prefrontal cortex,Old,male,5.0,0.38291317359705884,34
+GSM8838375,oligodendrocyte,81.0,Ventrolateral prefrontal cortex,Old,male,5.0,-0.4930455796801815,1433
+GSM8838376,OPC,85.0,Ventrolateral prefrontal cortex,Old,female,4.0,-1.0942809051552795,161
+GSM8838376,astrocyte,85.0,Ventrolateral prefrontal cortex,Old,female,4.0,-0.6229142496603773,159
+GSM8838376,endothelial,85.0,Ventrolateral prefrontal cortex,Old,female,4.0,-1.1547295374408284,169
+GSM8838376,ependymal,85.0,Ventrolateral prefrontal cortex,Old,female,4.0,-1.263683877635659,258
+GSM8838376,excitatory neuron,85.0,Ventrolateral prefrontal cortex,Old,female,4.0,-1.5147036481012657,158
+GSM8838376,inhibitory neuron,85.0,Ventrolateral prefrontal cortex,Old,female,4.0,-1.2461440355555555,63
+GSM8838376,microglia,85.0,Ventrolateral prefrontal cortex,Old,female,4.0,0.24543457189473683,57
+GSM8838376,oligodendrocyte,85.0,Ventrolateral prefrontal cortex,Old,female,4.0,-0.33787638579284196,3019
+GSM8838376,unannotated,85.0,Ventrolateral prefrontal cortex,Old,female,4.0,-0.9686312621276596,94
+GSM8838377,OPC,85.0,Ventrolateral prefrontal cortex,Old,female,8.0,-1.0973620583564356,404
+GSM8838377,astrocyte,85.0,Ventrolateral prefrontal cortex,Old,female,8.0,-0.025574816775525522,333
+GSM8838377,endothelial,85.0,Ventrolateral prefrontal cortex,Old,female,8.0,-0.07513242385263158,114
+GSM8838377,ependymal,85.0,Ventrolateral prefrontal cortex,Old,female,8.0,-0.8730245879047619,21
+GSM8838377,excitatory neuron,85.0,Ventrolateral prefrontal cortex,Old,female,8.0,-1.4863652799113476,564
+GSM8838377,inhibitory neuron,85.0,Ventrolateral prefrontal cortex,Old,female,8.0,-1.2342344487555557,450
+GSM8838377,microglia,85.0,Ventrolateral prefrontal cortex,Old,female,8.0,0.3925155400635593,236
+GSM8838377,mural,85.0,Ventrolateral prefrontal cortex,Old,female,8.0,-0.6611353263636364,66
+GSM8838377,oligodendrocyte,85.0,Ventrolateral prefrontal cortex,Old,female,8.0,-0.3878887370864783,991
+GSM8838377,unannotated,85.0,Ventrolateral prefrontal cortex,Old,female,8.0,-0.6389220445207692,26
+GSM8838378,OPC,86.0,Ventrolateral prefrontal cortex,Old,male,3.0,-1.1846320882483221,149
+GSM8838378,astrocyte,86.0,Ventrolateral prefrontal cortex,Old,male,3.0,-0.30652158097959187,98
+GSM8838378,endothelial,86.0,Ventrolateral prefrontal cortex,Old,male,3.0,-0.3508300929166666,24
+GSM8838378,excitatory neuron,86.0,Ventrolateral prefrontal cortex,Old,male,3.0,-1.594354983538961,308
+GSM8838378,inhibitory neuron,86.0,Ventrolateral prefrontal cortex,Old,male,3.0,-1.3726743394957983,357
+GSM8838378,microglia,86.0,Ventrolateral prefrontal cortex,Old,male,3.0,0.5564968788458646,266
+GSM8838378,mural,86.0,Ventrolateral prefrontal cortex,Old,male,3.0,-0.7556130961153845,26
+GSM8838378,oligodendrocyte,86.0,Ventrolateral prefrontal cortex,Old,male,3.0,-0.46484613837063243,1423
+GSM8838379,OPC,94.0,Ventrolateral prefrontal cortex,Old,female,6.0,-0.9754207460316742,221
+GSM8838379,astrocyte,94.0,Ventrolateral prefrontal cortex,Old,female,6.0,-0.34190359401803827,209
+GSM8838379,endothelial,94.0,Ventrolateral prefrontal cortex,Old,female,6.0,-0.2368372736296296,27
+GSM8838379,ependymal,94.0,Ventrolateral prefrontal cortex,Old,female,6.0,-0.63557388385,21
+GSM8838379,excitatory neuron,94.0,Ventrolateral prefrontal cortex,Old,female,6.0,-1.3170295459657322,642
+GSM8838379,inhibitory neuron,94.0,Ventrolateral prefrontal cortex,Old,female,6.0,-1.1241445085064934,154
+GSM8838379,microglia,94.0,Ventrolateral prefrontal cortex,Old,female,6.0,0.34757285001960786,51
+GSM8838379,mural,94.0,Ventrolateral prefrontal cortex,Old,female,6.0,-0.7617075152481482,27
+GSM8838379,oligodendrocyte,94.0,Ventrolateral prefrontal cortex,Old,female,6.0,-0.3042062147082757,914
+GSM8838379,unannotated,94.0,Ventrolateral prefrontal cortex,Old,female,6.0,-0.6015274986923077,26

@@ -1,0 +1,44 @@
+P1 Tier1 TF 外部验证检索（task135）
+==============================================================================
+Tier1（6，均 paper_validated=False）：SOX10, PGR, TLX2, FOXP2, FOXA3, BSX
+检索：GEO DataSets（TF + perturb-seq/CRISPR/knockout/overexpression）；PubMed（TF + partial reprogramming/aging/senescence）。
+判读：只有存在独立扰动表达数据（如 Perturb-seq/CRISPR 筛选）并显示“动 A、不动 M/identity”才算外部验证；文献条目只作线索，不作验证。
+
+[SOX10]
+  GEO_perturb (gds): count=224
+    top: Transcriptomic profiling of EGR1-wild-type and EGR1-knockout A375 melanoma cells under BRAF inhibition | Development-inspired approach for the derivation of functional and transplantable salivary gland organoids from human pluripotent stem cells [scRNA-Seq] | Development-inspired approach for the derivation of functional and transplantable salivary gland organoids from human pluripotent stem cells [RNA-Seq] | Loss of Sox10 prevents tumor initiation in vivo and induces luminal-to-basal reprogramm
+  PubMed_reprog_aging (pubmed): count=196
+    top: OLIG2-SOX10-MYRF regulation of oligodendrocyte differentiation and remyelination failure in progressive multiple sclerosis. | Efficient generation of human oligodendrocyte grafts that restore myelin in adult human brain tissue. | Conditional TERT Expression Protects OA-Driven Cartilage Degeneration Through Dual Anti-Senescence and Chondroprotective Effects. | Transient upregulation of the cellular senescence driver p21/CDKN1A, but not p16/CDKN2A, after contusive spinal cord injury in young adult
+
+[PGR]
+  GEO_perturb (gds): count=86
+    top: Loss of Glucose Transporter 1 in Mouse Uterine Cells Disrupts Trophoblast Differentiation and Promotes Gestational Diabetes | Reduced HDAC3 suppressed PGR binding activity at chromain leading to progesterone resistance [RNA-seq] | Reduced HDAC3 suppressed PGR binding activity at chromain leading to progesterone resistance [ChIP-seq] | OXTR Overexpression Induces Polycystic Ovary Syndrome-like Phenotype via prolactin/p-STAT3 Signaling in Mice. [RNA-seq] | OXTR Overexpression Induces Polycystic Ov
+  PubMed_reprog_aging (pubmed): count=82
+    top: Uterine function and reproduction aging. I. Molecular and structural alterations associated with impaired decidualization in aged mouse uteri. | ENDOMETRIAL GLANDULAR EPITHELIAL CELL PLASTICITY DURING POSTPARTUM REGENERATION AND ESTROUS CYCLICITY. | FSH mediated endocrine disruption potential of Dibutyl phthalate in cultured ovine ovarian granulosa cells: Cytotoxicity, oxidative stress, steroidogenesis, cell senescence, and expression of related key developmental genes. | HDAC3 Regulates Transcr
+
+[TLX2]
+  GEO_perturb (gds): count=0
+  PubMed_reprog_aging (pubmed): count=0
+
+[FOXP2]
+  GEO_perturb (gds): count=89
+    top: Evaluating the pathogenic significance of unique chromosomal variants in craniosynostosis using patient-derived induced pluripotent stem cell lines and mouse modelling | MSKCC Study 4-  LARRY-barcoded pooled Knock out scRNA-seq (40KO) | Neurodevelopmental disorder genes | A CRISPR screen in human iPSC-derived neurons reveals convergent transcriptomic effects of neurodevelopmental disorder genes [CRISPR Screen] | Pou4f2/Brn3b Overexpression Promotes the Genesis of Retinal Ganglion Cell-like Proje
+  PubMed_reprog_aging (pubmed): count=26
+    top: Huntington's disease human lateral ganglionic eminence precursors differentiate into functionally mature medium spiny neurons exhibiting pathology. | Causal evidence linking chronic pain genetics to late-onset asthma via the nervous system. | AAV-PHP.eB Peripheral Delivery and Central Expression in Cre Mice. | Causal evidence linking chronic pain genetics to late-onset asthma via the nervous system. | Smoking Promotes AT2 Cell Senescence and Exacerbates Pulmonary Fibrosis by Downregulating POT1 
+
+[FOXA3]
+  GEO_perturb (gds): count=174
+    top: FANIN/Zfp148,  the upstream regulator of pioneer factor paralogs Foxa1 and Foxa2,  controls hepatocyte identity. | FANIN, the  upstream regulator of pioneer factor paralogs Foxa1 and Foxa2, controls hepatocyte identity | FANIN, the upstream regulator of pioneer factor paralogs Foxa1 and Foxa2, controls hepatocyte identity | Transcriptome-based chemical screens identify several compounds  facilitate cellular reprogramming [T_HF_iHeps_SMs_RNAseq] | Paired CRISPR screens to map gene regulation in c
+  PubMed_reprog_aging (pubmed): count=16
+    top: Improved Annotation of Asthma Gene Variants with Cell Type Deconvolution of Nasal and Lung Expression Quantitative Trait Loci. | A robust reprogramming strategy for generating hepatocyte-like cells usable in pharmaco-toxicological studies. | FOXA1/2 depletion drives global reprogramming of differentiation state and metabolism in a human liver cell line and inhibits differentiation of human stem cell-derived hepatic progenitor cells. | Glucose restriction delays senescence and promotes proliferat
+
+[BSX]
+  GEO_perturb (gds): count=0
+  PubMed_reprog_aging (pubmed): count=4
+    top: Longitudinal change in memory performance as a strong endophenotype for Alzheimer's disease. | Guidelines for the use and interpretation of assays for monitoring autophagy (3rd edition). | Effect of bariatric surgery on cardiometabolic risk in elderly patients: A population-based study. | Thirty new loci for age at menarche identified by a meta-analysis of genome-wide association studies.
+
+结论（如实）：
+- 本轮检索未发现可直接用于验证这 6 个 Tier1 TF 的独立扰动表达数据集；
+  Tier1 仍为未验证候选，不能宣称外部验证通过。
+- 若后续要验证，需找到包含这些 TF 的 Perturb-seq/CRISPR 扰动数据，
+  或在同一体外体系中做敲低/过表达 + A/M/identity 三轴读数。

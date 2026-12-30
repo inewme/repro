@@ -1,0 +1,12 @@
+{
+ "id": "williamhlq/task46_mptr_frozen",
+ "title": "task46_mptr_frozen",
+ "code_file": "task46_mptr_frozen.py",
+ "language": "python",
+ "kernel_type": "script",
+ "enable_gpu": false,
+ "enable_internet": true,
+ "competition_sources": [],
+ "kernel_sources": [],
+ "dataset_sources": []
+}

@@ -1,0 +1,172 @@
+tissue,organ_sig,cell_type,n_cells_type,module,test,n_young_mice,n_old_mice,mean_young_cond,mean_old_cond,delta_young_minus_old,expected,direction_ok,p_mwu
+brain,Brain,Myeloid,6426,MHC2_axis,rejuv_HA_vs_IA,2,4,0.535,0.594,-0.059,down,True,0.5333333333333333
+brain,Brain,Myeloid,6426,MHC2_axis,transfer_HY_vs_IY,2,2,0.274,0.368,-0.094,up,False,0.3333333333333333
+brain,Brain,Mesenchymal,1128,MHC2_axis,rejuv_HA_vs_IA,2,2,0.261,-0.113,0.375,down,False,0.3333333333333333
+brain,Brain,Mesenchymal,1128,MHC2_axis,transfer_HY_vs_IY,3,2,-0.031,-0.063,0.032,up,True,0.8
+brain,Brain,Endothelial,862,MHC2_axis,rejuv_HA_vs_IA,2,2,0.299,0.234,0.065,down,False,1.0
+brain,Brain,Endothelial,862,MHC2_axis,transfer_HY_vs_IY,3,2,0.442,0.081,0.361,up,True,0.2
+brain,Brain,DC,744,MHC2_axis,rejuv_HA_vs_IA,2,4,0.522,0.648,-0.126,down,True,0.5333333333333333
+brain,Brain,DC,744,MHC2_axis,transfer_HY_vs_IY,2,2,0.266,0.346,-0.079,up,False,0.3333333333333333
+brain,Brain,B_cell,743,MHC2_axis,rejuv_HA_vs_IA,2,3,0.43,0.367,0.063,down,False,1.0
+brain,Brain,B_cell,743,MHC2_axis,transfer_HY_vs_IY,2,2,0.209,0.266,-0.057,up,False,0.3333333333333333
+brain,Brain,NK_cell,335,MHC2_axis,rejuv_HA_vs_IA,2,3,0.443,0.577,-0.134,down,True,0.4
+brain,Brain,NK_cell,335,MHC2_axis,transfer_HY_vs_IY,2,2,0.367,0.353,0.014,up,True,1.0
+brain,Brain,T_cell,200,MHC2_axis,rejuv_HA_vs_IA,2,2,0.503,-0.083,0.585,down,False,0.3333333333333333
+brain,Brain,T_cell,200,MHC2_axis,transfer_HY_vs_IY,3,2,0.795,0.205,0.591,up,True,0.8
+diaphragm,Limb_Muscle,Mesenchymal,527,A_axis,rejuv_HA_vs_IA,2,2,-0.003,-0.132,0.129,down,False,1.0
+diaphragm,Limb_Muscle,Mesenchymal,527,A_axis,transfer_HY_vs_IY,2,2,-0.081,-0.154,0.073,up,True,1.0
+diaphragm,Limb_Muscle,Mesenchymal,527,MHC2_axis,rejuv_HA_vs_IA,2,2,0.243,0.319,-0.076,down,True,0.3333333333333333
+diaphragm,Limb_Muscle,Mesenchymal,527,MHC2_axis,transfer_HY_vs_IY,2,2,0.267,0.155,0.112,up,True,0.6666666666666666
+diaphragm,Limb_Muscle,Endothelial,250,A_axis,rejuv_HA_vs_IA,2,2,0.384,0.436,-0.052,down,True,0.6666666666666666
+diaphragm,Limb_Muscle,Endothelial,250,A_axis,transfer_HY_vs_IY,2,2,0.39,0.257,0.133,up,True,1.0
+diaphragm,Limb_Muscle,Endothelial,250,MHC2_axis,rejuv_HA_vs_IA,2,2,0.389,0.596,-0.208,down,True,1.0
+diaphragm,Limb_Muscle,Endothelial,250,MHC2_axis,transfer_HY_vs_IY,2,2,0.549,0.269,0.28,up,True,0.6666666666666666
+diaphragm,Limb_Muscle,DC,233,A_axis,rejuv_HA_vs_IA,2,2,-0.205,-0.319,0.114,down,False,1.0
+diaphragm,Limb_Muscle,DC,233,A_axis,transfer_HY_vs_IY,2,2,-0.432,-0.229,-0.203,up,False,0.6666666666666666
+diaphragm,Limb_Muscle,DC,233,MHC2_axis,rejuv_HA_vs_IA,2,2,0.082,0.365,-0.283,down,True,0.3333333333333333
+diaphragm,Limb_Muscle,DC,233,MHC2_axis,transfer_HY_vs_IY,2,2,0.186,-0.083,0.269,up,True,1.0
+diaphragm,Limb_Muscle,B_cell,206,A_axis,rejuv_HA_vs_IA,2,2,0.161,0.63,-0.468,down,True,0.3333333333333333
+diaphragm,Limb_Muscle,B_cell,206,MHC2_axis,rejuv_HA_vs_IA,2,2,0.29,1.176,-0.887,down,True,0.3333333333333333
+fat BAT,Brown_Fat,B_cell,380,A_axis,rejuv_HA_vs_IA,2,2,0.356,0.111,0.245,down,False,0.3333333333333333
+fat BAT,Brown_Fat,B_cell,380,A_axis,transfer_HY_vs_IY,2,2,0.386,0.347,0.039,up,True,1.0
+fat BAT,Brown_Fat,B_cell,380,MHC2_axis,rejuv_HA_vs_IA,2,2,0.781,0.775,0.007,down,False,1.0
+fat BAT,Brown_Fat,B_cell,380,MHC2_axis,transfer_HY_vs_IY,2,2,0.876,0.805,0.071,up,True,0.3333333333333333
+fat BAT,Brown_Fat,Myeloid,343,A_axis,rejuv_HA_vs_IA,2,2,-0.839,-0.599,-0.24,down,True,0.3333333333333333
+fat BAT,Brown_Fat,Myeloid,343,A_axis,transfer_HY_vs_IY,2,2,-0.68,-0.7,0.02,up,True,1.0
+fat BAT,Brown_Fat,Myeloid,343,MHC2_axis,rejuv_HA_vs_IA,2,2,0.441,0.505,-0.065,down,True,0.6666666666666666
+fat BAT,Brown_Fat,Myeloid,343,MHC2_axis,transfer_HY_vs_IY,2,2,0.419,0.328,0.091,up,True,1.0
+fat BAT,Brown_Fat,Endothelial,286,A_axis,rejuv_HA_vs_IA,2,2,-0.06,0.391,-0.451,down,True,0.3333333333333333
+fat BAT,Brown_Fat,Endothelial,286,A_axis,transfer_HY_vs_IY,2,2,-0.407,-0.481,0.074,up,True,0.6666666666666666
+fat BAT,Brown_Fat,Endothelial,286,MHC2_axis,rejuv_HA_vs_IA,2,2,0.334,0.378,-0.044,down,True,1.0
+fat BAT,Brown_Fat,Endothelial,286,MHC2_axis,transfer_HY_vs_IY,2,2,0.35,0.267,0.084,up,True,0.6666666666666666
+fat GAT,Gonadal_Fat,Mesenchymal,688,A_axis,rejuv_HA_vs_IA,2,2,-0.29,-0.229,-0.061,down,True,0.6666666666666666
+fat GAT,Gonadal_Fat,Mesenchymal,688,A_axis,transfer_HY_vs_IY,2,2,-0.337,-0.276,-0.06,up,False,1.0
+fat GAT,Gonadal_Fat,Mesenchymal,688,MHC2_axis,rejuv_HA_vs_IA,2,2,0.123,0.06,0.064,down,False,0.3333333333333333
+fat GAT,Gonadal_Fat,Mesenchymal,688,MHC2_axis,transfer_HY_vs_IY,2,2,0.077,0.034,0.043,up,True,1.0
+fat GAT,Gonadal_Fat,Myeloid,336,A_axis,rejuv_HA_vs_IA,2,2,-0.552,-0.433,-0.118,down,True,0.6666666666666666
+fat GAT,Gonadal_Fat,Myeloid,336,A_axis,transfer_HY_vs_IY,2,2,-0.428,-0.642,0.214,up,True,0.3333333333333333
+fat GAT,Gonadal_Fat,Myeloid,336,MHC2_axis,rejuv_HA_vs_IA,2,2,0.347,0.219,0.128,down,False,0.3333333333333333
+fat GAT,Gonadal_Fat,Myeloid,336,MHC2_axis,transfer_HY_vs_IY,2,2,0.156,0.288,-0.132,up,False,1.0
+fat GAT,Gonadal_Fat,Endothelial,298,A_axis,rejuv_HA_vs_IA,2,2,0.571,0.912,-0.341,down,True,0.3333333333333333
+fat GAT,Gonadal_Fat,Endothelial,298,A_axis,transfer_HY_vs_IY,2,2,0.917,0.684,0.233,up,True,1.0
+fat GAT,Gonadal_Fat,Endothelial,298,MHC2_axis,rejuv_HA_vs_IA,2,2,0.463,0.496,-0.033,down,True,1.0
+fat GAT,Gonadal_Fat,Endothelial,298,MHC2_axis,transfer_HY_vs_IY,2,2,0.487,0.335,0.152,up,True,1.0
+fat GAT,Gonadal_Fat,B_cell,235,A_axis,rejuv_HA_vs_IA,2,2,0.277,0.975,-0.698,down,True,0.3333333333333333
+fat GAT,Gonadal_Fat,B_cell,235,MHC2_axis,rejuv_HA_vs_IA,2,2,0.531,0.47,0.061,down,False,0.6666666666666666
+fat SCAT,Subcutaneous_Fat,Mesenchymal,882,A_axis,rejuv_HA_vs_IA,2,2,-0.348,-0.442,0.094,down,False,0.6666666666666666
+fat SCAT,Subcutaneous_Fat,Mesenchymal,882,A_axis,transfer_HY_vs_IY,2,2,-0.372,-0.463,0.091,up,True,0.3333333333333333
+fat SCAT,Subcutaneous_Fat,Mesenchymal,882,MHC2_axis,rejuv_HA_vs_IA,2,2,-0.0,0.165,-0.165,down,True,0.3333333333333333
+fat SCAT,Subcutaneous_Fat,Mesenchymal,882,MHC2_axis,transfer_HY_vs_IY,2,2,-0.061,0.068,-0.129,up,False,0.6666666666666666
+fat SCAT,Subcutaneous_Fat,Endothelial,492,A_axis,rejuv_HA_vs_IA,2,2,0.287,0.36,-0.073,down,True,0.3333333333333333
+fat SCAT,Subcutaneous_Fat,Endothelial,492,A_axis,transfer_HY_vs_IY,2,2,0.294,0.292,0.002,up,True,1.0
+fat SCAT,Subcutaneous_Fat,Endothelial,492,MHC2_axis,rejuv_HA_vs_IA,2,2,0.369,0.263,0.105,down,False,0.3333333333333333
+fat SCAT,Subcutaneous_Fat,Endothelial,492,MHC2_axis,transfer_HY_vs_IY,2,2,0.243,0.234,0.009,up,True,1.0
+fat SCAT,Subcutaneous_Fat,Myeloid,439,A_axis,rejuv_HA_vs_IA,2,2,-0.132,-0.105,-0.027,down,True,0.6666666666666666
+fat SCAT,Subcutaneous_Fat,Myeloid,439,A_axis,transfer_HY_vs_IY,2,2,-0.137,0.04,-0.178,up,False,1.0
+fat SCAT,Subcutaneous_Fat,Myeloid,439,MHC2_axis,rejuv_HA_vs_IA,2,2,0.242,0.153,0.089,down,False,0.6666666666666666
+fat SCAT,Subcutaneous_Fat,Myeloid,439,MHC2_axis,transfer_HY_vs_IY,2,2,0.179,0.297,-0.118,up,False,0.6666666666666666
+heart,Heart,Mesenchymal,3199,A_axis,rejuv_HA_vs_IA,3,2,-0.011,-0.149,0.138,down,False,0.4
+heart,Heart,Mesenchymal,3199,A_axis,transfer_HY_vs_IY,3,2,-0.086,-0.239,0.153,up,True,0.8
+heart,Heart,Mesenchymal,3199,MHC2_axis,rejuv_HA_vs_IA,3,2,0.359,0.341,0.018,down,False,0.8
+heart,Heart,Mesenchymal,3199,MHC2_axis,transfer_HY_vs_IY,3,2,0.166,0.219,-0.054,up,False,0.8
+heart,Heart,Endothelial,3121,A_axis,rejuv_HA_vs_IA,3,2,0.219,0.275,-0.056,down,True,0.8
+heart,Heart,Endothelial,3121,A_axis,transfer_HY_vs_IY,3,2,0.195,0.075,0.12,up,True,0.4
+heart,Heart,Endothelial,3121,MHC2_axis,rejuv_HA_vs_IA,3,2,0.648,0.695,-0.048,down,True,0.4
+heart,Heart,Endothelial,3121,MHC2_axis,transfer_HY_vs_IY,3,2,0.696,0.545,0.151,up,True,0.4
+heart,Heart,Myeloid,967,A_axis,rejuv_HA_vs_IA,2,2,0.165,0.029,0.136,down,False,0.6666666666666666
+heart,Heart,Myeloid,967,A_axis,transfer_HY_vs_IY,3,2,0.171,0.254,-0.082,up,False,0.8
+heart,Heart,Myeloid,967,MHC2_axis,rejuv_HA_vs_IA,2,2,0.511,0.529,-0.018,down,True,1.0
+heart,Heart,Myeloid,967,MHC2_axis,transfer_HY_vs_IY,3,2,0.778,0.535,0.244,up,True,0.2
+heart,Heart,DC,277,A_axis,transfer_HY_vs_IY,3,2,-0.037,0.185,-0.222,up,False,0.8
+heart,Heart,DC,277,MHC2_axis,transfer_HY_vs_IY,3,2,0.346,-0.016,0.362,up,True,0.2
+heart,Heart,T_cell,228,A_axis,transfer_HY_vs_IY,2,2,0.475,0.242,0.233,up,True,0.6666666666666666
+heart,Heart,T_cell,228,MHC2_axis,transfer_HY_vs_IY,2,2,0.788,0.233,0.555,up,True,0.3333333333333333
+heart,Heart,Epithelial,217,A_axis,rejuv_HA_vs_IA,2,2,0.106,0.298,-0.192,down,True,0.3333333333333333
+heart,Heart,Epithelial,217,A_axis,transfer_HY_vs_IY,2,2,0.097,0.186,-0.089,up,False,0.6666666666666666
+heart,Heart,Epithelial,217,MHC2_axis,rejuv_HA_vs_IA,2,2,-0.051,0.011,-0.062,down,True,1.0
+heart,Heart,Epithelial,217,MHC2_axis,transfer_HY_vs_IY,2,2,0.049,-0.136,0.185,up,True,1.0
+kidney,Kidney,Epithelial,631,A_axis,rejuv_HA_vs_IA,2,2,-0.458,-0.393,-0.065,down,True,1.0
+kidney,Kidney,Epithelial,631,A_axis,transfer_HY_vs_IY,2,2,-0.161,-0.122,-0.038,up,False,1.0
+kidney,Kidney,Epithelial,631,MHC2_axis,rejuv_HA_vs_IA,2,2,-0.156,-0.308,0.152,down,False,0.3333333333333333
+kidney,Kidney,Epithelial,631,MHC2_axis,transfer_HY_vs_IY,2,2,-0.182,-0.185,0.003,up,True,1.0
+kidney,Kidney,Endothelial,313,A_axis,rejuv_HA_vs_IA,2,2,0.765,1.194,-0.429,down,True,0.3333333333333333
+kidney,Kidney,Endothelial,313,A_axis,transfer_HY_vs_IY,2,2,1.113,1.11,0.003,up,True,1.0
+kidney,Kidney,Endothelial,313,MHC2_axis,rejuv_HA_vs_IA,2,2,1.111,1.108,0.003,down,False,1.0
+kidney,Kidney,Endothelial,313,MHC2_axis,transfer_HY_vs_IY,2,2,1.214,1.235,-0.021,up,False,1.0
+kidney,Kidney,Myeloid,150,A_axis,transfer_HY_vs_IY,2,2,1.162,1.028,0.134,up,True,0.6666666666666666
+kidney,Kidney,Myeloid,150,MHC2_axis,transfer_HY_vs_IY,2,2,1.203,0.852,0.351,up,True,0.3333333333333333
+limb muscle,Limb_Muscle,Mesenchymal,520,A_axis,rejuv_HA_vs_IA,2,2,-0.181,-0.069,-0.112,down,True,0.6666666666666666
+limb muscle,Limb_Muscle,Mesenchymal,520,A_axis,transfer_HY_vs_IY,2,2,-0.273,-0.321,0.048,up,True,1.0
+limb muscle,Limb_Muscle,Mesenchymal,520,MHC2_axis,rejuv_HA_vs_IA,2,2,0.108,0.225,-0.117,down,True,0.3333333333333333
+limb muscle,Limb_Muscle,Mesenchymal,520,MHC2_axis,transfer_HY_vs_IY,2,2,0.174,0.264,-0.09,up,False,0.6666666666666666
+limb muscle,Limb_Muscle,Endothelial,248,A_axis,rejuv_HA_vs_IA,2,2,0.392,0.935,-0.544,down,True,0.3333333333333333
+limb muscle,Limb_Muscle,Endothelial,248,A_axis,transfer_HY_vs_IY,2,2,0.566,0.395,0.172,up,True,1.0
+limb muscle,Limb_Muscle,Endothelial,248,MHC2_axis,rejuv_HA_vs_IA,2,2,0.35,0.716,-0.367,down,True,0.3333333333333333
+limb muscle,Limb_Muscle,Endothelial,248,MHC2_axis,transfer_HY_vs_IY,2,2,0.66,0.549,0.111,up,True,0.6666666666666666
+limb muscle,Limb_Muscle,B_cell,168,A_axis,rejuv_HA_vs_IA,2,2,0.207,0.085,0.122,down,False,1.0
+limb muscle,Limb_Muscle,B_cell,168,MHC2_axis,rejuv_HA_vs_IA,2,2,0.164,-0.259,0.424,down,False,0.3333333333333333
+limb muscle,Limb_Muscle,DC,152,A_axis,rejuv_HA_vs_IA,2,2,0.038,0.101,-0.063,down,True,1.0
+limb muscle,Limb_Muscle,DC,152,A_axis,transfer_HY_vs_IY,2,2,-0.238,-0.181,-0.057,up,False,1.0
+limb muscle,Limb_Muscle,DC,152,MHC2_axis,rejuv_HA_vs_IA,2,2,0.078,0.314,-0.236,down,True,0.6666666666666666
+limb muscle,Limb_Muscle,DC,152,MHC2_axis,transfer_HY_vs_IY,2,2,0.243,0.148,0.096,up,True,0.3333333333333333
+liver,Liver,Hepatocyte,1176,MHC2_axis,rejuv_HA_vs_IA,2,2,0.034,-0.522,0.556,down,False,0.3333333333333333
+liver,Liver,Hepatocyte,1176,MHC2_axis,transfer_HY_vs_IY,2,3,-0.005,-0.279,0.274,up,True,0.2
+liver,Liver,Epithelial,263,MHC2_axis,rejuv_HA_vs_IA,2,2,0.056,-0.612,0.668,down,False,0.3333333333333333
+liver,Liver,Epithelial,263,MHC2_axis,transfer_HY_vs_IY,2,3,-0.115,-0.178,0.063,up,True,0.8
+liver,Liver,Myeloid,245,MHC2_axis,rejuv_HA_vs_IA,2,2,0.218,-0.292,0.51,down,False,0.3333333333333333
+liver,Liver,Myeloid,245,MHC2_axis,transfer_HY_vs_IY,2,2,0.21,-0.04,0.251,up,True,0.3333333333333333
+liver,Liver,Mesenchymal,167,MHC2_axis,rejuv_HA_vs_IA,2,2,0.112,-0.384,0.496,down,False,0.3333333333333333
+lung,Lung,Endothelial,1583,MHC2_axis,rejuv_HA_vs_IA,2,4,0.662,1.027,-0.365,down,True,0.5333333333333333
+lung,Lung,Endothelial,1583,MHC2_axis,transfer_HY_vs_IY,3,3,0.741,0.751,-0.01,up,False,1.0
+lung,Lung,Mesenchymal,1111,MHC2_axis,rejuv_HA_vs_IA,3,4,-0.04,0.27,-0.31,down,True,0.4
+lung,Lung,Mesenchymal,1111,MHC2_axis,transfer_HY_vs_IY,3,2,-0.056,0.019,-0.075,up,False,0.8
+lung,Lung,Myeloid,575,MHC2_axis,rejuv_HA_vs_IA,3,4,0.112,0.425,-0.313,down,True,0.05714285714285714
+lung,Lung,Myeloid,575,MHC2_axis,transfer_HY_vs_IY,3,2,0.256,0.391,-0.134,up,False,0.2
+lung,Lung,B_cell,252,MHC2_axis,rejuv_HA_vs_IA,2,2,0.103,0.711,-0.607,down,True,0.3333333333333333
+lung,Lung,B_cell,252,MHC2_axis,transfer_HY_vs_IY,3,3,0.233,0.471,-0.239,up,False,0.7
+lung,Lung,Epithelial,218,MHC2_axis,rejuv_HA_vs_IA,3,2,-0.069,0.186,-0.255,down,True,0.8
+marrow,Marrow,B_cell,2918,MHC2_axis,rejuv_HA_vs_IA,2,2,0.342,0.26,0.083,down,False,0.6666666666666666
+marrow,Marrow,B_cell,2918,MHC2_axis,transfer_HY_vs_IY,2,2,0.383,0.321,0.062,up,True,0.6666666666666666
+marrow,Marrow,Myeloid,2883,MHC2_axis,rejuv_HA_vs_IA,3,2,-0.222,-0.363,0.141,down,False,0.4
+marrow,Marrow,Myeloid,2883,MHC2_axis,transfer_HY_vs_IY,3,3,-0.261,-0.185,-0.076,up,False,0.7
+marrow,Marrow,NK_cell,1426,MHC2_axis,rejuv_HA_vs_IA,3,2,0.394,0.259,0.135,down,False,0.8
+marrow,Marrow,NK_cell,1426,MHC2_axis,transfer_HY_vs_IY,3,4,0.297,0.434,-0.138,up,False,0.6285714285714286
+marrow,Marrow,Epithelial,692,MHC2_axis,rejuv_HA_vs_IA,2,2,-0.036,0.282,-0.318,down,True,0.3333333333333333
+marrow,Marrow,Epithelial,692,MHC2_axis,transfer_HY_vs_IY,2,4,0.125,0.315,-0.191,up,False,0.5333333333333333
+marrow,Marrow,Endothelial,531,MHC2_axis,rejuv_HA_vs_IA,2,2,0.439,0.258,0.18,down,False,0.3333333333333333
+marrow,Marrow,Endothelial,531,MHC2_axis,transfer_HY_vs_IY,2,4,0.481,0.328,0.153,up,True,1.0
+marrow,Marrow,DC,488,MHC2_axis,rejuv_HA_vs_IA,2,2,0.242,0.106,0.136,down,False,0.3333333333333333
+marrow,Marrow,DC,488,MHC2_axis,transfer_HY_vs_IY,2,4,0.315,0.334,-0.019,up,False,1.0
+marrow,Marrow,T_cell,354,MHC2_axis,rejuv_HA_vs_IA,2,2,0.618,0.071,0.547,down,False,0.3333333333333333
+marrow,Marrow,Mesenchymal,348,MHC2_axis,rejuv_HA_vs_IA,2,2,-0.101,-0.38,0.279,down,False,0.6666666666666666
+marrow,Marrow,Mesenchymal,348,MHC2_axis,transfer_HY_vs_IY,2,4,0.012,0.107,-0.096,up,False,1.0
+pancreas,Pancreas,Epithelial,2007,A_axis,rejuv_HA_vs_IA,2,2,-0.699,0.03,-0.729,down,True,0.3333333333333333
+pancreas,Pancreas,Epithelial,2007,A_axis,transfer_HY_vs_IY,2,2,-0.645,-0.454,-0.191,up,False,0.3333333333333333
+pancreas,Pancreas,Epithelial,2007,MHC2_axis,rejuv_HA_vs_IA,2,2,0.314,0.262,0.053,down,False,1.0
+pancreas,Pancreas,Epithelial,2007,MHC2_axis,transfer_HY_vs_IY,2,2,0.391,0.322,0.069,up,True,0.6666666666666666
+pancreas,Pancreas,B_cell,362,A_axis,rejuv_HA_vs_IA,2,2,-0.762,-0.042,-0.721,down,True,0.3333333333333333
+pancreas,Pancreas,B_cell,362,A_axis,transfer_HY_vs_IY,2,2,-0.853,-0.487,-0.366,up,False,0.3333333333333333
+pancreas,Pancreas,B_cell,362,MHC2_axis,rejuv_HA_vs_IA,2,2,0.325,0.42,-0.095,down,True,0.6666666666666666
+pancreas,Pancreas,B_cell,362,MHC2_axis,transfer_HY_vs_IY,2,2,0.342,0.235,0.107,up,True,0.3333333333333333
+pancreas,Pancreas,Endothelial,251,A_axis,rejuv_HA_vs_IA,2,2,1.197,0.494,0.703,down,False,0.6666666666666666
+pancreas,Pancreas,Endothelial,251,A_axis,transfer_HY_vs_IY,2,2,-0.179,0.793,-0.972,up,False,0.6666666666666666
+pancreas,Pancreas,Endothelial,251,MHC2_axis,rejuv_HA_vs_IA,2,2,0.696,0.31,0.385,down,False,0.3333333333333333
+pancreas,Pancreas,Endothelial,251,MHC2_axis,transfer_HY_vs_IY,2,2,0.494,0.57,-0.077,up,False,1.0
+pancreas,Pancreas,Mesenchymal,205,A_axis,transfer_HY_vs_IY,2,2,0.174,0.043,0.131,up,True,0.6666666666666666
+pancreas,Pancreas,Mesenchymal,205,MHC2_axis,transfer_HY_vs_IY,2,2,-0.17,0.161,-0.331,up,False,0.6666666666666666
+pancreas,Pancreas,Myeloid,201,A_axis,transfer_HY_vs_IY,2,2,0.71,0.58,0.13,up,True,1.0
+pancreas,Pancreas,Myeloid,201,MHC2_axis,transfer_HY_vs_IY,2,2,0.186,0.259,-0.072,up,False,1.0
+skin,Skin,Epithelial,448,A_axis,rejuv_HA_vs_IA,2,2,0.006,0.044,-0.038,down,True,0.6666666666666666
+skin,Skin,Epithelial,448,MHC2_axis,rejuv_HA_vs_IA,2,2,0.37,0.018,0.352,down,False,0.3333333333333333
+spleen,Spleen,B_cell,1479,A_axis,rejuv_HA_vs_IA,2,2,0.204,0.099,0.105,down,False,0.3333333333333333
+spleen,Spleen,B_cell,1479,A_axis,transfer_HY_vs_IY,2,2,0.146,0.176,-0.03,up,False,0.6666666666666666
+spleen,Spleen,B_cell,1479,MHC2_axis,rejuv_HA_vs_IA,2,2,0.143,0.111,0.032,down,False,1.0
+spleen,Spleen,B_cell,1479,MHC2_axis,transfer_HY_vs_IY,2,2,0.12,0.094,0.026,up,True,1.0
+spleen,Spleen,T_cell,928,A_axis,rejuv_HA_vs_IA,2,2,0.061,-0.008,0.068,down,False,0.6666666666666666
+spleen,Spleen,T_cell,928,A_axis,transfer_HY_vs_IY,2,2,-0.239,-0.216,-0.023,up,False,1.0
+spleen,Spleen,T_cell,928,MHC2_axis,rejuv_HA_vs_IA,2,2,0.49,0.507,-0.017,down,True,1.0
+spleen,Spleen,T_cell,928,MHC2_axis,transfer_HY_vs_IY,2,2,0.473,0.041,0.432,up,True,1.0
+spleen,Spleen,NK_cell,327,A_axis,rejuv_HA_vs_IA,2,2,-0.199,-0.282,0.083,down,False,0.6666666666666666
+spleen,Spleen,NK_cell,327,A_axis,transfer_HY_vs_IY,2,2,-0.136,-0.278,0.142,up,True,0.3333333333333333
+spleen,Spleen,NK_cell,327,MHC2_axis,rejuv_HA_vs_IA,2,2,0.49,0.567,-0.077,down,True,0.3333333333333333
+spleen,Spleen,NK_cell,327,MHC2_axis,transfer_HY_vs_IY,2,2,0.371,0.517,-0.146,up,False,1.0

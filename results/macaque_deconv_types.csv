@@ -1,0 +1,897 @@
+tissue,column,p_mean,rho_age_type
+Abdominal_aorta,Liver|Kupffer cell,0.03675458016748254,-0.3645636860563527
+Abdominal_aorta,Liver|NK cell,0.03394612621491015,0.35703137849320493
+Abdominal_aorta,Liver|endothelial cell of hepatic sinusoid,0.03487610839100708,-0.33142153277850245
+Abdominal_aorta,Liver|hepatocyte,0.03639945378305643,0.10545230588406898
+Abdominal_aorta,Lung|alveolar macrophage,0.030204892994398363,0.29375999496276356
+Abdominal_aorta,Lung|bronchial smooth muscle cell,0.03507978826818961,-0.17474953546502858
+Abdominal_aorta,Lung|classical monocyte,0.03600065939931479,-0.08737476773251429
+Abdominal_aorta,Lung|non-classical monocyte,0.035720480925370016,-0.010545230588406897
+Abdominal_aorta,Muscle|B cell,0.0343903832785207,0.4639901458899034
+Abdominal_aorta,Muscle|T cell,0.02892512567943191,0.3904607408874377
+Abdominal_aorta,Muscle|endothelial cell,0.031043191663895894,-0.09422315175855159
+Abdominal_aorta,Muscle|macrophage,0.03445733218727515,0.4409643502300214
+Abdominal_aorta,Muscle|mesenchymal stem cell,0.03465554591775648,-0.5182227603445675
+Abdominal_aorta,Muscle|skeletal muscle satellite cell,0.036351664912347065,-0.12051692101036453
+Abdominal_aorta,Muscle|smooth muscle cell,0.03638155470088444,-0.4097575314352394
+Abdominal_aorta,Kidney|epithelial cell of proximal tubule,0.03842866138714349,-0.3992123008468325
+Abdominal_aorta,Kidney|fenestrated cell,0.029664939416383006,0.3479926094174276
+Abdominal_aorta,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03597384513660194,-0.1913206121039537
+Abdominal_aorta,Kidney|kidney proximal convoluted tubule epithelial cell,0.035253664041397355,-0.6643495270696345
+Abdominal_aorta,Heart|coronary vascular endothelial cell,0.038058472485072756,-0.43687383866257146
+Abdominal_aorta,Heart|fibroblast,0.03882114565619159,-0.04067446084099803
+Abdominal_aorta,Brain_Myeloid|microglial cell,0.03564585435624182,0.4398867616878305
+Abdominal_aorta,Brain_NonMyeloid|astrocyte,0.03806106097371172,-0.1642043048766217
+Abdominal_aorta,Brain_NonMyeloid|brain pericyte,0.041550918986141896,-0.5121969142940493
+Abdominal_aorta,Brain_NonMyeloid|endothelial cell,0.03481051209189409,0.4444061462257193
+Abdominal_aorta,Brain_NonMyeloid|neuron,0.039001546713991614,0.07381661411884828
+Abdominal_aorta,Brain_NonMyeloid|oligodendrocyte,0.04158002257306412,0.22144984235654486
+Abdominal_aorta,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03796246769832394,-0.25911138017228375
+Adipose,Liver|Kupffer cell,0.03473068680049642,-0.44262935501471873
+Adipose,Liver|NK cell,0.037289530893684385,0.1691347941926161
+Adipose,Liver|endothelial cell of hepatic sinusoid,0.03762835488355633,0.27349456082210266
+Adipose,Liver|hepatocyte,0.0364858932460105,0.3130792998884596
+Adipose,Lung|alveolar macrophage,0.03664421975690555,0.02519028849677261
+Adipose,Lung|bronchial smooth muscle cell,0.03648234802785739,-0.03598612642396088
+Adipose,Lung|classical monocyte,0.03677455632307828,0.3850515527363814
+Adipose,Lung|non-classical monocyte,0.035368417499238865,-0.10435976662948654
+Adipose,Muscle|B cell,0.03301589313280745,0.01799306321198044
+Adipose,Muscle|T cell,0.042527520180114374,0.5785897353663864
+Adipose,Muscle|endothelial cell,0.03756343086662311,0.03958473906635696
+Adipose,Muscle|macrophage,0.035709360174876574,0.24333213169614382
+Adipose,Muscle|mesenchymal stem cell,0.03376691881360371,-0.13674728041105133
+Adipose,Muscle|skeletal muscle satellite cell,0.039598571971617466,0.18352924476220045
+Adipose,Muscle|smooth muscle cell,0.03993983029812006,0.007197225284792175
+Adipose,Kidney|epithelial cell of proximal tubule,0.03787104430677442,0.0287889011391687
+Adipose,Kidney|fenestrated cell,0.0351220945799316,-0.0575778022783374
+Adipose,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03314641430371243,-0.47141825615388744
+Adipose,Kidney|kidney proximal convoluted tubule epithelial cell,0.03652102448603867,0.18712785740459653
+Adipose,Heart|coronary vascular endothelial cell,0.03169792742830885,-0.20871953325897308
+Adipose,Heart|fibroblast,0.034094820439317164,-0.3634598768820048
+Adipose,Brain_Myeloid|microglial cell,0.03279568485389179,0.10795837927188263
+Adipose,Brain_NonMyeloid|astrocyte,0.03383602775324552,-0.3958473906635696
+Adipose,Brain_NonMyeloid|brain pericyte,0.03282632327835914,-0.24110704704053787
+Adipose,Brain_NonMyeloid|endothelial cell,0.03504739280563356,0.04678196435114913
+Adipose,Brain_NonMyeloid|neuron,0.036158962195822104,-0.25550149761012225
+Adipose,Brain_NonMyeloid|oligodendrocyte,0.03457554598589688,-0.27349456082210266
+Adipose,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03278120471447743,-0.7593072675455745
+Adrenal_gland,Liver|Kupffer cell,0.03592883561852113,0.4794526599853976
+Adrenal_gland,Liver|NK cell,0.0333328610499299,0.29909429259277154
+Adrenal_gland,Liver|endothelial cell of hepatic sinusoid,0.03676784599687716,0.08717321090643594
+Adrenal_gland,Liver|hepatocyte,0.03474469661253087,-0.5095123878841686
+Adrenal_gland,Lung|alveolar macrophage,0.03428299230583208,0.08867619730137448
+Adrenal_gland,Lung|bronchial smooth muscle cell,0.037081718310674874,-0.06462841498235768
+Adrenal_gland,Lung|classical monocyte,0.03490537445436425,-0.29308234701301733
+Adrenal_gland,Lung|non-classical monocyte,0.040698547998231985,-0.3712376395498219
+Adrenal_gland,Muscle|B cell,0.031295924891997284,0.09468814288112869
+Adrenal_gland,Muscle|T cell,0.027015742792949674,0.687370387842455
+Adrenal_gland,Muscle|endothelial cell,0.038042109658251604,-0.10671203404063709
+Adrenal_gland,Muscle|macrophage,0.036261523076299734,0.19854024331554498
+Adrenal_gland,Muscle|mesenchymal stem cell,0.038830165993543386,0.09318515648619013
+Adrenal_gland,Muscle|skeletal muscle satellite cell,0.035454261695343506,-0.43887202732205677
+Adrenal_gland,Muscle|smooth muscle cell,0.033314840623888786,-0.06613140137729621
+Adrenal_gland,Kidney|epithelial cell of proximal tubule,0.03798921990404061,-0.04508959184815652
+Adrenal_gland,Kidney|fenestrated cell,0.028276022267231752,0.29308234701301733
+Adrenal_gland,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03824548991657294,-0.09769411567100578
+Adrenal_gland,Kidney|kidney proximal convoluted tubule epithelial cell,0.034443695211597854,-0.428351122557487
+Adrenal_gland,Heart|coronary vascular endothelial cell,0.033568545147327544,-0.33065700688648114
+Adrenal_gland,Heart|fibroblast,0.03770202539100731,-0.16833447623311767
+Adrenal_gland,Brain_Myeloid|microglial cell,0.03713003756033585,-0.23747185040029098
+Adrenal_gland,Brain_NonMyeloid|astrocyte,0.03877000796970542,-0.11122099322545274
+Adrenal_gland,Brain_NonMyeloid|brain pericyte,0.03672576299663995,-0.1397777347292852
+Adrenal_gland,Brain_NonMyeloid|endothelial cell,0.03244131028928695,-0.22093900005596695
+Adrenal_gland,Brain_NonMyeloid|neuron,0.04018127034705838,-0.1668314898381791
+Adrenal_gland,Brain_NonMyeloid|oligodendrocyte,0.03827712817362389,-0.341177911651051
+Adrenal_gland,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03829204374633535,0.32464506130672693
+Aortic_arch,Liver|Kupffer cell,0.03697237732211371,0.5273027632762701
+Aortic_arch,Liver|NK cell,0.0325316312291455,0.36562107976298863
+Aortic_arch,Liver|endothelial cell of hepatic sinusoid,0.03970645127299722,-0.15065793236464858
+Aortic_arch,Liver|hepatocyte,0.03452171328096528,-0.06430521503369147
+Aortic_arch,Lung|alveolar macrophage,0.033733224599234155,0.5181163039857427
+Aortic_arch,Lung|bronchial smooth muscle cell,0.03880470833974539,0.09737646847958994
+Aortic_arch,Lung|classical monocyte,0.033131023842925614,-0.4464619215196294
+Aortic_arch,Lung|non-classical monocyte,0.03240967853729303,-0.39501774949267615
+Aortic_arch,Muscle|B cell,0.03327492001779062,0.3729702471954105
+Aortic_arch,Muscle|T cell,0.03517142142746745,0.388015178984255
+Aortic_arch,Muscle|endothelial cell,0.033987142079582075,0.25354627641855493
+Aortic_arch,Muscle|macrophage,0.030125208157154894,0.35859222702336363
+Aortic_arch,Muscle|mesenchymal stem cell,0.03531807930067728,0.038583129020214886
+Aortic_arch,Muscle|skeletal muscle satellite cell,0.040447522545536053,-0.14882064050654312
+Aortic_arch,Muscle|smooth muscle cell,0.03852989488615161,-0.22598689854697285
+Aortic_arch,Kidney|epithelial cell of proximal tubule,0.038285518556603296,-0.3196887833103519
+Aortic_arch,Kidney|fenestrated cell,0.03344702809578693,0.4776958831074223
+Aortic_arch,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03281664961147685,-0.2682446112833987
+Aortic_arch,Kidney|kidney proximal convoluted tubule epithelial cell,0.03656325878432767,-0.2921294054387698
+Aortic_arch,Heart|coronary vascular endothelial cell,0.037724481661716144,-0.3178514914522464
+Aortic_arch,Heart|fibroblast,0.03531315516234517,-0.11758667891875013
+Aortic_arch,Brain_Myeloid|microglial cell,0.03651046076929513,-0.06430521503369147
+Aortic_arch,Brain_NonMyeloid|astrocyte,0.035985268553138626,-0.2921294054387698
+Aortic_arch,Brain_NonMyeloid|brain pericyte,0.04142217372763506,-0.5879333945937505
+Aortic_arch,Brain_NonMyeloid|endothelial cell,0.03559078258921925,-0.14698334864843762
+Aortic_arch,Brain_NonMyeloid|neuron,0.03351692115341452,0.3178514914522464
+Aortic_arch,Brain_NonMyeloid|oligodendrocyte,0.036802741646810605,-0.4262517110804691
+Aortic_arch,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03735656284945082,-0.218637731114551
+Arteria_carotis,Liver|Kupffer cell,0.03758046606187657,-0.13444327204612527
+Arteria_carotis,Liver|NK cell,0.03194756892878635,-0.023618412656751735
+Arteria_carotis,Liver|endothelial cell of hepatic sinusoid,0.04106050356405056,-0.09447365062700694
+Arteria_carotis,Liver|hepatocyte,0.03433590947107346,-0.09810725257419951
+Arteria_carotis,Lung|alveolar macrophage,0.03443227501819934,-0.07448883991744779
+Arteria_carotis,Lung|bronchial smooth muscle cell,0.03642295382424857,-0.2507185343562876
+Arteria_carotis,Lung|classical monocyte,0.0336779327878874,-0.4323986317159164
+Arteria_carotis,Lung|non-classical monocyte,0.035294147427922175,0.44329943755749407
+Arteria_carotis,Muscle|B cell,0.032772315389249525,0.277970548960232
+Arteria_carotis,Muscle|T cell,0.031034763969884565,0.4982485303024401
+Arteria_carotis,Muscle|endothelial cell,0.03180172945240648,-0.39242901029679805
+Arteria_carotis,Muscle|macrophage,0.03252717436461483,0.3361081801153131
+Arteria_carotis,Muscle|mesenchymal stem cell,0.037312358536819724,0.18713050028041758
+Arteria_carotis,Muscle|skeletal muscle satellite cell,0.034098811828834154,0.17259609249164728
+Arteria_carotis,Muscle|smooth muscle cell,0.03801864118473278,0.3143065684321577
+Arteria_carotis,Kidney|epithelial cell of proximal tubule,0.037054626844095176,0.3161233694057539
+Arteria_carotis,Kidney|fenestrated cell,0.036234694149495796,-0.13626007301972154
+Arteria_carotis,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.034772486134745845,-0.3579097917984686
+Arteria_carotis,Kidney|kidney proximal convoluted tubule epithelial cell,0.03366515363157728,-0.05450402920788862
+Arteria_carotis,Heart|coronary vascular endothelial cell,0.03203142259494419,-0.37426100056083517
+Arteria_carotis,Heart|fibroblast,0.03965791132009978,-0.252535335329884
+Arteria_carotis,Brain_Myeloid|microglial cell,0.03435362719103388,0.32339057330013915
+Arteria_carotis,Brain_NonMyeloid|astrocyte,0.0378169363877071,-0.4233146268479349
+Arteria_carotis,Brain_NonMyeloid|brain pericyte,0.04251704516643328,0.252535335329884
+Arteria_carotis,Brain_NonMyeloid|endothelial cell,0.03886176409122461,0.0708552379702552
+Arteria_carotis,Brain_NonMyeloid|neuron,0.03476512061411509,-0.21983291780515077
+Arteria_carotis,Brain_NonMyeloid|oligodendrocyte,0.0365274852391401,-0.36154339374566113
+Arteria_carotis,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03942417482480132,-0.036336019471925746
+Arteria_cruralis,Liver|Kupffer cell,0.033903503193295846,0.27481563002280907
+Arteria_cruralis,Liver|NK cell,0.03362305549073841,-0.010992625200912364
+Arteria_cruralis,Liver|endothelial cell of hepatic sinusoid,0.03780218168525303,-0.30779350562554614
+Arteria_cruralis,Liver|hepatocyte,0.037674686487088334,0.28580825522372144
+Arteria_cruralis,Lung|alveolar macrophage,0.03137092090353056,0.17221779481429367
+Arteria_cruralis,Lung|bronchial smooth muscle cell,0.032682533852403085,0.120918877210036
+Arteria_cruralis,Lung|classical monocyte,0.040737519551678286,-0.17954621161490195
+Arteria_cruralis,Lung|non-classical monocyte,0.03574743447061756,-0.2784798384231132
+Arteria_cruralis,Muscle|B cell,0.036515049443007354,-0.1392399192115566
+Arteria_cruralis,Muscle|T cell,0.030362046646566544,0.014656833601216486
+Arteria_cruralis,Muscle|endothelial cell,0.03200368675442357,0.05862733440486594
+Arteria_cruralis,Muscle|macrophage,0.03694308777186317,-0.11002453209313459
+Arteria_cruralis,Muscle|mesenchymal stem cell,0.03288496856450006,0.1575609612130772
+Arteria_cruralis,Muscle|skeletal muscle satellite cell,0.033645057540869765,-0.07694837640638653
+Arteria_cruralis,Muscle|smooth muscle cell,0.03446771482153435,-0.021985250401824728
+Arteria_cruralis,Kidney|epithelial cell of proximal tubule,0.036273296933502314,0.018321042001520602
+Arteria_cruralis,Kidney|fenestrated cell,0.03342171573825195,-0.1575609612130772
+Arteria_cruralis,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03159190221267652,0.20153146201672664
+Arteria_cruralis,Kidney|kidney proximal convoluted tubule epithelial cell,0.03756288255974032,-0.12824729401064425
+Arteria_cruralis,Heart|coronary vascular endothelial cell,0.036535497989236644,0.02564945880212885
+Arteria_cruralis,Heart|fibroblast,0.03558460792030691,0.1025978352085154
+Arteria_cruralis,Brain_Myeloid|microglial cell,0.03620825892670961,-0.23450933761946377
+Arteria_cruralis,Brain_NonMyeloid|astrocyte,0.039173763415335836,-0.1062620436088195
+Arteria_cruralis,Brain_NonMyeloid|brain pericyte,0.0373498018587373,0.22351671241855137
+Arteria_cruralis,Brain_NonMyeloid|endothelial cell,0.043800766649406214,0.2564945880212885
+Arteria_cruralis,Brain_NonMyeloid|neuron,0.034611970978528965,0.5862733440486593
+Arteria_cruralis,Brain_NonMyeloid|oligodendrocyte,0.041146957177920454,-0.3187861308264585
+Arteria_cruralis,Brain_NonMyeloid|oligodendrocyte precursor cell,0.036375130462277014,-0.18321042001520604
+Cecum,Liver|Kupffer cell,0.03755731594186572,-0.2247758627059919
+Cecum,Liver|NK cell,0.03854370317979086,0.44674202712815897
+Cecum,Liver|endothelial cell of hepatic sinusoid,0.038213674403198,-0.42707413914138465
+Cecum,Liver|hepatocyte,0.034192819751500514,0.04776487082502328
+Cecum,Lung|alveolar macrophage,0.035560803797867316,-0.21072737128686744
+Cecum,Lung|bronchial smooth muscle cell,0.03732353645420369,-0.5226038807914312
+Cecum,Lung|classical monocyte,0.03337844359352543,-0.008429094851474698
+Cecum,Lung|non-classical monocyte,0.035997659907453655,-0.19667887986774293
+Cecum,Muscle|B cell,0.04473907081025582,0.14329461247506986
+Cecum,Muscle|T cell,0.03545733324722893,0.3708801734648867
+Cecum,Muscle|endothelial cell,0.036867913733657005,-0.20510797471921763
+Cecum,Muscle|macrophage,0.028964211270282918,0.7343406555183414
+Cecum,Muscle|mesenchymal stem cell,0.03993192602054284,0.056193965676497974
+Cecum,Muscle|skeletal muscle satellite cell,0.03670994910508342,-0.7895252177547967
+Cecum,Muscle|smooth muscle cell,0.04074669465874311,-0.3231153026398634
+Cecum,Kidney|epithelial cell of proximal tubule,0.037831544720429565,0.20510797471921763
+Cecum,Kidney|fenestrated cell,0.03518860489185542,-0.3793092683163614
+Cecum,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03861964870065955,-0.1573431038941943
+Cecum,Kidney|kidney proximal convoluted tubule epithelial cell,0.03565129147616478,-0.20510797471921763
+Cecum,Heart|coronary vascular endothelial cell,0.030843744513292096,-0.33154439749133807
+Cecum,Heart|fibroblast,0.03511173635035376,0.06743275881179758
+Cecum,Brain_Myeloid|microglial cell,0.03245017362237536,0.5169844842237814
+Cecum,Brain_NonMyeloid|astrocyte,0.033300032835920576,0.0
+Cecum,Brain_NonMyeloid|brain pericyte,0.03554000302116342,-0.26973103524719033
+Cecum,Brain_NonMyeloid|endothelial cell,0.025899439140048722,0.02250852583964265
+Cecum,Brain_NonMyeloid|neuron,0.03733820372598343,-0.21915646613834214
+Cecum,Brain_NonMyeloid|oligodendrocyte,0.031483784744209806,-0.21072737128686744
+Cecum,Brain_NonMyeloid|oligodendrocyte precursor cell,0.036556736382344274,-0.3877383631678361
+Duodenum,Liver|Kupffer cell,0.034822362078444066,0.3436399615945478
+Duodenum,Liver|NK cell,0.035446203183156284,0.2916418095111622
+Duodenum,Liver|endothelial cell of hepatic sinusoid,0.035345039254052274,0.350808044651478
+Duodenum,Liver|hepatocyte,0.03715993905324848,-0.5041559962867378
+Duodenum,Lung|alveolar macrophage,0.035855433237749874,0.05425894130440228
+Duodenum,Lung|bronchial smooth muscle cell,0.03736840062909095,-0.3707694322467489
+Duodenum,Lung|classical monocyte,0.03468357702519596,-0.4747657364135199
+Duodenum,Lung|non-classical monocyte,0.03544261857269965,-0.293902598732179
+Duodenum,Muscle|B cell,0.040014003911756586,0.05425894130440228
+Duodenum,Muscle|T cell,0.038044167369132804,0.1808631376813409
+Duodenum,Muscle|endothelial cell,0.03357433128621972,0.26225154963794434
+Duodenum,Muscle|macrophage,0.043647048063720204,0.05199815208338552
+Duodenum,Muscle|mesenchymal stem cell,0.03400478550026987,0.25772997119591085
+Duodenum,Muscle|skeletal muscle satellite cell,0.036555524228259424,-0.246426025090827
+Duodenum,Muscle|smooth muscle cell,0.03298253857420499,0.30972812327929633
+Duodenum,Kidney|epithelial cell of proximal tubule,0.03743976501463279,-0.492852050181654
+Duodenum,Kidney|fenestrated cell,0.0364371346921547,0.43181074121420143
+Duodenum,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03409971060993921,-0.28938102029014545
+Duodenum,Kidney|kidney proximal convoluted tubule epithelial cell,0.03566567575038756,-0.45215784420335225
+Duodenum,Heart|coronary vascular endothelial cell,0.038282270566292985,-0.3006849663952293
+Duodenum,Heart|fibroblast,0.03138123853136678,0.40694205978301706
+Duodenum,Brain_Myeloid|microglial cell,0.039184727253306864,0.011303946105083807
+Duodenum,Brain_NonMyeloid|astrocyte,0.03489209670972193,-0.6013699327904586
+Duodenum,Brain_NonMyeloid|brain pericyte,0.03233657705653826,0.3074673340582796
+Duodenum,Brain_NonMyeloid|endothelial cell,0.036407991454474806,-0.3074673340582796
+Duodenum,Brain_NonMyeloid|neuron,0.03090954860875025,0.2554691819748941
+Duodenum,Brain_NonMyeloid|oligodendrocyte,0.03395388116798233,-0.0700844658515196
+Duodenum,Brain_NonMyeloid|oligodendrocyte precursor cell,0.034063410617250336,-0.37981258913081595
+Facial_skin,Liver|Kupffer cell,0.04035263005922429,-0.26430894365261337
+Facial_skin,Liver|NK cell,0.03668862223891654,0.043842715771760514
+Facial_skin,Liver|endothelial cell of hepatic sinusoid,0.03936634149510021,0.11023311394042645
+Facial_skin,Liver|hepatocyte,0.03605314395559925,-0.49604901273191904
+Facial_skin,Lung|alveolar macrophage,0.03822638669133894,-0.3006357652920721
+Facial_skin,Lung|bronchial smooth muscle cell,0.04271086443343199,-0.09394867665377254
+Facial_skin,Lung|classical monocyte,0.03367997156810433,0.08768543154352103
+Facial_skin,Lung|non-classical monocyte,0.03391280674896596,-0.19791854548394747
+Facial_skin,Muscle|B cell,0.03714166948457588,0.10146457078607433
+Facial_skin,Muscle|T cell,0.037185637342953784,0.005010596088201202
+Facial_skin,Muscle|endothelial cell,0.0348971881520177,-0.18664470428549476
+Facial_skin,Muscle|macrophage,0.03706695519884796,-0.03507417261740842
+Facial_skin,Muscle|mesenchymal stem cell,0.03832364201012391,-0.32568874573307816
+Facial_skin,Muscle|skeletal muscle satellite cell,0.029205755131163087,0.3244360967110278
+Facial_skin,Muscle|smooth muscle cell,0.03624381593823061,0.42339536945300155
+Facial_skin,Kidney|epithelial cell of proximal tubule,0.037344042950605706,0.11148576296247674
+Facial_skin,Kidney|fenestrated cell,0.04183475521757462,0.032568874573307816
+Facial_skin,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03834254589605737,-0.6012715305841442
+Facial_skin,Kidney|kidney proximal convoluted tubule epithelial cell,0.03434197929746984,-0.15658112775628757
+Facial_skin,Heart|coronary vascular endothelial cell,0.03064855616146902,-0.14906523362398577
+Facial_skin,Heart|fibroblast,0.03702518463127851,-0.08643278252147073
+Facial_skin,Brain_Myeloid|microglial cell,0.03619507300451538,0.33946788497563146
+Facial_skin,Brain_NonMyeloid|astrocyte,0.03226807890117789,-0.06012715305841442
+Facial_skin,Brain_NonMyeloid|brain pericyte,0.032186133639879405,0.4847751715334663
+Facial_skin,Brain_NonMyeloid|endothelial cell,0.030021617411663256,0.14305492819090737
+Facial_skin,Brain_NonMyeloid|neuron,0.03415008181618895,0.09144337860967193
+Facial_skin,Brain_NonMyeloid|oligodendrocyte,0.028328382226580576,0.2567930495203116
+Facial_skin,Brain_NonMyeloid|oligodendrocyte precursor cell,0.0362581383969451,0.025052980441006012
+Fallopian_tube,Liver|Kupffer cell,0.03628475911094429,-0.13226280275459243
+Fallopian_tube,Liver|NK cell,0.033324582699689645,0.44037501371699533
+Fallopian_tube,Liver|endothelial cell of hepatic sinusoid,0.03862456231454312,-0.25701067353449214
+Fallopian_tube,Liver|hepatocyte,0.03391153180522929,0.3967884082637774
+Fallopian_tube,Lung|alveolar macrophage,0.03620013845528022,0.10520904764569856
+Fallopian_tube,Lung|bronchial smooth muscle cell,0.037591753877227144,-0.19087927215719594
+Fallopian_tube,Lung|classical monocyte,0.03534727113978218,-0.03306570068864811
+Fallopian_tube,Lung|non-classical monocyte,0.04011018445500286,0.15931655786348636
+Fallopian_tube,Muscle|B cell,0.032913683643887824,-0.1397777347292852
+Fallopian_tube,Muscle|T cell,0.03358550728884263,0.7099317791283123
+Fallopian_tube,Muscle|endothelial cell,0.03396058552393907,0.07364633335198897
+Fallopian_tube,Muscle|macrophage,0.03405072301433825,0.28406442864338605
+Fallopian_tube,Muscle|mesenchymal stem cell,0.03399769006927442,-0.03607167347852522
+Fallopian_tube,Muscle|skeletal muscle satellite cell,0.037878759819297295,-0.5425780885728168
+Fallopian_tube,Muscle|smooth muscle cell,0.03657453080379537,-0.5185303062537999
+Fallopian_tube,Kidney|epithelial cell of proximal tubule,0.03536639570323873,0.28256144224844754
+Fallopian_tube,Kidney|fenestrated cell,0.03472124306261637,0.06162244219248058
+Fallopian_tube,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03695786787803322,-0.26452560550918486
+Fallopian_tube,Kidney|kidney proximal convoluted tubule epithelial cell,0.038461606319856984,-0.3562077756004365
+Fallopian_tube,Heart|coronary vascular endothelial cell,0.033663026476928,-0.09017918369631304
+Fallopian_tube,Heart|fibroblast,0.03552216296415714,-0.06162244219248058
+Fallopian_tube,Brain_Myeloid|microglial cell,0.033714647735778466,0.4103152858182243
+Fallopian_tube,Brain_NonMyeloid|astrocyte,0.037573057639652796,-0.1307598163596539
+Fallopian_tube,Brain_NonMyeloid|brain pericyte,0.03271789691405727,0.19238225855213448
+Fallopian_tube,Brain_NonMyeloid|endothelial cell,0.03655246136840866,0.2344658776104139
+Fallopian_tube,Brain_NonMyeloid|neuron,0.036605375614288255,-0.17284343541793334
+Fallopian_tube,Brain_NonMyeloid|oligodendrocyte,0.03504140636225875,0.03607167347852522
+Fallopian_tube,Brain_NonMyeloid|oligodendrocyte precursor cell,0.0387465879396517,-0.5185303062537999
+Femoral_vein,Liver|Kupffer cell,0.040527443900884697,-0.4796354570294199
+Femoral_vein,Liver|NK cell,0.03518652072941249,0.41604742295354985
+Femoral_vein,Liver|endothelial cell of hepatic sinusoid,0.042355799721744546,-0.23073372364672848
+Femoral_vein,Liver|hepatocyte,0.031180538781343782,0.20166490806918788
+Femoral_vein,Lung|alveolar macrophage,0.03555625467449245,0.22710012169953592
+Femoral_vein,Lung|bronchial smooth muscle cell,0.036876416152368904,-0.09992405354779581
+Femoral_vein,Lung|classical monocyte,0.029900259085890488,0.26161934019786537
+Femoral_vein,Lung|non-classical monocyte,0.03805214730466983,-0.030885616551136884
+Femoral_vein,Muscle|B cell,0.030452166549214347,0.2416345294883062
+Femoral_vein,Muscle|T cell,0.029812563450657675,0.24890173338269134
+Femoral_vein,Muscle|endothelial cell,0.03660737975906681,0.1435272769141067
+Femoral_vein,Muscle|macrophage,0.030407723633988915,0.14183717285981873
+Femoral_vein,Muscle|mesenchymal stem cell,0.04136626129823886,-0.3869786073760092
+Femoral_vein,Muscle|skeletal muscle satellite cell,0.03691940686809421,0.03270241752473317
+Femoral_vein,Muscle|smooth muscle cell,0.03716640956415922,-0.11809206328375865
+Femoral_vein,Kidney|epithelial cell of proximal tubule,0.035840425583454245,-0.06722163602306264
+Femoral_vein,Kidney|fenestrated cell,0.04116129472022456,-0.2234665197523433
+Femoral_vein,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.037280102108350935,-0.16896249054445472
+Femoral_vein,Kidney|kidney proximal convoluted tubule epithelial cell,0.0360573549891438,-0.21801611683155447
+Femoral_vein,Heart|coronary vascular endothelial cell,0.03554332228732766,-0.2725201460394431
+Femoral_vein,Heart|fibroblast,0.03732670955861071,-0.37244419958723884
+Femoral_vein,Brain_Myeloid|microglial cell,0.031741854303116025,0.208932111963573
+Femoral_vein,Brain_NonMyeloid|astrocyte,0.0358518995480471,-0.009084004867981436
+Femoral_vein,Brain_NonMyeloid|brain pericyte,0.03619776504463539,-0.18531369930682132
+Femoral_vein,Brain_NonMyeloid|endothelial cell,0.0307410799627855,0.11990886425735497
+Femoral_vein,Brain_NonMyeloid|neuron,0.0358423693011104,-0.03451921849832945
+Femoral_vein,Brain_NonMyeloid|oligodendrocyte,0.035347430578752066,-0.15806168470287696
+Femoral_vein,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03870110054021439,-0.2725201460394431
+Frontal_pole,Liver|Kupffer cell,0.03275989106623629,0.10396986883017494
+Frontal_pole,Liver|NK cell,0.03168783570882537,0.005010596088201202
+Frontal_pole,Liver|endothelial cell of hepatic sinusoid,0.03376889992571558,0.30689901040232365
+Frontal_pole,Liver|hepatocyte,0.035387474690319186,0.011273841198452704
+Frontal_pole,Lung|alveolar macrophage,0.034129180597172994,0.2455192083218589
+Frontal_pole,Lung|bronchial smooth muscle cell,0.03490430736986759,-0.04259006674971022
+Frontal_pole,Lung|classical monocyte,0.033991338260702074,-0.11148576296247674
+Frontal_pole,Lung|non-classical monocyte,0.038782717294485916,0.05762185501431382
+Frontal_pole,Muscle|B cell,0.03501186489218761,-0.31316225551257515
+Frontal_pole,Muscle|T cell,0.03794141963346549,0.008768543154352104
+Frontal_pole,Muscle|endothelial cell,0.03714637679673319,0.3595102693284362
+Frontal_pole,Muscle|macrophage,0.03760475656279574,-0.32067814964487695
+Frontal_pole,Muscle|mesenchymal stem cell,0.03498341162770682,-0.3895738458576435
+Frontal_pole,Muscle|skeletal muscle satellite cell,0.03620186195498648,0.3106569574684745
+Frontal_pole,Muscle|smooth muscle cell,0.035190848178515824,0.3144149045346254
+Frontal_pole,Kidney|epithelial cell of proximal tubule,0.03717853121203002,0.6776831209292126
+Frontal_pole,Kidney|fenestrated cell,0.03337736683666267,0.5762185501431383
+Frontal_pole,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03646320462457603,0.3507417261740841
+Frontal_pole,Kidney|kidney proximal convoluted tubule epithelial cell,0.03472893549006659,-0.3094043084464242
+Frontal_pole,Heart|coronary vascular endothelial cell,0.032015352978499056,0.008768543154352104
+Frontal_pole,Heart|fibroblast,0.03482575535949464,-0.7102519955025204
+Frontal_pole,Brain_Myeloid|microglial cell,0.03809049454458352,0.14655993557988517
+Frontal_pole,Brain_NonMyeloid|astrocyte,0.03218451316972316,-0.11774900807272824
+Frontal_pole,Brain_NonMyeloid|brain pericyte,0.03975696696630368,0.11649635905067796
+Frontal_pole,Brain_NonMyeloid|endothelial cell,0.03794168519965982,0.13278079633733186
+Frontal_pole,Brain_NonMyeloid|neuron,0.04201401168714387,-0.7353049759435264
+Frontal_pole,Brain_NonMyeloid|oligodendrocyte,0.037026987771858526,0.09520132567582285
+Frontal_pole,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03490400959968226,-0.6701672267969108
+Heart,Liver|Kupffer cell,0.03559972473919946,-0.24677185734390922
+Heart,Liver|NK cell,0.03636566170269345,0.2530351024541607
+Heart,Liver|endothelial cell of hepatic sinusoid,0.0393352664376629,-0.08016953741121924
+Heart,Liver|hepatocyte,0.033905807817544355,0.06889569621276653
+Heart,Lung|alveolar macrophage,0.03619781619720981,-0.051358609904062325
+Heart,Lung|bronchial smooth muscle cell,0.03844062466855224,-0.22171887690290318
+Heart,Lung|classical monocyte,0.03256655314436513,0.09019072958762163
+Heart,Lung|non-classical monocyte,0.03609922827479753,-0.3194255006228266
+Heart,Muscle|B cell,0.03579158128154642,-0.09770662371992345
+Heart,Muscle|T cell,0.03184191959755512,0.18288675721934386
+Heart,Muscle|endothelial cell,0.03725094085701634,0.09895927274197373
+Heart,Muscle|macrophage,0.03319898163472081,0.28505084032443895
+Heart,Muscle|mesenchymal stem cell,0.036679208980108985,0.3181728516007763
+Heart,Muscle|skeletal muscle satellite cell,0.03836696634400571,-0.11399106100657735
+Heart,Muscle|smooth muscle cell,0.038647069383238274,-0.13278079633733186
+Heart,Kidney|epithelial cell of proximal tubule,0.03572911531187456,0.19666589646189717
+Heart,Kidney|fenestrated cell,0.03729259069498734,-0.1322355233345863
+Heart,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.037271140158953935,-0.07265364327891742
+Heart,Kidney|kidney proximal convoluted tubule epithelial cell,0.0357602872625761,-0.20793973766034987
+Heart,Heart|coronary vascular endothelial cell,0.033965905506814456,0.17036026699884088
+Heart,Heart|fibroblast,0.03491116054403376,-0.045095364793810815
+Heart,Brain_Myeloid|microglial cell,0.032678732306357546,-0.08518013349942044
+Heart,Brain_NonMyeloid|astrocyte,0.034708456287227046,-0.06513774914661563
+Heart,Brain_NonMyeloid|brain pericyte,0.03679282971871872,-0.17036026699884088
+Heart,Brain_NonMyeloid|endothelial cell,0.03713392786474582,0.3302754540157677
+Heart,Brain_NonMyeloid|neuron,0.033452152479534085,0.04133741772765992
+Heart,Brain_NonMyeloid|oligodendrocyte,0.036331109067343166,-0.08016953741121924
+Heart,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03368524173661694,0.09144337860967193
+Hippocampus,Liver|Kupffer cell,0.03626052096605688,-0.19628910251133627
+Hippocampus,Liver|NK cell,0.03683449059698676,0.013485510859557456
+Hippocampus,Liver|endothelial cell of hepatic sinusoid,0.03323293272387927,-0.12736315811804264
+Hippocampus,Liver|hepatocyte,0.03745187056101982,0.04045653257867236
+Hippocampus,Lung|alveolar macrophage,0.033064230545351285,0.5873689174385025
+Hippocampus,Lung|bronchial smooth muscle cell,0.03468309980001877,-0.4195492267417875
+Hippocampus,Lung|classical monocyte,0.031129088913838816,0.07791628496633198
+Hippocampus,Lung|non-classical monocyte,0.034819734520852824,0.33114421110691084
+Hippocampus,Muscle|B cell,0.03464047973017343,0.08840501563487664
+Hippocampus,Muscle|T cell,0.035209767806194364,0.3056715794833023
+Hippocampus,Muscle|endothelial cell,0.036122581411139845,0.04495170286519152
+Hippocampus,Muscle|macrophage,0.03302428297732887,-0.019479071241582994
+Hippocampus,Muscle|mesenchymal stem cell,0.03941819717086742,0.07641789487082558
+Hippocampus,Muscle|skeletal muscle satellite cell,0.03499998250691266,-0.07042433448880005
+Hippocampus,Muscle|smooth muscle cell,0.03594312725495596,-0.35511845263501296
+Hippocampus,Kidney|epithelial cell of proximal tubule,0.035812102428411895,0.22625690442146398
+Hippocampus,Kidney|fenestrated cell,0.03438797957113541,-0.21726656384842566
+Hippocampus,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03573345197482136,0.1123792571629788
+Hippocampus,Kidney|kidney proximal convoluted tubule epithelial cell,0.041169718842954575,0.1947907124158299
+Hippocampus,Heart|coronary vascular endothelial cell,0.03718416271451129,0.2861925082417193
+Hippocampus,Heart|fibroblast,0.03089153453947906,-0.22026334403943848
+Hippocampus,Brain_Myeloid|microglial cell,0.03668798179761619,0.12436637792702987
+Hippocampus,Brain_NonMyeloid|astrocyte,0.03359379407327245,-0.5435662377279269
+Hippocampus,Brain_NonMyeloid|brain pericyte,0.04145471485704899,0.148340619455132
+Hippocampus,Brain_NonMyeloid|endothelial cell,0.0363003467913506,0.24423758556754058
+Hippocampus,Brain_NonMyeloid|neuron,0.03750148449511345,-0.5364236541912855
+Hippocampus,Brain_NonMyeloid|oligodendrocyte,0.03669842868860254,0.4678418377134157
+Hippocampus,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03574991174010518,-0.5873689174385025
+Hypothalamus,Liver|Kupffer cell,0.037974213136896,-0.1355815361366601
+Hypothalamus,Liver|NK cell,0.035797089117434934,-0.3796283011826483
+Hypothalamus,Liver|endothelial cell of hepatic sinusoid,0.03536734068174625,0.1988529196671015
+Hypothalamus,Liver|hepatocyte,0.03598992725630008,0.012051692101036453
+Hypothalamus,Lung|alveolar macrophage,0.03522756400803331,-0.30279876403854095
+Hypothalamus,Lung|bronchial smooth muscle cell,0.039520538958402254,0.007532307563147783
+Hypothalamus,Lung|classical monocyte,0.034637090040434415,0.14462030521243746
+Hypothalamus,Lung|non-classical monocyte,0.03355666339742352,0.3916799932836847
+Hypothalamus,Muscle|B cell,0.03606700717010204,-0.2395273805080995
+Hypothalamus,Muscle|T cell,0.035377555107693734,0.292253533450134
+Hypothalamus,Muscle|endothelial cell,0.0347771378635514,0.09340061378303251
+Hypothalamus,Muscle|macrophage,0.03578662771902061,-0.5091839912687901
+Hypothalamus,Muscle|mesenchymal stem cell,0.03768805254671285,-0.3434732248795389
+Hypothalamus,Muscle|skeletal muscle satellite cell,0.03842571570343052,-0.03916799932836847
+Hypothalamus,Muscle|smooth muscle cell,0.03946573582166149,-0.20337230420499014
+Hypothalamus,Kidney|epithelial cell of proximal tubule,0.037310345446962975,0.1642043048766217
+Hypothalamus,Kidney|fenestrated cell,0.035823732356435045,-0.17625599697765815
+Hypothalamus,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03691155726970641,0.24103384202072906
+Hypothalamus,Kidney|kidney proximal convoluted tubule epithelial cell,0.03459590691781778,0.015064615126295566
+Hypothalamus,Heart|coronary vascular endothelial cell,0.03406843818246206,-0.1144910749598463
+Hypothalamus,Heart|fibroblast,0.035601201663283004,-0.10243938285880985
+Hypothalamus,Brain_Myeloid|microglial cell,0.03322422140272466,-0.19282707361658324
+Hypothalamus,Brain_NonMyeloid|astrocyte,0.03543873968708812,-0.159684920338733
+Hypothalamus,Brain_NonMyeloid|brain pericyte,0.030308618317098832,0.08134892168199606
+Hypothalamus,Brain_NonMyeloid|endothelial cell,0.027159060306094253,0.029594411421691624
+Hypothalamus,Brain_NonMyeloid|neuron,0.044587733977586815,-0.30430522555117046
+Hypothalamus,Brain_NonMyeloid|oligodendrocyte,0.030020376406705625,0.47302891496568084
+Hypothalamus,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03929180953719108,-0.2907470719375045
+Ileocecum,Liver|Kupffer cell,0.037134890753225486,0.32013610212191124
+Ileocecum,Liver|NK cell,0.03563699337272993,0.22394497284584408
+Ileocecum,Liver|endothelial cell of hepatic sinusoid,0.03195618288789899,-0.16545020276295416
+Ileocecum,Liver|hepatocyte,0.03584557072383866,-0.4719377280107049
+Ileocecum,Lung|alveolar macrophage,0.0357016352815911,-0.15631058507360926
+Ileocecum,Lung|bronchial smooth muscle cell,0.03542752722512835,-0.5936796260007274
+Ileocecum,Lung|classical monocyte,0.03423287059898188,-0.31111818375227995
+Ileocecum,Lung|non-classical monocyte,0.03663860995881544,-0.38476451710426895
+Ileocecum,Muscle|B cell,0.04169202887835059,-0.08717321090643594
+Ileocecum,Muscle|T cell,0.037762393112394876,0.19989719052682722
+Ileocecum,Muscle|endothelial cell,0.03602990682616364,-0.3456868708358667
+Ileocecum,Muscle|macrophage,0.03172291560348212,0.45273191846953814
+Ileocecum,Muscle|mesenchymal stem cell,0.03861016366650572,0.1578135714685478
+Ileocecum,Muscle|skeletal muscle satellite cell,0.03709658810405801,-0.4163272313979785
+Ileocecum,Muscle|smooth muscle cell,0.038406202027274565,0.5290512110183697
+Ileocecum,Kidney|epithelial cell of proximal tubule,0.03997042650371596,-0.11422696601532983
+Ileocecum,Kidney|fenestrated cell,0.031876625739582325,0.23296289121547537
+Ileocecum,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03792293475871607,-0.18787329936731884
+Ileocecum,Kidney|kidney proximal convoluted tubule epithelial cell,0.04083111183089659,-0.26753157829906205
+Ileocecum,Heart|coronary vascular endothelial cell,0.035646531203946306,-0.6583080409830852
+Ileocecum,Heart|fibroblast,0.03342207996133868,0.09769411567100578
+Ileocecum,Brain_Myeloid|microglial cell,0.030851008500588258,0.06913737416717332
+Ileocecum,Brain_NonMyeloid|astrocyte,0.036404639326880345,0.04208361905827942
+Ileocecum,Brain_NonMyeloid|brain pericyte,0.03444232985880117,0.33666895246623535
+Ileocecum,Brain_NonMyeloid|endothelial cell,0.032625871056735395,0.007514931974692753
+Ileocecum,Brain_NonMyeloid|neuron,0.03493898882343167,-0.1983942041318887
+Ileocecum,Brain_NonMyeloid|oligodendrocyte,0.03263947575180006,-0.09168217009125158
+Ileocecum,Brain_NonMyeloid|oligodendrocyte precursor cell,0.034533497663127785,0.06913737416717332
+Inferior_vena_cava,Liver|Kupffer cell,0.03494777470226434,0.21703699903509874
+Inferior_vena_cava,Liver|NK cell,0.03133806951465585,0.3177242666287013
+Inferior_vena_cava,Liver|endothelial cell of hepatic sinusoid,0.040326109667646125,-0.6421610177636428
+Inferior_vena_cava,Liver|hepatocyte,0.03137698231709119,0.1633371229851774
+Inferior_vena_cava,Lung|alveolar macrophage,0.03214213635107026,0.1633371229851774
+Inferior_vena_cava,Lung|bronchial smooth muscle cell,0.0317956588862092,-0.17452459716224436
+Inferior_vena_cava,Lung|classical monocyte,0.03327910272010738,-0.10292476242901591
+Inferior_vena_cava,Lung|non-classical monocyte,0.035870678255727886,-0.08949979341653556
+Inferior_vena_cava,Muscle|B cell,0.03198507255078435,-0.2886368337683272
+Inferior_vena_cava,Muscle|T cell,0.025699498810234794,0.35503329249037285
+Inferior_vena_cava,Muscle|endothelial cell,0.02735454641496129,-0.020137453518720504
+Inferior_vena_cava,Muscle|macrophage,0.03748340017858661,-0.01007980956597273
+Inferior_vena_cava,Muscle|mesenchymal stem cell,0.03692138231988605,0.07159983473322845
+Inferior_vena_cava,Muscle|skeletal muscle satellite cell,0.035394214344176965,0.5079113276388394
+Inferior_vena_cava,Muscle|smooth muscle cell,0.04251278579565864,0.2036120300226184
+Inferior_vena_cava,Kidney|epithelial cell of proximal tubule,0.031225307773574715,-0.04922488637909457
+Inferior_vena_cava,Kidney|fenestrated cell,0.03305714495500388,-0.2505994215662996
+Inferior_vena_cava,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.031703871358810996,-0.1924245558455515
+Inferior_vena_cava,Kidney|kidney proximal convoluted tubule epithelial cell,0.034214520788498494,0.2774493595912602
+Inferior_vena_cava,Heart|coronary vascular endothelial cell,0.03726434509423965,-0.3110117821224611
+Inferior_vena_cava,Heart|fibroblast,0.04011881530689381,0.1812370816684845
+Inferior_vena_cava,Brain_Myeloid|microglial cell,0.03627993974894709,0.2550744112371264
+Inferior_vena_cava,Brain_NonMyeloid|astrocyte,0.03738154102619806,0.18347457650389792
+Inferior_vena_cava,Brain_NonMyeloid|brain pericyte,0.05233830618597028,-0.05369987604992134
+Inferior_vena_cava,Brain_NonMyeloid|endothelial cell,0.0423074498060713,-0.41169904971606364
+Inferior_vena_cava,Brain_NonMyeloid|neuron,0.03611100980244876,0.6846734196364972
+Inferior_vena_cava,Brain_NonMyeloid|oligodendrocyte,0.04100315983601072,-0.15438714364352388
+Inferior_vena_cava,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03856717548827128,0.2774493595912602
+Kidney,Liver|Kupffer cell,0.03405521908197696,0.18915000232959536
+Kidney,Liver|NK cell,0.03476401423557719,0.30188841431412244
+Kidney,Liver|endothelial cell of hepatic sinusoid,0.030510851536800665,0.23689586644774227
+Kidney,Liver|hepatocyte,0.03917282320022675,-0.2054344396162493
+Kidney,Lung|alveolar macrophage,0.036401220996642385,0.2492771553880098
+Kidney,Lung|bronchial smooth muscle cell,0.03665446975282493,-0.5311231853493275
+Kidney,Lung|classical monocyte,0.031685112759155615,0.10522251785222525
+Kidney,Lung|non-classical monocyte,0.03782630653859754,-0.4885331185996172
+Kidney,Muscle|B cell,0.03712108826395283,0.07766423936711862
+Kidney,Muscle|T cell,0.035409631735862104,0.17485171094952406
+Kidney,Muscle|endothelial cell,0.0335850417708846,0.16785496895474028
+Kidney,Muscle|macrophage,0.03373837760490257,0.09394867665377254
+Kidney,Muscle|mesenchymal stem cell,0.03532229694762222,0.06137980208046472
+Kidney,Muscle|skeletal muscle satellite cell,0.03679810828375573,0.04133741772765992
+Kidney,Muscle|smooth muscle cell,0.03411843329922663,0.07390629230096772
+Kidney,Kidney|epithelial cell of proximal tubule,0.043020667088837054,-0.2279821220131547
+Kidney,Kidney|fenestrated cell,0.029728682649689538,0.5834657451398098
+Kidney,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.036194083915953135,0.045095364793810815
+Kidney,Kidney|kidney proximal convoluted tubule epithelial cell,0.0374198324056247,-0.5712079540549371
+Kidney,Heart|coronary vascular endothelial cell,0.04018060460330036,-0.6676619287528102
+Kidney,Heart|fibroblast,0.03764106188536488,-0.304393712358223
+Kidney,Brain_Myeloid|microglial cell,0.03544385117237979,0.2380033141895571
+Kidney,Brain_NonMyeloid|astrocyte,0.03565545329043518,-0.35449967324023507
+Kidney,Brain_NonMyeloid|brain pericyte,0.036250330856988325,-0.11774900807272824
+Kidney,Brain_NonMyeloid|endothelial cell,0.03521263940924515,0.005010596088201202
+Kidney,Brain_NonMyeloid|neuron,0.03343911480299927,-0.07140099425686713
+Kidney,Brain_NonMyeloid|oligodendrocyte,0.03756060730615877,0.006263245110251503
+Kidney,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03509007460501517,0.05636920599226352
+Liver,Liver|Kupffer cell,0.03589226514856913,0.002505298044100601
+Liver,Liver|NK cell,0.03833812703165279,0.533628483393428
+Liver,Liver|endothelial cell of hepatic sinusoid,0.039437132307588205,0.16043741219741278
+Liver,Liver|hepatocyte,0.033217178301022866,-0.20919238668240017
+Liver,Lung|alveolar macrophage,0.03491453407766015,-0.07515894132301802
+Liver,Lung|bronchial smooth muscle cell,0.03821185073525548,0.13779139242553307
+Liver,Lung|classical monocyte,0.03387953898371819,0.03131622555125751
+Liver,Lung|non-classical monocyte,0.03518665121440622,-0.14029669046963367
+Liver,Muscle|B cell,0.03344865742419027,0.03131622555125751
+Liver,Muscle|T cell,0.035772382201022856,0.43341656162940395
+Liver,Muscle|endothelial cell,0.03727235875159998,-0.3557523222622853
+Liver,Muscle|macrophage,0.03751620897200329,0.15291690850065903
+Liver,Muscle|mesenchymal stem cell,0.033462914218567764,-0.03131622555125751
+Liver,Muscle|skeletal muscle satellite cell,0.035807362282794755,0.10146457078607433
+Liver,Muscle|smooth muscle cell,0.04134240997490448,-0.04259006674971022
+Liver,Kidney|epithelial cell of proximal tubule,0.03591412993307926,-0.4346692106514543
+Liver,Kidney|fenestrated cell,0.03828444623450129,0.2605509965864625
+Liver,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03462527938235627,-0.04760066283791142
+Liver,Kidney|kidney proximal convoluted tubule epithelial cell,0.034896174740619644,-0.24677185734390922
+Liver,Heart|coronary vascular endothelial cell,0.03427203068459861,-0.41212152825454884
+Liver,Heart|fibroblast,0.03644104477087063,-0.16409702188858935
+Liver,Brain_Myeloid|microglial cell,0.03984282014297621,0.20919238668240017
+Liver,Brain_NonMyeloid|astrocyte,0.03135991857824868,-0.10146457078607433
+Liver,Brain_NonMyeloid|brain pericyte,0.03546037375558299,0.15282318069013665
+Liver,Brain_NonMyeloid|endothelial cell,0.03301983412786879,-0.04073606169074934
+Liver,Brain_NonMyeloid|neuron,0.03572532343919888,-0.32694139475512846
+Liver,Brain_NonMyeloid|oligodendrocyte,0.033142257338727055,-0.11649635905067796
+Liver,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03331679524641523,-0.04133741772765992
+Lung,Liver|Kupffer cell,0.03904777529335223,0.34276111231958484
+Lung,Liver|NK cell,0.03627010797193668,0.31558181706957367
+Lung,Liver|endothelial cell of hepatic sinusoid,0.036767232590228294,0.02264941270834261
+Lung,Liver|hepatocyte,0.03358791496631153,0.06945819897225067
+Lung,Lung|alveolar macrophage,0.036902169377685624,0.5103667663613201
+Lung,Lung|bronchial smooth muscle cell,0.03502168675995774,0.039258982027793855
+Lung,Lung|classical monocyte,0.03398558628962344,-0.14948612387506122
+Lung,Lung|non-classical monocyte,0.03643558361080436,0.12532675031949578
+Lung,Muscle|B cell,0.032028663493976074,-0.06794823812502783
+Lung,Muscle|T cell,0.0322436774839375,0.2968266332073056
+Lung,Muscle|endothelial cell,0.034385498945398565,-0.24763357894454588
+Lung,Muscle|macrophage,0.034145705283950875,0.15250604556950692
+Lung,Muscle|mesenchymal stem cell,0.03701221594765787,-0.341251151472362
+Lung,Muscle|skeletal muscle satellite cell,0.03547267383030997,0.27481287419455697
+Lung,Muscle|smooth muscle cell,0.03840712775837811,-0.05737851219446795
+Lung,Kidney|epithelial cell of proximal tubule,0.03687230142889916,0.15099608472228407
+Lung,Kidney|fenestrated cell,0.035691272022938744,-0.1887451059028551
+Lung,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03766075087552015,-0.04227890372223954
+Lung,Kidney|kidney proximal convoluted tubule epithelial cell,0.03541653289733025,-0.23404393131954035
+Lung,Heart|coronary vascular endothelial cell,0.03452343600846136,-0.474127706027972
+Lung,Heart|fibroblast,0.03834543277999579,0.13891639794450134
+Lung,Brain_Myeloid|microglial cell,0.03267735802975637,0.05133866880557658
+Lung,Brain_NonMyeloid|astrocyte,0.0341974645497513,-0.27783279588900267
+Lung,Brain_NonMyeloid|brain pericyte,0.040253221047493695,0.004529882541668522
+Lung,Brain_NonMyeloid|endothelial cell,0.03432742300281874,-0.08002792490281055
+Lung,Brain_NonMyeloid|neuron,0.03660989948561049,-0.10116737676393033
+Lung,Brain_NonMyeloid|oligodendrocyte,0.03580214505098027,0.170625575736181
+Lung,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03590914321693475,-0.2219642445417576
+Muscle,Liver|Kupffer cell,0.03684147959837643,-0.11399106100657735
+Muscle,Liver|NK cell,0.036829782578907504,0.5023122578421705
+Muscle,Liver|endothelial cell of hepatic sinusoid,0.04596689814108102,0.3720367595489393
+Muscle,Liver|hepatocyte,0.03334111623534329,-0.22547682396905408
+Muscle,Lung|alveolar macrophage,0.034189477217390345,0.3595102693284362
+Muscle,Lung|bronchial smooth muscle cell,0.043253051095315354,0.005010596088201202
+Muscle,Lung|classical monocyte,0.03171733100608796,-0.29437252018182064
+Muscle,Lung|non-classical monocyte,0.036425256545797036,-0.5962609344959431
+Muscle,Muscle|B cell,0.03301374090922442,-0.3519943751961344
+Muscle,Muscle|T cell,0.035133089581857034,0.5289420933383452
+Muscle,Muscle|endothelial cell,0.036245724711360845,-0.7077466974584198
+Muscle,Muscle|macrophage,0.029344367135462193,0.20418179059419897
+Muscle,Muscle|mesenchymal stem cell,0.03568148440505073,0.6689145777748605
+Muscle,Muscle|skeletal muscle satellite cell,0.03762994217092058,0.08768543154352103
+Muscle,Muscle|smooth muscle cell,0.04191786848829208,0.13779139242553307
+Muscle,Kidney|epithelial cell of proximal tubule,0.03535703202195242,-0.15532847873423725
+Muscle,Kidney|fenestrated cell,0.046253464514061614,0.20919238668240017
+Muscle,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03620239028261952,0.04259006674971022
+Muscle,Kidney|kidney proximal convoluted tubule epithelial cell,0.03422759223160866,-0.15908642580038815
+Muscle,Heart|coronary vascular endothelial cell,0.030614889745581058,-0.34447848106383266
+Muscle,Heart|fibroblast,0.03563517613154509,0.3670261634607381
+Muscle,Brain_Myeloid|microglial cell,0.034804950981180374,0.5298705363272771
+Muscle,Brain_NonMyeloid|astrocyte,0.02948423309241035,-0.05887450403636412
+Muscle,Brain_NonMyeloid|brain pericyte,0.039329471286255885,0.2567930495203116
+Muscle,Brain_NonMyeloid|endothelial cell,0.028976115733872904,-0.29204622689060294
+Muscle,Brain_NonMyeloid|neuron,0.03440505605771628,0.04008476870560962
+Muscle,Brain_NonMyeloid|oligodendrocyte,0.03331616051162405,-0.47475397935706387
+Muscle,Brain_NonMyeloid|oligodendrocyte precursor cell,0.033862857589104935,-0.3056463613802733
+Ovary,Liver|Kupffer cell,0.03678554465398903,0.07214334695705044
+Ovary,Liver|NK cell,0.033792814696316106,0.3501958300206823
+Ovary,Liver|endothelial cell of hepatic sinusoid,0.041131624808588715,0.12324488438496116
+Ovary,Liver|hepatocyte,0.03363401002484814,-0.19087927215719594
+Ovary,Lung|alveolar macrophage,0.035344379945853925,-0.3066092245674643
+Ovary,Lung|bronchial smooth muscle cell,0.038344593048695266,-0.21342406808127418
+Ovary,Lung|classical monocyte,0.03284893715154987,0.007514931974692753
+Ovary,Lung|non-classical monocyte,0.03717727765129869,-0.15480759867867072
+Ovary,Muscle|B cell,0.03340418966574148,0.06011945579754202
+Ovary,Muscle|T cell,0.02906113301768194,0.505003428699353
+Ovary,Muscle|endothelial cell,0.03466065718354711,0.04208361905827942
+Ovary,Muscle|macrophage,0.033587499895379166,0.3607167347852522
+Ovary,Muscle|mesenchymal stem cell,0.036015803329921055,-0.32314207491178837
+Ovary,Muscle|skeletal muscle satellite cell,0.038343089088027305,-0.01803583673926261
+Ovary,Muscle|smooth muscle cell,0.04143539434709029,-0.09168217009125158
+Ovary,Kidney|epithelial cell of proximal tubule,0.03458661030855073,0.3021002653826487
+Ovary,Kidney|fenestrated cell,0.038175983846726165,0.0015029863949385506
+Ovary,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.04002362265670609,-0.5981885851855431
+Ovary,Kidney|kidney proximal convoluted tubule epithelial cell,0.03379539458803092,-0.39378243547390024
+Ovary,Heart|coronary vascular endothelial cell,0.03429761910847783,-0.3607167347852522
+Ovary,Heart|fibroblast,0.03480592477654984,0.19087927215719594
+Ovary,Brain_Myeloid|microglial cell,0.03262047163622098,0.17434642181287188
+Ovary,Brain_NonMyeloid|astrocyte,0.036244936607177314,-0.5395721157829396
+Ovary,Brain_NonMyeloid|brain pericyte,0.03688297001497392,0.4328600817423026
+Ovary,Brain_NonMyeloid|endothelial cell,0.03171508071714732,0.23764665487769776
+Ovary,Brain_NonMyeloid|neuron,0.03850690113049605,-0.5891706668159118
+Ovary,Brain_NonMyeloid|oligodendrocyte,0.034716838357641264,0.1848673265774417
+Ovary,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03806069774277347,-0.3156271429370956
+Pancreas,Liver|Kupffer cell,0.03614344313474183,0.17803741992065908
+Pancreas,Liver|NK cell,0.03650159793659129,0.29119679698887463
+Pancreas,Liver|endothelial cell of hepatic sinusoid,0.03882734119629304,0.10493821158826723
+Pancreas,Liver|hepatocyte,0.03497116853464705,0.05582529268698632
+Pancreas,Lung|alveolar macrophage,0.03693346021539039,-0.0799659597948723
+Pancreas,Lung|bronchial smooth muscle cell,0.03908560694772073,0.3636187983125325
+Pancreas,Lung|classical monocyte,0.03414930478192303,-0.08750991826608667
+Pancreas,Lung|non-classical monocyte,0.0350454442025078,-0.2112308371940023
+Pancreas,Muscle|B cell,0.034946917598237315,-0.28063525512917453
+Pancreas,Muscle|T cell,0.03386599111692399,0.19477739992642407
+Pancreas,Muscle|endothelial cell,0.03605436348644961,0.39077704880890424
+Pancreas,Muscle|macrophage,0.03822079278593994,-0.250459421244317
+Pancreas,Muscle|mesenchymal stem cell,0.03492219075466162,-0.0799659597948723
+Pancreas,Muscle|skeletal muscle satellite cell,0.03552427993645173,0.009052750165457242
+Pancreas,Muscle|smooth muscle cell,0.040045610496183284,0.16294950297823035
+Pancreas,Kidney|epithelial cell of proximal tubule,0.03612846939462849,0.30326713054281756
+Pancreas,Kidney|fenestrated cell,0.03982900933893525,0.03319341727334322
+Pancreas,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03560397364814667,0.10561541859700115
+Pancreas,Kidney|kidney proximal convoluted tubule epithelial cell,0.03640253243441727,0.061860459463957816
+Pancreas,Heart|coronary vascular endothelial cell,0.031941974865093925,-0.1885989617803592
+Pancreas,Heart|fibroblast,0.032997185774061716,0.1659670863667161
+Pancreas,Brain_Myeloid|microglial cell,0.03603193774800338,-0.17501983653217335
+Pancreas,Brain_NonMyeloid|astrocyte,0.031174668478003632,-0.16898466975520185
+Pancreas,Brain_NonMyeloid|brain pericyte,0.034714654702488495,-0.08449233487760092
+Pancreas,Brain_NonMyeloid|endothelial cell,0.030784140247328524,-0.08757433485064028
+Pancreas,Brain_NonMyeloid|neuron,0.040967625159926926,-0.21575721227673092
+Pancreas,Brain_NonMyeloid|oligodendrocyte,0.030786875516422698,-0.01207033355394299
+Pancreas,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03739943956788043,-0.19614292025157357
+Pituitary,Liver|Kupffer cell,0.033732570065569345,0.02380033141895571
+Pituitary,Liver|NK cell,0.035587409830725995,0.4697433832688627
+Pituitary,Liver|endothelial cell of hepatic sinusoid,0.026175528993190377,-0.08893808056557133
+Pituitary,Liver|hepatocyte,0.03886635071557604,0.14029669046963367
+Pituitary,Lung|alveolar macrophage,0.03831103646376567,0.18915000232959536
+Pituitary,Lung|bronchial smooth muscle cell,0.033850759968130154,-0.15532847873423725
+Pituitary,Lung|classical monocyte,0.03733131681799404,-0.15031788264603604
+Pituitary,Lung|non-classical monocyte,0.0365526529005575,-0.3469837791079332
+Pituitary,Muscle|B cell,0.031086890751359775,-0.12526490220503003
+Pituitary,Muscle|T cell,0.031514432312321594,0.2242241749470038
+Pituitary,Muscle|endothelial cell,0.03970915817894055,0.28560397702746854
+Pituitary,Muscle|macrophage,0.02269683909067537,0.011414593730195356
+Pituitary,Muscle|mesenchymal stem cell,0.03820900944304745,0.0
+Pituitary,Muscle|skeletal muscle satellite cell,0.03917141567841376,0.17662351210909238
+Pituitary,Muscle|smooth muscle cell,0.034479980822475775,0.18288675721934386
+Pituitary,Kidney|epithelial cell of proximal tubule,0.03582150675093682,0.08768543154352103
+Pituitary,Kidney|fenestrated cell,0.02470008732074265,-0.007515894132301803
+Pituitary,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03693402914820988,0.07766423936711862
+Pituitary,Kidney|kidney proximal convoluted tubule epithelial cell,0.03535822964387825,-0.09770662371992345
+Pituitary,Heart|coronary vascular endothelial cell,0.038606265032964854,-0.40961623021044824
+Pituitary,Heart|fibroblast,0.037597634717822404,0.34447848106383266
+Pituitary,Brain_Myeloid|microglial cell,0.03555819733614055,0.14029669046963367
+Pituitary,Brain_NonMyeloid|astrocyte,0.03398984658029267,0.0012526490220503006
+Pituitary,Brain_NonMyeloid|brain pericyte,0.034509362191730564,-0.2830986789833679
+Pituitary,Brain_NonMyeloid|endothelial cell,0.042431232167184536,-0.16409702188858935
+Pituitary,Brain_NonMyeloid|neuron,0.043864427531392136,0.15658112775628757
+Pituitary,Brain_NonMyeloid|oligodendrocyte,0.04522794203656735,-0.12275960416092944
+Pituitary,Brain_NonMyeloid|oligodendrocyte precursor cell,0.038125887509393934,-0.09144337860967193
+Skin_of_back,Liver|Kupffer cell,0.037317371787021,-0.5035649068642208
+Skin_of_back,Liver|NK cell,0.03772290019064986,0.07265364327891742
+Skin_of_back,Liver|endothelial cell of hepatic sinusoid,0.03159998794490487,0.3244360967110278
+Skin_of_back,Liver|hepatocyte,0.04251732379296435,-0.14029669046963367
+Skin_of_back,Lung|alveolar macrophage,0.03807129091802677,-0.2342453671234062
+Skin_of_back,Lung|bronchial smooth muscle cell,0.04033997917608118,0.04634801381586112
+Skin_of_back,Lung|classical monocyte,0.035090877137538036,0.32568874573307816
+Skin_of_back,Lung|non-classical monocyte,0.037237826517555,-0.02881092750715691
+Skin_of_back,Muscle|B cell,0.030909186477222923,0.005010596088201202
+Skin_of_back,Muscle|T cell,0.034958997568401616,-0.2154556317926517
+Skin_of_back,Muscle|endothelial cell,0.03837662721727573,0.2016764925500984
+Skin_of_back,Muscle|macrophage,0.025820590608326158,0.11656780729968272
+Skin_of_back,Muscle|mesenchymal stem cell,0.039254557557142675,-0.06388510012456533
+Skin_of_back,Muscle|skeletal muscle satellite cell,0.02755555323080867,-0.14530728655783484
+Skin_of_back,Muscle|smooth muscle cell,0.03613519054388592,0.28936192409361944
+Skin_of_back,Kidney|epithelial cell of proximal tubule,0.03778122564670645,0.2580456985423619
+Skin_of_back,Kidney|fenestrated cell,0.03429429540138739,0.27683543387311643
+Skin_of_back,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.04188534341861636,-0.3757947066150902
+Skin_of_back,Kidney|kidney proximal convoluted tubule epithelial cell,0.039505615168443045,-0.14530728655783484
+Skin_of_back,Heart|coronary vascular endothelial cell,0.03517920855568217,-0.27934073191721703
+Skin_of_back,Heart|fibroblast,0.03746774634922306,-0.6639039816866592
+Skin_of_back,Brain_Myeloid|microglial cell,0.033065326890755795,-0.07515894132301802
+Skin_of_back,Brain_NonMyeloid|astrocyte,0.03671622334763109,-0.2618036456085128
+Skin_of_back,Brain_NonMyeloid|brain pericyte,0.02667503080167008,0.13403344535938214
+Skin_of_back,Brain_NonMyeloid|endothelial cell,0.03271698360407504,0.14189755487516123
+Skin_of_back,Brain_NonMyeloid|neuron,0.03487436000047592,0.10772781589632585
+Skin_of_back,Brain_NonMyeloid|oligodendrocyte,0.036931322809973334,-0.17161291602089118
+Skin_of_back,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03999905733755548,0.16409702188858935
+Spleen,Liver|Kupffer cell,0.037054222605055094,0.006035166776971495
+Spleen,Liver|NK cell,0.036627601251918177,-0.3500396730643467
+Spleen,Liver|endothelial cell of hepatic sinusoid,0.03737303773033027,0.26252975479826
+Spleen,Liver|hepatocyte,0.0368636439025965,0.15087916942428736
+Spleen,Lung|alveolar macrophage,0.03586106296836501,0.2776176717406887
+Spleen,Lung|bronchial smooth muscle cell,0.038663683839888455,-0.22330117074794528
+Spleen,Lung|classical monocyte,0.03540708513277159,-0.0030175833884857474
+Spleen,Lung|non-classical monocyte,0.03537576765884946,-0.27309129665796017
+Spleen,Muscle|B cell,0.04341103700185381,-0.29421438037736036
+Spleen,Muscle|T cell,0.0326266877540775,-0.46655981842841115
+Spleen,Muscle|endothelial cell,0.03810528354886465,-0.21877479566521668
+Spleen,Muscle|macrophage,0.034799242135356255,0.23838908769037404
+Spleen,Muscle|mesenchymal stem cell,0.03695396645847962,0.2776176717406887
+Spleen,Muscle|skeletal muscle satellite cell,0.03622769355544193,-0.31835504748524635
+Spleen,Muscle|smooth muscle cell,0.039592981388183526,0.143335210953073
+Spleen,Kidney|epithelial cell of proximal tubule,0.036848897605036915,-0.28817921360038884
+Spleen,Kidney|fenestrated cell,0.0330828970721916,0.04378716742532014
+Spleen,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03486941477310809,0.043754959133043336
+Spleen,Kidney|kidney proximal convoluted tubule epithelial cell,0.03288783524629447,0.24744183785583126
+Spleen,Heart|coronary vascular endothelial cell,0.03297042051584776,0.14635279434155876
+Spleen,Heart|fibroblast,0.0350977096540923,0.13277366909337288
+Spleen,Brain_Myeloid|microglial cell,0.03297121680036507,0.007543958471214367
+Spleen,Brain_NonMyeloid|astrocyte,0.03374695974693,0.2021780870285451
+Spleen,Brain_NonMyeloid|brain pericyte,0.037867122464996225,0.03319341727334322
+Spleen,Brain_NonMyeloid|endothelial cell,0.03278231082117933,0.12070333553942987
+Spleen,Brain_NonMyeloid|neuron,0.0353759564740745,0.09958025182002966
+Spleen,Brain_NonMyeloid|oligodendrocyte,0.03413007021986257,0.19614292025157357
+Spleen,Brain_NonMyeloid|oligodendrocyte precursor cell,0.032426191673989316,-0.22631875413643104
+Stomach,Liver|Kupffer cell,0.03590384695354665,-0.24816348039187258
+Stomach,Liver|NK cell,0.03446280861387509,0.17075468834303156
+Stomach,Liver|endothelial cell of hepatic sinusoid,0.03566243197428444,0.16392450080931031
+Stomach,Liver|hepatocyte,0.03613868468213925,0.3210188140848994
+Stomach,Lung|alveolar macrophage,0.03794161941782553,0.08879243793837642
+Stomach,Lung|bronchial smooth muscle cell,0.03915397955917701,0.17530814669884576
+Stomach,Lung|classical monocyte,0.03555639874799301,0.25499366792559386
+Stomach,Lung|non-classical monocyte,0.03766827571915338,-0.03187420849069923
+Stomach,Muscle|B cell,0.03206162087008176,-0.34833956421978446
+Stomach,Muscle|T cell,0.034175724451166144,-0.24816348039187258
+Stomach,Muscle|endothelial cell,0.037272888044002694,0.09789935465000478
+Stomach,Muscle|macrophage,0.03498744412152322,-0.30735843901745685
+Stomach,Muscle|mesenchymal stem cell,0.033921800790160724,0.015937104245349616
+Stomach,Muscle|skeletal muscle satellite cell,0.03605530165627339,0.2641005846372222
+Stomach,Muscle|smooth muscle cell,0.036107924130805644,0.3187420849069923
+Stomach,Kidney|epithelial cell of proximal tubule,0.035225063972422734,0.40298106448955456
+Stomach,Kidney|fenestrated cell,0.034449667425743694,-0.027320750134885052
+Stomach,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.036309661025139287,0.3847672310662978
+Stomach,Kidney|kidney proximal convoluted tubule epithelial cell,0.037208057895454415,0.08423897958256225
+Stomach,Heart|coronary vascular endothelial cell,0.033759364295599656,-0.013660375067442526
+Stomach,Heart|fibroblast,0.03474682539984078,0.011383645889535438
+Stomach,Brain_Myeloid|microglial cell,0.03504045102736766,-0.015937104245349616
+Stomach,Brain_NonMyeloid|astrocyte,0.03728199958041762,0.006830187533721263
+Stomach,Brain_NonMyeloid|brain pericyte,0.033158005362126305,0.14343393820814654
+Stomach,Brain_NonMyeloid|endothelial cell,0.032900669388736085,0.03187420849069923
+Stomach,Brain_NonMyeloid|neuron,0.03809902477374522,-0.311911897373271
+Stomach,Brain_NonMyeloid|oligodendrocyte,0.03808452510335973,0.40298106448955456
+Stomach,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03666593501803892,0.11611318807326147
+Superior_temporal_gyrus,Liver|Kupffer cell,0.03615682021764603,0.4722486813129633
+Superior_temporal_gyrus,Liver|NK cell,0.03463819128799063,0.10021192176402405
+Superior_temporal_gyrus,Liver|endothelial cell of hepatic sinusoid,0.03623945683599794,0.07641159034506832
+Superior_temporal_gyrus,Liver|hepatocyte,0.03664549713544178,0.2192135788588026
+Superior_temporal_gyrus,Lung|alveolar macrophage,0.03569857819612485,-0.07515894132301802
+Superior_temporal_gyrus,Lung|bronchial smooth muscle cell,0.037903720011003984,-0.13403344535938214
+Superior_temporal_gyrus,Lung|classical monocyte,0.03415238071783298,-0.10647516687427554
+Superior_temporal_gyrus,Lung|non-classical monocyte,0.03596460426398636,0.32944669279922906
+Superior_temporal_gyrus,Muscle|B cell,0.03302391649107887,-0.45972219109246026
+Superior_temporal_gyrus,Muscle|T cell,0.03803786444398124,0.07390629230096772
+Superior_temporal_gyrus,Muscle|endothelial cell,0.0385302283627078,-0.06137980208046472
+Superior_temporal_gyrus,Muscle|macrophage,0.035189728776229216,-0.11148576296247674
+Superior_temporal_gyrus,Muscle|mesenchymal stem cell,0.03397416094242659,-0.033821523595358116
+Superior_temporal_gyrus,Muscle|skeletal muscle satellite cell,0.034515922225155454,0.025052980441006012
+Superior_temporal_gyrus,Muscle|smooth muscle cell,0.03845609356141184,-0.051358609904062325
+Superior_temporal_gyrus,Kidney|epithelial cell of proximal tubule,0.037591614526637895,0.28435132800541824
+Superior_temporal_gyrus,Kidney|fenestrated cell,0.0354785137433047,0.12401225318297976
+Superior_temporal_gyrus,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.039286130196006484,0.011273841198452704
+Superior_temporal_gyrus,Kidney|kidney proximal convoluted tubule epithelial cell,0.037077008503984765,0.48226987348936573
+Superior_temporal_gyrus,Heart|coronary vascular endothelial cell,0.031247237671113398,-0.11649635905067796
+Superior_temporal_gyrus,Heart|fibroblast,0.0348026061006243,-0.19666589646189717
+Superior_temporal_gyrus,Brain_Myeloid|microglial cell,0.03453675543847509,0.5887450403636413
+Superior_temporal_gyrus,Brain_NonMyeloid|astrocyte,0.03395688110438359,0.04008476870560962
+Superior_temporal_gyrus,Brain_NonMyeloid|brain pericyte,0.03422828668602421,0.14405463753578457
+Superior_temporal_gyrus,Brain_NonMyeloid|endothelial cell,0.03296616909107895,-0.005010596088201202
+Superior_temporal_gyrus,Brain_NonMyeloid|neuron,0.03944436387074655,-0.2469232047100806
+Superior_temporal_gyrus,Brain_NonMyeloid|oligodendrocyte,0.03540517136472207,-0.18038145917524326
+Superior_temporal_gyrus,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03485209823388241,-0.26931953974081463
+Supramarginal_gyrus,Liver|Kupffer cell,0.03294481651793174,0.5366848351173134
+Supramarginal_gyrus,Liver|NK cell,0.035511510605777084,0.1715178339034713
+Supramarginal_gyrus,Liver|endothelial cell of hepatic sinusoid,0.03200978090658222,-0.09221388919541466
+Supramarginal_gyrus,Liver|hepatocyte,0.03944477210212738,0.018442777839082932
+Supramarginal_gyrus,Lung|alveolar macrophage,0.03606875880559566,0.15123077828048007
+Supramarginal_gyrus,Lung|bronchial smooth muscle cell,0.035798185246771634,-0.17705066725519616
+Supramarginal_gyrus,Lung|classical monocyte,0.03535450165535862,0.3227486121839514
+Supramarginal_gyrus,Lung|non-classical monocyte,0.03226408719569663,-0.10512383368277273
+Supramarginal_gyrus,Muscle|B cell,0.03502859127233216,-0.5016435572230558
+Supramarginal_gyrus,Muscle|T cell,0.034239047576473475,0.07745966692414832
+Supramarginal_gyrus,Muscle|endothelial cell,0.03716198760744248,0.5071763905747807
+Supramarginal_gyrus,Muscle|macrophage,0.03340094074306348,-0.4795122238161562
+Supramarginal_gyrus,Muscle|mesenchymal stem cell,0.034929314216612245,0.20840338958163715
+Supramarginal_gyrus,Muscle|skeletal muscle satellite cell,0.03831971929514251,0.6049231131219203
+Supramarginal_gyrus,Muscle|smooth muscle cell,0.03564688596035023,0.031352722326440985
+Supramarginal_gyrus,Kidney|epithelial cell of proximal tubule,0.03597292492631585,0.39836400132419136
+Supramarginal_gyrus,Kidney|fenestrated cell,0.028974177359878974,0.39836400132419136
+Supramarginal_gyrus,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03939614559153475,-0.20471483401382057
+Supramarginal_gyrus,Kidney|kidney proximal convoluted tubule epithelial cell,0.04033355139345299,-0.09036961141150639
+Supramarginal_gyrus,Heart|coronary vascular endothelial cell,0.03546695963691766,-0.10512383368277273
+Supramarginal_gyrus,Heart|fibroblast,0.03588449997102806,-0.5588161685242129
+Supramarginal_gyrus,Brain_Myeloid|microglial cell,0.0387911889296884,0.24344466747589474
+Supramarginal_gyrus,Brain_NonMyeloid|astrocyte,0.028397219976538088,0.41625646389522886
+Supramarginal_gyrus,Brain_NonMyeloid|brain pericyte,0.034449967571763954,-0.1622964449839298
+Supramarginal_gyrus,Brain_NonMyeloid|endothelial cell,0.03450903684360766,0.24528894525980302
+Supramarginal_gyrus,Brain_NonMyeloid|neuron,0.0450594645551616,-0.40942966802764114
+Supramarginal_gyrus,Brain_NonMyeloid|oligodendrocyte,0.037886943914157326,0.741399669131134
+Supramarginal_gyrus,Brain_NonMyeloid|oligodendrocyte precursor cell,0.036755019622697185,-0.49057789051960604
+Thymus,Liver|Kupffer cell,0.035462417237640896,0.6338404051574521
+Thymus,Liver|NK cell,0.04261791196155296,-0.17411821406499178
+Thymus,Liver|endothelial cell of hepatic sinusoid,0.03281068899347911,0.5274068411289179
+Thymus,Liver|hepatocyte,0.03417929728950541,-0.18915000232959536
+Thymus,Lung|alveolar macrophage,0.03784005616048644,0.2016764925500984
+Thymus,Lung|bronchial smooth muscle cell,0.03436780779176594,0.58373444427544
+Thymus,Lung|classical monocyte,0.036644574710720364,-0.4622274891365609
+Thymus,Lung|non-classical monocyte,0.03317316949047456,-0.3595102693284362
+Thymus,Muscle|B cell,0.04346828216499285,-0.25428775147621097
+Thymus,Muscle|T cell,0.0449422162076165,-0.32694139475512846
+Thymus,Muscle|endothelial cell,0.03310481272036796,0.14154933949168394
+Thymus,Muscle|macrophage,0.04429848027266975,-0.10146457078607433
+Thymus,Muscle|mesenchymal stem cell,0.038018965133289506,-0.09269602763172224
+Thymus,Muscle|skeletal muscle satellite cell,0.03290710232139939,0.3995950380340459
+Thymus,Muscle|smooth muscle cell,0.033431506657858996,0.6238192129810497
+Thymus,Kidney|epithelial cell of proximal tubule,0.03852877061158338,-0.2906145731156697
+Thymus,Kidney|fenestrated cell,0.03188520331585593,0.546154973613931
+Thymus,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03689130790780166,0.09895927274197373
+Thymus,Kidney|kidney proximal convoluted tubule epithelial cell,0.03480870306517689,0.12275960416092944
+Thymus,Heart|coronary vascular endothelial cell,0.0340461009808996,-0.5423970265477801
+Thymus,Heart|fibroblast,0.03418456462539996,-0.10647516687427554
+Thymus,Brain_Myeloid|microglial cell,0.0358968338101592,-0.28560397702746854
+Thymus,Brain_NonMyeloid|astrocyte,0.03284230889111237,-0.043842715771760514
+Thymus,Brain_NonMyeloid|brain pericyte,0.0306306822116841,0.4146268262986495
+Thymus,Brain_NonMyeloid|endothelial cell,0.028466972035425687,-0.29643318738037594
+Thymus,Brain_NonMyeloid|neuron,0.03435373371599065,-0.43216391260735365
+Thymus,Brain_NonMyeloid|oligodendrocyte,0.03383841053865832,-0.5085755029524219
+Thymus,Brain_NonMyeloid|oligodendrocyte precursor cell,0.036359119176431656,-0.3845632497694423
+Thyroid_gland,Liver|Kupffer cell,0.032849961859183985,-0.01698061825179273
+Thyroid_gland,Liver|NK cell,0.036639795238228315,0.5631905053511256
+Thyroid_gland,Liver|endothelial cell of hepatic sinusoid,0.03341476643616445,0.15282556426613456
+Thyroid_gland,Liver|hepatocyte,0.039091677677444106,-0.09905360646879093
+Thyroid_gland,Lung|alveolar macrophage,0.03678377288643717,0.2518791707349255
+Thyroid_gland,Lung|bronchial smooth muscle cell,0.03740331611371884,-0.44715628063054186
+Thyroid_gland,Lung|classical monocyte,0.03445143489964511,-0.13301484297237637
+Thyroid_gland,Lung|non-classical monocyte,0.034494836310213425,-0.47828741409216186
+Thyroid_gland,Muscle|B cell,0.038606245959895265,0.7895987487083619
+Thyroid_gland,Muscle|T cell,0.03603404004961015,0.7726181304565692
+Thyroid_gland,Muscle|endothelial cell,0.038948241436490685,-0.38489401370730186
+Thyroid_gland,Muscle|macrophage,0.02873791442678703,0.7481756236662597
+Thyroid_gland,Muscle|mesenchymal stem cell,0.04127830746855046,-0.31980164374209635
+Thyroid_gland,Muscle|skeletal muscle satellite cell,0.03115440444792339,-0.16697607947596182
+Thyroid_gland,Muscle|smooth muscle cell,0.03438280867444063,-0.1811265946857891
+Thyroid_gland,Kidney|epithelial cell of proximal tubule,0.036657115254218955,0.20376741902151277
+Thyroid_gland,Kidney|fenestrated cell,0.031786026402816255,0.16980618251792728
+Thyroid_gland,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.042619963891849015,-0.3679133954555091
+Thyroid_gland,Kidney|kidney proximal convoluted tubule epithelial cell,0.03545888173871651,-0.13584494601434183
+Thyroid_gland,Heart|coronary vascular endothelial cell,0.03448822765053161,-0.028301030419654545
+Thyroid_gland,Heart|fibroblast,0.034504419379667146,0.005660206083930909
+Thyroid_gland,Brain_Myeloid|microglial cell,0.035223675458738515,0.11886432776254911
+Thyroid_gland,Brain_NonMyeloid|astrocyte,0.037883732013444166,-0.28018020115458003
+Thyroid_gland,Brain_NonMyeloid|brain pericyte,0.03086941468506307,0.24621896465099458
+Thyroid_gland,Brain_NonMyeloid|endothelial cell,0.032544682959460496,-0.19244700685365093
+Thyroid_gland,Brain_NonMyeloid|neuron,0.041070995841573046,-0.6254527722743655
+Thyroid_gland,Brain_NonMyeloid|oligodendrocyte,0.03376013032188057,-0.35850081967341607
+Thyroid_gland,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03886121051730766,-0.534889474931471
+Uterus,Liver|Kupffer cell,0.035792825035672625,0.26089544385097685
+Uterus,Liver|NK cell,0.039001243561662284,0.6944963223638679
+Uterus,Liver|endothelial cell of hepatic sinusoid,0.04380801657129061,0.32703795074277375
+Uterus,Liver|hepatocyte,0.03252664054337208,-0.08819000918906258
+Uterus,Lung|alveolar macrophage,0.03835907576399324,0.4446246296615239
+Uterus,Lung|bronchial smooth muscle cell,0.040926800705848705,0.2866175298644534
+Uterus,Lung|classical monocyte,0.03237431578392006,-0.7349167432421883
+Uterus,Lung|non-classical monocyte,0.03691597456520009,-0.060630631317480525
+Uterus,Muscle|B cell,0.03552924659136637,0.42257712736425823
+Uterus,Muscle|T cell,0.029430096292995724,0.6270766636664974
+Uterus,Muscle|endothelial cell,0.037778396992139626,-0.3362244100333011
+Uterus,Muscle|macrophage,0.027255173991246086,0.35859222702336363
+Uterus,Muscle|mesenchymal stem cell,0.03735115504864658,-0.7679879966880867
+Uterus,Muscle|skeletal muscle satellite cell,0.03673806557082748,-0.3196887833103519
+Uterus,Muscle|smooth muscle cell,0.03951180630637205,-0.0036745837162109416
+Uterus,Kidney|epithelial cell of proximal tubule,0.03798963775679464,0.22966148226318384
+Uterus,Kidney|fenestrated cell,0.04008724237389608,0.48688234239794964
+Uterus,Kidney|kidney loop of Henle thick ascending limb epithelial cell,0.03770533931410711,-0.5456756818573247
+Uterus,Kidney|kidney proximal convoluted tubule epithelial cell,0.031656651451927226,-0.6099808968910162
+Uterus,Heart|coronary vascular endothelial cell,0.03310976777826558,-0.20945127182402362
+Uterus,Heart|fibroblast,0.03535488054259955,-0.19291564510107442
+Uterus,Brain_Myeloid|microglial cell,0.031853606368668054,0.36929566347919957
+Uterus,Brain_NonMyeloid|astrocyte,0.03319041397547029,-0.2314987741212893
+Uterus,Brain_NonMyeloid|brain pericyte,0.035130073225612485,-0.0808408417566407
+Uterus,Brain_NonMyeloid|endothelial cell,0.03135467380953673,0.021147746721890678
+Uterus,Brain_NonMyeloid|neuron,0.037527859990270286,-0.31233961587793
+Uterus,Brain_NonMyeloid|oligodendrocyte,0.03563885911312815,0.0055118755743164115
+Uterus,Brain_NonMyeloid|oligodendrocyte precursor cell,0.03610216097517017,-0.7900354989853523
