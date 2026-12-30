@@ -1,0 +1,2 @@
+seed,wall_min,epochs,top5_dims,corr_top5
+1,76.3,200.0,"[np.int64(2), np.int64(4), np.int64(10), np.int64(3), np.int64(1)]","[-0.641, 0.381, 0.363, -0.282, 0.215]"

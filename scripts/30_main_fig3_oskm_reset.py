@@ -10,8 +10,8 @@ DIR = r"D:\code\bioinformatics\repro"
 FIG = rf"{DIR}\figures"
 
 fig = plt.figure(figsize=(13.5, 10.2), dpi=110)
-outer = gs.GridSpec(2, 2, figure=fig, hspace=0.30, wspace=0.22,
-                    left=0.07, right=0.97, top=0.97, bottom=0.05)
+outer = gs.GridSpec(2, 2, figure=fig, hspace=0.34, wspace=0.24,
+                    left=0.07, right=0.97, top=0.90, bottom=0.05)
 
 # a A 轴复位类型条形
 ax_a = fig.add_subplot(outer[0, 0])
@@ -22,7 +22,7 @@ ax_a.set_title("a  A-axis shift toward young by cell type",
 # b 安全窗口
 ax_b = fig.add_subplot(outer[0, 1])
 ax_b.imshow(Image.open(rf"{FIG}\fig_safe_window_v1.png")); ax_b.axis("off")
-ax_b.set_title("b  Safe window: A-reset达标 & identity cost < 0.5 SD",
+ax_b.set_title("b  Operational window (cohort-internal)",
                fontweight="bold", fontsize=10, loc="left", pad=3)
 
 # c 通路级 IFN 复位（从 signatures_diff 重画）
@@ -45,6 +45,6 @@ ax_d.set_title("d  Conserved candidate targets (MHC-II / IFN)",
                fontweight="bold", fontsize=10, loc="left", pad=3)
 
 fig.suptitle("Fig 3 | Transient OSKM pulses reset aging drift while preserving identity",
-             fontsize=13, fontweight="bold", y=0.995)
+             fontsize=13, fontweight="bold", y=0.985)
 fig.savefig(rf"{FIG}\main_fig3_oskm_reset.png", dpi=160, bbox_inches="tight")
 print("main_fig3 saved")

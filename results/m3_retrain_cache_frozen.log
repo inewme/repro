@@ -1,0 +1,30 @@
+﻿trainset: (22770, 3000)
+INFO     File D:\code\bioinformatics\repro\models\m_axis_kidney_v2\model.pt     
+         already downloaded                                                     
+INFO     Found 100.0% reference vars in query data.                             
+INFO     File D:\code\bioinformatics\repro\models\m_axis_kidney_v2\model.pt     
+         already downloaded                                                     
+python.exe : D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\data\fields\_base_field.py:63: UserWarning: 
+adata.layers[counts] does not contain unnormalized count data. Are you sure this is what you want?
+所在位置 行:15 字符: 881
++ ... M = 'dumb'; & "D:\program\bioinformaticsEnv\envs\mptr\python.exe" -u  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\program\bioi... what you want?:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  self.validate_field(adata)
+参考 latent: (22770, 15)
+冻结模型重编码 top-5 复核: [np.int64(0), np.int64(3), np.int64(10), np.int64(8), np.int64(1)]（冻结 [0, 3, 10, 8, 1]）, top1 |corr| = 0.557
+冻结 train latent 已缓存: D:\code\bioinformatics\repro\data\processed\m3_frozen_train_latent.npz
+INFO     File D:\code\bioinformatics\repro\models\_tmp_save_test\model.pt       
+         already downloaded                                                     
+D:\program\bioinformaticsEnv\envs\mptr\Lib\site-packages\scvi\data\fields\_base_field.py:63: UserWarning: adata.layers[
+counts] does not contain unnormalized count data. Are you sure this is what you want?
+  self.validate_field(adata)
+save/reload 冒烟测试: latent 一致 = True
+seed0 Mmean Spearman vs 冻结: 口径A(各自top5均值)=0.5450 口径B(冻结维度均值)=0.3518（审计值 0.545 → A 口径）
+dualaxis: (21068, 16069), TMS_kidney=12037, strata=11
+冻结 dualaxis Mmean 方向核验: Spearman(Mmean, age_num) = 0.1833
+冻结 dualaxis M 坐标 A-500 加权 rho 复核 = 0.2697（68b 0.270）
+seed0 指标行已写 results/m3_seed0_retrain_metrics.csv （asig_weighted_rho 空缺：模型未持久化，如实缺省）
+cache-frozen 总耗时 1.0 min

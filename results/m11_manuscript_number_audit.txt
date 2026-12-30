@@ -1,0 +1,39 @@
+M11: main-manuscript number audit against frozen result tables
+manuscript: D:\code\bioinformatics\repro\docs\paper_nc_submission.md
+checks: 35; PASS: 35; FAIL: 0
+
+[PASS] a_heldout_avg_tie    expected=+0.27 | actual=0.2697 | claim=PASS | source=results/m2_asig_stratified.csv
+[PASS] a_heldout_argsort    expected=+0.30 | actual=0.2957 | claim=PASS | source=results/m2_asig_stratified.csv
+[PASS] a_nested_heldout     expected=0.213 (+/- 0.135) | actual=0.213 (+/- 0.135) | claim=PASS | source=results/m1_nested_selection.csv
+[PASS] sm_kidney            expected=4/10 | actual=4/10 | claim=PASS | source=results/sm_anchor_kidney_v1.csv
+[PASS] sm_liver_projected   expected=5/6 | actual=5/6 | claim=PASS | source=results/gse171993_liver_mcoord.csv
+[PASS] sm_liver_intrinsic   expected=6/6 | actual=6/6 | claim=PASS | source=results/m8_intrinsic_gradient_liver.csv
+[PASS] sm_heart             expected=6/6 | actual=6 estimable | claim=PASS | source=results/heart_sm_anchor_v1.csv
+[PASS] m_retrain_overlap    expected=2/5, 3/5, 2/5 | actual=2/3/2 | claim=PASS | source=results/m3_retrain_all_seeds_summary.csv
+[PASS] m_retrain_top1       expected=0.555-0.642 vs 0.557 | actual=0.5549-0.6415 vs 0.557 | claim=PASS | source=results/m3_retrain_all_seeds_summary.csv
+[PASS] m_retrain_asig       expected=0.2675-0.2767 vs 0.2697 | actual=0.2675-0.2767 vs 0.2697 | claim=PASS | source=results/m3_retrain_all_seeds_summary.csv
+[PASS] m_escape             expected=D0 1.41, D8 3.63, iPSC 3.35, thr 0.67 | actual=1.41, 3.63, 3.35, 0.67 | claim=PASS | source=results/m_escape_gse106340.csv
+[PASS] svz_8_of_9           expected=8/9 | actual=8/9 | claim=PASS | source=results/reprogram_a_axis_brain_v1.csv
+[PASS] svz_microglia        expected=p=1.2e-15, shift 0.35 | actual=p=1.17e-15, shift=0.352 | claim=PASS | source=results/reprogram_a_axis_brain_v1.csv
+[PASS] svz_progenitors      expected=+3.6 SD | actual=3.613 | claim=PASS | source=results/reprogram_a_axis_brain_v1.csv
+[PASS] svz_neuron           expected=negative shift | actual=-3.661 | claim=PASS | source=results/reprogram_a_axis_brain_v1.csv
+[PASS] svz_safe_window      expected=7/11 | actual=7/11 | claim=PASS | source=results/score_system_v1.csv
+[PASS] svz_per_mouse        expected=6/9; microglia p=0.0022 | actual=6/9; p=0.0022 | claim=PASS | source=results/m2b_animal_level_svz.csv
+[PASS] svz_ifn              expected=delta +0.010, p=4.6e-17 | actual=delta 0.010, p=4.65e-17 | claim=PASS | source=results/gse224438_signatures_diff.csv
+[PASS] svz_proliferation    expected=delta +0.048, p=1.6e-20 | actual=delta 0.048, p=1.59e-20 | claim=PASS | source=results/gse224438_signatures_diff.csv
+[PASS] svz_senescence       expected=p=0.79 | actual=0.788 | claim=PASS | source=results/gse224438_signatures_diff.csv
+[PASS] svz_lane_audit       expected=10/11, no reversals | actual=10/11, reversals=0 | claim=PASS | source=results/m4_lane_robust_reset.csv
+[PASS] blind_reset          expected=0/5 and 0/7 | actual=0/5 and 0/7 | claim=PASS | source=results/blindtest_wholebody_v1.csv
+[PASS] blind_pmin           expected=0.069 | actual=0.0689 | claim=PASS | source=results/blindtest_wholebody_v1.csv
+[PASS] four_f               expected=4/4, cost 0.85-2.86, shift 0.86-1.71 | actual=4/4, cost 0.85-2.86, shift 0.86-1.71 | claim=PASS | source=results/gse144600_liver_validation.csv
+[PASS] perturb_calls        expected=371; 42 safe; 6 break; 323 no reset; 4 validated | actual=371; 42; 6; 323; 4 | claim=PASS | source=results/perturbseq_tf_framework_map.csv
+[PASS] perturb_null         expected=expected 9.2, p=0.001, precision 78% | actual=expected 9.23, p=0.0010, precision 78.03% | claim=PASS | source=results/m8b_safe_window_fdr_summary.txt
+[PASS] gtex                 expected=46; 15 pos; 5 neg; 26/46; 12/15; brain 11/11/9 | actual=46; 15; 5; 26/46; 12/15; 11/11/9 | claim=PASS | source=results/gtex_tissue_rhos.csv; m7_gtex_positive_units_batch_audit.csv; gtex_brain_regions.csv
+[PASS] macaque              expected=32; 26/32 pos; 14 sig | actual=32; 26/32; 14 | claim=PASS | source=results/task47_tissue_rhos.csv
+[PASS] plasma_mhc2          expected=z=9.5, p=7.5e-22, 5/5 q<0.05 | actual=z=9.54, p=7.51e-22, n_q=5 | claim=PASS | source=results/plasma_proteome_axis_summary.csv
+[PASS] human_pfc            expected=423 donors; microglia z=2.93 p=3.4e-3 | actual=423 donors (summary); z=2.93, p=0.0034 | claim=PASS | source=results/gse291605human_pfc_myeloid_aging.csv
+[PASS] wholebrain           expected=31 donors; microglia 0.73 p=2.8e-4; astro 0.59 p=4.6e-3 | actual=31 donors; 0.727 p=2.81e-04; 0.593 p=4.63e-03 | claim=PASS | source=results/gse291605_wholebrain_ct_aging.csv
+[PASS] methylome            expected=A axis p=3.7e-5; meth age p=1.8e-7; cross rho=0.83 | actual=A p=3.75e-05; age p=1.82e-07; cross rho=0.831 p=1.96e-05; clock1 rho=0.827 | claim=PASS | source=results/methylation_pairing_gse295416.csv; clock_bridge_tests.csv
+[PASS] prediction_matrix    expected=11 supported, 5 partial, 5 falsified/undecidable | actual=11, 5, 5 | claim=PASS | source=results/prediction_matrix.csv
+[PASS] natural_anchor       expected=2.0x; 2.2x; 1.4x; 3/11 | actual=2.03x; 2.23x; 1.44x; 3/11 | claim=PASS | source=results/a2_threshold_natural_variation.csv
+[PASS] brain_signature_sensitivity expected=12 tested; 4-9 youngward; neuron oldward; rho 0.965 | actual=12 tested; 4-9 youngward; neuron shifts -3.661 to -0.573; corr=0.965 | claim=PASS | source=results/m12_brain_signature_sensitivity_summary.csv; m12_..._shift_corr.csv

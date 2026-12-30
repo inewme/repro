@@ -14,7 +14,7 @@ IMR90 传代程序三个不同对象间混用；本表盘点论文全部签名�
 
 | 对象 | 构造 | 规模 | 语义 | 数据/文件 |
 |---|---|---|---|---|
-| **A-500 单细胞签名** | TMS kidney 单细胞，M/ct/src 残差化后 age Spearman，top500 up/dn | 1,000 基因（up 500 + dn 500） | 单细胞 A 轴读出（SVZ 主分析的 A-reset 读数） | `a_axis_signature_v3.csv` |
+| **A-500 单细胞签名** | TMS kidney 单细胞，M/ct/src 残差化后 age Spearman，top500 up/dn | 1,000 基因（up 500 + dn 500） | 单细胞 A 轴读出（A 轴构建、held-out 验证、retrain 稳定性、盲测探索性重打分；SVZ 主分析用脑衰老签名 top200，非本对象） | `a_axis_signature_v3.csv` |
 | **pan-organ bulk core** | MACA bulk 17 器官 top300 → K=3 无反向规则 | 590 基因（up 363 / dn 227） | 组成敏感的 bulk 跨物种探针（GTEx P18 / 猕猴 P21 / CR 等预注册终点） | `panorgan_core_shell.csv` |
 | **IMR90 传代程序** | GSE201710 IMR90 GFP 时程 D20–125，passage Spearman top200 | 400 基因（up 200 + dn 200） | 人复制性衰老读出（Perturb-seq R_rej、LINCS） | `imr90_aging_signature.csv` |
 
@@ -30,8 +30,8 @@ IMR90 传代程序三个不同对象间混用；本表盘点论文全部签名�
   "几乎无重叠"（sc core up 15/16 为 17000xx-Rik 检出伪影，已在论文披露）。
 
 **结论**：GTEx P18 / 猕猴 P21 批次敏感性与保守性主张使用的是 bulk core
-（组成敏感），SVZ 主分析使用的是 A-500（单细胞），IMR90 使用的是传代
-程序——三个对象互不替代，后续行文与图注须按本表命名。
+（组成敏感），SVZ 主分析使用的是脑衰老签名（TMS brain，top200；见 Brain200 行），
+IMR90 使用的是传代程序——三个对象互不替代，后续行文与图注须按本表命名。
 
 ## 二、轴基因集的多个冻结版本（一词多用的另一来源）
 

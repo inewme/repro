@@ -146,12 +146,12 @@ OBJS = [
     dict(id="A500", name="A-500 单细胞签名", species="mouse",
          data="TMS kidney droplet 单细胞（1–30m）；M/ct/src 残差化后逐基因 age Spearman（scripts/09_a_axis.py）",
          rule="文件存全量 4,022 基因 rho_resid_age；打分口径取 rho 最高 500（up）+ 最低 500（dn）（23/53 脚本；人转移另用 top200，54 脚本）",
-         usage="单细胞 A 轴读出：SVZ 主分析 A-reset（GSE224438 等）、GSE153562 held-out、clock benchmark（23）、bulk GSE167665/胰腺 OSKM（53）、人验证映射（54）",
+         usage="单细胞 A 轴读出：A 轴构建与 TMS 内 held-out 验证、GSE153562 held-out、clock benchmark（23）、bulk GSE167665/胰腺 OSKM（53）、人验证映射（54）、盲测探索性重打分（77）",
          source="results/a_axis_signature_v3.csv", loader=load_a500),
     dict(id="Brain200", name="脑衰老签名", species="mouse",
          data="TMS brain FACS（myeloid+nonmyeloid，3/18/24m）；log1p 后 ct/src one-hot 残差化逐基因 age Spearman（scripts/12_reprogram_brain.py）",
          rule="文件存全量 4,026 基因；top200 up + top200 dn",
-         usage="跨物种转移与全身体盲测（48/49）、SM 年轻化指标（17）、干预定量（46）、GSE106340 动力学（59）、IMR90 同源探针（59b）、性分层（50）",
+         usage="靶向 SVZ 队列（12/17/69/76）与全身体盲测（48/49）、SM 年轻化指标（17）、干预定量（46）、GSE106340 动力学（59）、IMR90 同源探针（59b）、性分层（50）",
          source="results/brain_aging_signature.csv", loader=load_brain200),
     dict(id="MacaBrain200", name="MACA 脑签名", species="mouse",
          data="MACA bulk Brain（FACS bulk）；log2CPM、mean-logCPM>1 过滤、age Spearman（scripts/27_human_snrna_aging_validation.py）",
@@ -387,7 +387,7 @@ IMR90 传代程序三个不同对象间混用；本表盘点论文全部签名�
 
 | 对象 | 构造 | 规模 | 语义 | 数据/文件 |
 |---|---|---|---|---|
-| **A-500 单细胞签名** | TMS kidney 单细胞，M/ct/src 残差化后 age Spearman，top500 up/dn | 1,000 基因（up 500 + dn 500） | 单细胞 A 轴读出（SVZ 主分析的 A-reset 读数） | `a_axis_signature_v3.csv` |
+| **A-500 单细胞签名** | TMS kidney 单细胞，M/ct/src 残差化后 age Spearman，top500 up/dn | 1,000 基因（up 500 + dn 500） | 单细胞 A 轴读出（A 轴构建、held-out 验证、retrain 稳定性、盲测探索性重打分；SVZ 主分析用脑衰老签名 top200，非本对象） | `a_axis_signature_v3.csv` |
 | **pan-organ bulk core** | MACA bulk 17 器官 top300 → K=3 无反向规则 | 590 基因（up 363 / dn 227） | 组成敏感的 bulk 跨物种探针（GTEx P18 / 猕猴 P21 / CR 等预注册终点） | `panorgan_core_shell.csv` |
 | **IMR90 传代程序** | GSE201710 IMR90 GFP 时程 D20–125，passage Spearman top200 | 400 基因（up 200 + dn 200） | 人复制性衰老读出（Perturb-seq R_rej、LINCS） | `imr90_aging_signature.csv` |
 
@@ -403,8 +403,8 @@ IMR90 传代程序三个不同对象间混用；本表盘点论文全部签名�
   "几乎无重叠"（sc core up 15/16 为 17000xx-Rik 检出伪影，已在论文披露）。
 
 **结论**：GTEx P18 / 猕猴 P21 批次敏感性与保守性主张使用的是 bulk core
-（组成敏感），SVZ 主分析使用的是 A-500（单细胞），IMR90 使用的是传代
-程序——三个对象互不替代，后续行文与图注须按本表命名。
+（组成敏感），SVZ 主分析使用的是脑衰老签名（TMS brain，top200；见 Brain200 行），
+IMR90 使用的是传代程序——三个对象互不替代，后续行文与图注须按本表命名。
 
 ## 二、轴基因集的多个冻结版本（一词多用的另一来源）
 

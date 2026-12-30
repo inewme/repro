@@ -1,0 +1,15 @@
+{
+  "id": "williamhlq/task35b-spatial-v4",
+  "title": "task35b-spatial-v4",
+  "code_file": "task35b_spatial_v4.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "williamhlq/task35b-spatial"
+  ]
+}

@@ -1,0 +1,5 @@
+,brain_top100,brain_top200,brain_top500,maca_brain_top200
+brain_top100,1.0,0.629,0.573,0.636
+brain_top200,0.629,1.0,0.965,0.427
+brain_top500,0.573,0.965,1.0,0.483
+maca_brain_top200,0.636,0.427,0.483,1.0

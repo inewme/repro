@@ -31,7 +31,7 @@ from PIL import Image
 DIR = r"D:\code\bioinformatics\repro"
 RES = rf"{DIR}\results"
 FIG = rf"{DIR}\figures"
-SUB = rf"{DIR}\submission_NatureAging"
+SUB = FIG
 OUT = rf"{DIR}\figures_restructure"
 os.makedirs(OUT, exist_ok=True)
 
@@ -81,14 +81,19 @@ def new_fig4():
     # ---- b  20% escape threshold (redrawn from CSV, script 31) ----
     ax_b = fig.add_subplot(outer[0, 1])
     df = pd.read_csv(rf"{RES}\m_escape_gse106340.csv")
+    order = ["D0", "D2", "D4", "D6", "D8", "D9", "D10", "D11", "D12", "D16", "iPSC"]
+    pos = {t: i for i, t in enumerate(order)}
     for route, col in zip(["serum", "2i"], ["#c0392b", "#27ae60"]):
-        g = df[df["route"] == route]
-        ax_b.plot(g["tp"], g["escape_median"], marker="o", ms=5, lw=1.4,
+        g = df[df["route"] == route].copy()
+        g["x"] = g["tp"].map(pos)
+        g = g.sort_values("x")
+        ax_b.plot(g["x"], g["escape_median"], marker="o", ms=5, lw=1.4,
                   color=col, label=route)
     ax_b.axhline(0.67, color="#e67e22", ls="--", lw=1.0,
                  label="20% of iPSC displacement = 0.67 z")
     ax_b.axhline(1.41, color="#95a5a6", ls=":", lw=0.8,
                  label="D0 baseline dispersion")
+    ax_b.set_xticks(range(len(order)), order, rotation=35, ha="right", fontsize=6.5)
     ax_b.set_xlabel("reprogramming day")
     ax_b.set_ylabel("M-axis L2 from D0 centroid (z)")
     ax_b.legend(fontsize=6.5)
@@ -164,12 +169,10 @@ def new_fig4():
     ax_f = fig.add_subplot(outer[2, 1])
     imshow_panel(ax_f, rf"{FIG}\fig_parabiosis_celltype.png",
                  "f  Parabiosis: endothelial A-reset")
-    ax_g = fig.add_subplot(outer[3, 0])
+    ax_g = fig.add_subplot(outer[3, :])
     imshow_panel(ax_g, rf"{FIG}\fig_plasma_proteome_axis.png",
                  "g  Plasma proteome: MHC-II rises with age (Oh 2023)")
-    ax_h = fig.add_subplot(outer[3, 1])
-    imshow_panel(ax_h, rf"{FIG}\fig_clock_benchmark_tms.png",
-                 "h  ElasticNet clock \u2248 A-signature (TMS kidney)")
+    # panel h (ElasticNet clock benchmark) removed here: it duplicates Fig. 5d.
 
     fig.suptitle("Fig 4 | Intervention map \u2014 reprogramming boundary, "
                  "identity calibration and systemic interventions",
@@ -452,13 +455,13 @@ def new_fig6():
     ax_h.set_xlabel("Number of pre-registered predictions")
     tot = {vv: int((pm.verdict == vv).sum()) for vv in VCATS}
     ax_h.set_xlim(0, max(left) + 0.5)
-    ax_h.text(0.97, 0.93,
+    ax_h.text(0.97, 0.99,
               f"21 predictions: {tot['支持']} SUPPORTED / {tot['部分']} PARTIAL / "
               f"{tot['证伪/不可判定']} FALSIFIED\n"
               "falsifications include prospective cards (P19, P20) \u2014\n"
               "the framework discriminates, it does not confirm everything",
-              transform=ax_h.transAxes, fontsize=6.5, ha="right",
-              bbox=dict(boxstyle="round,pad=0.3", fc="white", ec="#999999",
+              transform=ax_h.transAxes, fontsize=6.0, ha="right", va="top",
+              bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="#999999",
                         alpha=0.9))
     ax_h.legend(fontsize=6.5, loc="lower right", framealpha=0.9)
     ax_h.set_title("h  Prediction matrix overview by framework layer",

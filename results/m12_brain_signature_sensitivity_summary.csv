@@ -1,0 +1,5 @@
+signature,signature_source,n_types_tested,n_significant,n_significant_youngward,n_youngward_all,neuron_shift,neuron_significant,top_youngward
+brain_top100,TMS brain residualized-age top100,12,5,4,9,-3.1496,True,proliferating;qNSC;opc;microglia
+brain_top200,TMS brain residualized-age top200 (primary),12,9,8,10,-3.6608,True,qNSC;proliferating;opc;astrocyte;neuroblast;microglia;endothelial;oligodendrocyte
+brain_top500,TMS brain residualized-age top500,12,8,7,11,-1.5173,True,qNSC;proliferating;opc;astrocyte;microglia;endothelial;neuroblast
+maca_brain_top200,MACA bulk brain age-Spearman top200,12,11,9,10,-0.5734,True,opc;mural;proliferating;endothelial;oligodendrocyte;qNSC;neuroblast;microglia;astrocyte

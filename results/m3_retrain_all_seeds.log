@@ -1,0 +1,8 @@
+﻿          version seed         top5_dims  overlap_with_frozen  jaccard_vs_frozen  top1_abs_corr  mcoord_spearman_vs_frozen_own_top5  mcoord_spearman_vs_frozen_frozendims  asig_weighted_rho wall_min epochs
+frozen(seed0_VAE)       [0, 3, 10, 8, 1]                    5             1.0000         0.5570                              1.0000                                1.0000             0.2697                
+    retrain_seed0    0 [14, 7, 10, 3, 4]                    2             0.2500         0.5622                              0.5450                                0.3518                NaN    141.8  200.0
+    retrain_seed1    1  [2, 4, 10, 3, 1]                    3             0.4286         0.6415                              0.2402                                0.3161             0.2767     76.3  200.0
+    retrain_seed2    2   [3, 4, 1, 9, 6]                    2             0.2500         0.5549                              0.3041                                0.3548             0.2675     72.5  200.0
+seed0 vs seed1: overlap=3/5, Jaccard=0.43, Mmean Spearman=0.1959
+seed0 vs seed2: overlap=2/5, Jaccard=0.25, Mmean Spearman=-0.0961
+seed1 vs seed2: overlap=3/5, Jaccard=0.43, Mmean Spearman=0.2457

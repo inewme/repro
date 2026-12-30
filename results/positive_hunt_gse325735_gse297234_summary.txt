@@ -1,0 +1,69 @@
+阳性探索（预注册 GSE325735 + GSE297234）结果汇总
+============================================================
+日期：2026-12-19
+预注册：results/preregistered_gse325735_positive_hunt.md
+        results/preregistered_gse297234_positive_hunt.md
+说明：两个数据集均为独立人成纤维细胞体系，用于检验 A 轴年轻向/identity/M；
+      不替代 P23 体内验证；结果按预注册口径如实报告，未调阈值。
+
+一、GSE325735（Plesa et al., Nat Aging 2026；人成纤维细胞 cDNA 过表达 + 小鼠 AAV-SRSF1）
+------------------------------------------------------------
+数据：人 807 样本；小鼠 32 样本（Brain/Heart/Liver/Spleen，4 GFP vs 4 SRSF1）。
+签名命中（人 upper / 鼠）：A_pan 291/363 up、203/227 dn（鼠 347/213）；
+  A_kid 441/423（鼠 481/476）；Mmat 471/453（鼠 491/478）；own 15/15；prog 14/14。
+
+1) WT 成纤维细胞供体年龄验证（n=31；仅 4 个供体年龄 29/69/86/94，含多 passage）：
+   A_pan rho=0.104 p=0.58（无）；A_kid rho=-0.373 p=0.039（方向相反）；Mmat rho=0.036 p=0.85。
+   结论：A_pan/A_kid 在该体外成纤维细胞体系中未通过供体年龄验证，跨体系可移植性不足。
+
+2) OSKM 3days vs 匹配 mTagBFP2（5 条细胞系，line-level）：
+   d_A_pan = +0.450 (p=0.0049, 5/5 为正=更老方向)
+   d_A_kid = +0.231 (p=0.0097, 5/5 为正)
+   d_Mmat  = +0.211 (p=0.0024)
+   identity_cost 高（own 明显下降、prog 上升；z 单位下均值 44 SD，量级受 z/小样本影响，方向明确）
+   判读：3 天持续 OSKM 未使 A 年轻向，反而向老/应激方向并伴随身份丢失；阴性/反向。
+
+3) SRSF1 3days vs 匹配 mTagBFP2（6 条细胞系，line-level）：
+   d_A_pan = +0.231 (p=0.0071, 6/6 为正)
+   d_A_kid = +0.047 (p=0.080, 5/6 为正)
+   d_Mmat  = +0.052 (p=0.217)
+   identity_cost 高（own 下降、prog 上升；z 单位均值 28 SD）
+   判读：未显示 A 年轻向或安全窗；阴性/反向。
+
+4) 小鼠 AAV8-SRSF1 vs AAV8-GFP（n=4 vs 4，Welch）：
+   Brain:  A_pan +0.135 p=.253; A_kid -0.031 p=.558; Mmat +0.015 p=.843
+   Heart:  A_pan -0.016 p=.955; A_kid +0.041 p=.681; Mmat +0.024 p=.758
+   Liver:  A_pan +0.145 p=.601; A_kid -0.085 p=.612; Mmat -0.022 p=.872
+   Spleen: A_pan +0.120 p=.205; A_kid -0.029 p=.773; Mmat +0.011 p=.819
+   判读：全部不显著，方向混合（A_pan 多为升高）；无阳性。
+
+5) 探索性 time-course（n=2/组，仅描述）：
+   OSKM M55(AG12657) 1d-ON: d_A_pan -0.246, d_A_kid -0.052；
+   1d-ON/8d-OFF: -0.161 / -0.217；1d-ON/16d-OFF: -0.150 / -0.113；
+   但 M67(AG16359) 1d-ON: d_A_pan -0.141, d_A_kid +0.088；1d-ON/8d-OFF: -0.116/+0.227；
+   跨线不一致、n 小，仅作探索性观察，不能作为阳性结论。
+   SRSF1 time-course 类似，部分短期点 A_pan 负向但 A_kid 不一致。
+
+6) 探索性全 3days 转基因组筛选（96 arms，仅探索）：
+   最负 A_pan：SLC2A13 -0.077 (p=.0067; A_kid -0.085 p=.0317; 6 lines) 但 identity_cost 4.45 SD；
+   SIRT1 -0.050 (p=.0369; identity_cost 5.69 SD)；SUMO1 -0.187 (p=.29; 3 lines)；
+   OSKM/SRSF1 位于最老方向端；未见强 safe-window 阳性因子。
+
+二、GSE297234（人成纤维细胞 Sendai OSKM，day 0/3/7/10；2 细胞系；pseudobulk）
+------------------------------------------------------------
+GM00731/GM23815 vs day0：d_A_pan day3 +0.61/+0.46、day7 -0.11/-0.01、day10 -0.16/-0.17；
+d_A_kid day3/7/10 均为正（+0.08~+0.27）；d_Mmat day3/7/10 均为正（+0.09~+0.55，向成熟而非幼稚）；
+own 下降、prog 上升（identity cost 明显）。
+判读：未见 A 年轻向安全窗；也未见预注册的“M 下降而 A 不动”动态独立性模式；阴性/不一致。
+
+三、总判读
+------------------------------------------------------------
+本轮按预注册检验的两个独立人成纤维细胞 OSKM/SRSF1 体系均未产生新的阳性支持：
+  - GSE325735 3 天 OSKM/SRSF1 使 A_pan/A_kid 向老方向移动并伴 identity cost，且 A 签名在该体系
+    未通过供体年龄验证，不能作为框架的阳性外部验证；
+  - GSE297234 Sendai OSKM 时程未见 A 年轻向，Mmat 反而升高，identity 下降；
+  - GSE325735 小鼠 AAV-SRSF1 各组织均不显著。
+因此不将这些结果写入 Note 9 作为阳性支持；如需保留，可作为“独立体外体系未复现 A 年轻向”
+的阴性边界记录（会削弱而非增强正面证据，建议仅在内部记录或审稿人要求时提供）。
+已有阳性仍以 SVZ targeted 队列（细胞级 8/9 类、IFN/增殖程序、per-mouse microglia q=0.015）、
+SM 锚点复制、泛器官 bulk core 与 Perturb-seq safe calls 为主；不再继续换签名/亚组找阳性。

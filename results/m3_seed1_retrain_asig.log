@@ -1,0 +1,21 @@
+﻿seed 1: top5=[2, 4, 10, 3, 1], 与冻结重叠 3/5, Jaccard=0.43, top1 |corr|=0.641
+seed 1: Mmean Spearman vs 冻结 (n=22770): A(各自top5)=0.2402, B(冻结维度)=0.3161
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed1\model.pt     
+         already downloaded                                                     
+INFO     Found 98.36666666666667% reference vars in query data.                 
+INFO     File D:\code\bioinformatics\repro\models\m3_retrain_seed1\model.pt     
+         already downloaded                                                     
+seed 1: A-500 签名分层加权 rho（重训 Mmean）= 0.2767（冻结 0.2697）
+selection csv: real_retrain_seed0 的 wall_min 已从秒修正为分钟
+python.exe : D:\code\bioinformatics\repro\scripts\73d_m3_retrain_asig.py:264: FutureWarning: The behavior of DataFrame 
+concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all
+-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the con
+cat operation.
+所在位置 行:15 字符: 2153
++ ... M = 'dumb'; & "D:\program\bioinformaticsEnv\envs\mptr\python.exe" -u  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\code\bioinfo...ncat operation.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  sel = pd.concat([sel, pd.DataFrame([{
+seed 1 指标已写 results/m3_seed1_retrain_metrics.csv，real_retrain_seed1 行已并入 selection csv

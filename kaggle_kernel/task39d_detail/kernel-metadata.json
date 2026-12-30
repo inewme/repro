@@ -1,0 +1,13 @@
+{
+  "id": "williamhlq/task39d-detail",
+  "title": "task39d-detail",
+  "code_file": "task39d_detail.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "williamhlq/task39-40-discovery",
+  "title": "task39-40-discovery",
+  "code_file": "task39_40_discovery.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

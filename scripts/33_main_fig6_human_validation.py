@@ -9,9 +9,9 @@ from PIL import Image
 DIR = r"D:\code\bioinformatics\repro"; FIG = rf"{DIR}\figures"; RES = rf"{DIR}\results"
 plt.rcParams["font.size"] = 8
 
-fig = plt.figure(figsize=(13.5, 10.2), dpi=110)
-outer = gs.GridSpec(2, 2, figure=fig, hspace=0.30, wspace=0.22,
-                    left=0.07, right=0.97, top=0.97, bottom=0.05)
+fig = plt.figure(figsize=(13.5, 10.6), dpi=110)
+outer = gs.GridSpec(2, 2, figure=fig, hspace=0.34, wspace=0.24,
+                    left=0.07, right=0.97, top=0.90, bottom=0.06)
 
 # a 人 PFC 微胶鼠签名年龄上行
 ax_a = fig.add_subplot(outer[0, 0])
@@ -38,7 +38,7 @@ ax_b.bar(["IFN axis", "MHC-II axis", "Candidate targets"],
          [0.98, 0.93, 0.83], color=["#c0392b", "#e67e22", "#27ae60"], edgecolor="k", lw=0.6)
 ax_b.set_ylabel("Spearman ρ with replicative age (IMR90)")
 ax_b.set_ylim(0, 1); ax_b.set_ylim(bottom=0)
-ax_b.set_title("b  Human IMR90: 3 axes drift with age & reverse with P16-OSK",
+ax_b.set_title("b  Human IMR90: drift and partial reversal",
                fontweight="bold", fontsize=10, loc="left", pad=3)
 # 额外加一个小 inset：IFN Δ=-2.1 SD 逆转
 ax_b.text(0.5, -0.28, "IFN reversal on day 125: Δ = −2.1 SD (p = 2.9e-6)",
@@ -57,7 +57,7 @@ ax_d.imshow(Image.open(rf"{FIG}\fig_clock_benchmark_tms.png")); ax_d.axis("off")
 ax_d.set_title("d  Clock benchmark: ElasticNet ≈ A-signature (honest)",
                fontweight="bold", fontsize=10, loc="left", pad=3)
 
-fig.suptitle("Fig 6 | Human validation — cross-species transfer, human cell reversal, and plasma",
-             fontsize=13, fontweight="bold", y=0.995)
+fig.suptitle("Fig 5 | Human validation — cross-species transfer, human cell reversal, and plasma",
+             fontsize=13, fontweight="bold", y=0.985)
 fig.savefig(rf"{FIG}\main_fig6_human_validation.png", dpi=160, bbox_inches="tight")
 print("main_fig6 saved")

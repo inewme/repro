@@ -1,0 +1,14 @@
+{
+  "id": "williamhlq/task137-gse325735-positive-hunt",
+  "title": "task137 gse325735 positive hunt",
+  "code_file": "gse325735.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

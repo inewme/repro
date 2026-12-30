@@ -1,0 +1,9 @@
+{
+ "id": "williamhlq/task130-cpg-wgbs",
+ "title": "task130 cpg wgbs",
+ "code_file": "cpg_wgbs.py",
+ "language": "python",
+ "kernel_type": "script",
+ "enable_gpu": false,
+ "enable_internet": true
+}
