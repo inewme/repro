@@ -53,18 +53,22 @@ def main():
     br = pd.read_csv(rf"{RES}\brain_aging_signature.csv", index_col=0)["rho_resid_age"]
     mb = pd.read_csv(rf"{RES}\maca_brain_aging_signature.csv")
     mbb = mb[mb["organ"] == "brain"].drop_duplicates("gene").set_index("gene")["rho"]
+    a500 = pd.read_csv(rf"{RES}\a_axis_signature_v3.csv", index_col=0)["rho_resid_age"]
 
     sig_defs = {
-        "brain_top100": ("TMS brain residualized-age top100", br, 100),
-        "brain_top200": ("TMS brain residualized-age top200 (primary)", br, 200),
-        "brain_top500": ("TMS brain residualized-age top500", br, 500),
-        "maca_brain_top200": ("MACA bulk brain age-Spearman top200", mbb, 200),
+        "brain_top100": ("TMS brain residualized-age top100", br, 100, True),
+        "brain_top200": ("TMS brain residualized-age top200 (primary)", br, 200, True),
+        "brain_top500": ("TMS brain residualized-age top500", br, 500, True),
+        "maca_brain_top200": ("MACA bulk brain age-Spearman top200", mbb, 200, True),
+        "kidney_a500_cross_organ_reference": (
+            "TMS kidney residualized-age top500 (cross-organ reference; not organ-matched)",
+            a500, 500, False),
     }
 
     conds = ["young_control", "old_control", "old_reprogrammed"]
     rows = []
     shift_mat = {}
-    for name, (source, series, n) in sig_defs.items():
+    for name, (source, series, n, organ_matched) in sig_defs.items():
         up, dn = top_set(series, n)
         uu = [g for g in up if g in a.var_names]
         dd = [g for g in dn if g in a.var_names]
@@ -86,7 +90,8 @@ def main():
             shift = (rp.median() - oc.median()) / (yc.median() - oc.median() + 1e-12)
             shifts[ct] = float(shift)
             rows.append({
-                "signature": name, "signature_source": source, "ct": str(ct),
+                "signature": name, "signature_source": source,
+                "organ_matched": bool(organ_matched), "ct": str(ct),
                 "n_young": int(len(yc)), "n_old": int(len(oc)), "n_reprog": int(len(rp)),
                 "median_young": round(float(yc.median()), 4),
                 "median_old": round(float(oc.median()), 4),
@@ -105,12 +110,13 @@ def main():
 
     # summary
     summ = []
-    for name, (source, series, n) in sig_defs.items():
+    for name, (source, series, n, organ_matched) in sig_defs.items():
         s = per[per["signature"] == name]
         sig = s[s["significant_p_lt_0.05"]]
         neu = s[s["ct"] == "neuron"].iloc[0] if (s["ct"] == "neuron").any() else None
         summ.append({
             "signature": name, "signature_source": source,
+            "organ_matched": bool(organ_matched),
             "n_types_tested": int(len(s)),
             "n_significant": int(len(sig)),
             "n_significant_youngward": int((sig["youngward"]).sum()),
@@ -146,12 +152,15 @@ def main():
             f"all_youngward={r['n_youngward_all']} neuron_shift={r['neuron_shift']} "
             f"neuron_sig={r['neuron_significant']}")
         lines.append(f"    youngward(significant): {r['top_youngward']}")
+    a5 = sm[sm["signature"] == "kidney_a500_cross_organ_reference"].iloc[0]
     lines += ["", "shift Spearman across signatures:",
               corr.to_string(), "",
-              "Reading: within organ-matched brain signatures the reset direction is preserved "
+              "Reading: among organ-matched brain signatures the reset direction is preserved "
               "(neuron is oldward in every variant); the exact number of significant youngward "
               "types varies with signature length/source (4-9 of 12 tested). The kidney A-500 "
-              "signature is a cross-organ comparator and is not used here (ED Fig. 3a)."]
+              "row is a cross-organ reference only (organ_matched=False; ED Fig. 3a): "
+              f"significant={a5['n_significant']}, significant_youngward={a5['n_significant_youngward']}, "
+              f"neuron_shift={a5['neuron_shift']}."]
     open(rf"{RES}\m12_brain_signature_sensitivity_summary.txt", "w", encoding="utf-8").write(
         "\n".join(lines) + "\n")
     print("\n".join(lines))

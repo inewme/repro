@@ -9,12 +9,15 @@ brain_top500         tested=12 significant=8 youngward(sig)=7 all_youngward=11 n
     youngward(significant): qNSC;proliferating;opc;astrocyte;microglia;endothelial;neuroblast
 maca_brain_top200    tested=12 significant=11 youngward(sig)=9 all_youngward=10 neuron_shift=-0.5734 neuron_sig=True
     youngward(significant): opc;mural;proliferating;endothelial;oligodendrocyte;qNSC;neuroblast;microglia;astrocyte
+kidney_a500_cross_organ_reference tested=12 significant=7 youngward(sig)=7 all_youngward=12 neuron_shift=4.3702 neuron_sig=True
+    youngward(significant): neuron;qNSC;opc;endothelial;microglia;neuroblast;oligodendrocyte
 
 shift Spearman across signatures:
-                   brain_top100  brain_top200  brain_top500  maca_brain_top200
-brain_top100              1.000         0.629         0.573              0.636
-brain_top200              0.629         1.000         0.965              0.427
-brain_top500              0.573         0.965         1.000              0.483
-maca_brain_top200         0.636         0.427         0.483              1.000
+                                   brain_top100  brain_top200  brain_top500  maca_brain_top200  kidney_a500_cross_organ_reference
+brain_top100                              1.000         0.629         0.573              0.636                             -0.427
+brain_top200                              0.629         1.000         0.965              0.427                              0.105
+brain_top500                              0.573         0.965         1.000              0.483                              0.175
+maca_brain_top200                         0.636         0.427         0.483              1.000                             -0.189
+kidney_a500_cross_organ_reference        -0.427         0.105         0.175             -0.189                              1.000
 
-Reading: within organ-matched brain signatures the reset direction is preserved (neuron is oldward in every variant); the exact number of significant youngward types varies with signature length/source (4-9 of 12 tested). The kidney A-500 signature is a cross-organ comparator and is not used here (ED Fig. 3a).
+Reading: among organ-matched brain signatures the reset direction is preserved (neuron is oldward in every variant); the exact number of significant youngward types varies with signature length/source (4-9 of 12 tested). The kidney A-500 row is a cross-organ reference only (organ_matched=False; ED Fig. 3a): significant=7, significant_youngward=7, neuron_shift=4.3702.

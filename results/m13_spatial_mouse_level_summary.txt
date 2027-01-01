@@ -1,0 +1,45 @@
+M13: animal-level secondary analysis of Sun 2024 spatial MERFISH cohort
+(post-hoc, exploratory; pre-registered primary remains cell-level)
+A_sig: identical frozen scoring (global z-score, up25 - dn9 panel genes)
+mice: 12 (old_ctrl 4, old_treated 4, young 4); cells 1,015,177
+
+Per-mouse composites:
+mouse_id            cohort  n_cells  median_A_sig_allcells  n_major_present  mean_of_major_medians
+  OC1083   old_notreatment    89363                 0.0624                8                 0.0035
+  OC1138   old_notreatment    74210                 0.0711                8                 0.0266
+  OC1226   old_notreatment    90004                 0.0205                8                 0.0351
+   OC903   old_notreatment    89194                 0.0896                8                 0.0524
+  OT1084     old_treatment    85500                 0.0181                8                 0.0422
+  OT1125     old_treatment    85371                -0.0507                8                -0.1038
+  OT1160     old_treatment    88644                 0.0219                8                 0.0314
+   OT902     old_treatment    81967                 0.0547                8                 0.0519
+  YC1975 young_notreatment    86121                 0.0953                8                 0.1032
+  YC1982 young_notreatment    72731                -0.0006                8                 0.0305
+  YC1989 young_notreatment   101192                 0.0877                8                 0.0795
+  YC1990 young_notreatment    70880                -0.0325                8                 0.0009
+
+Animal-level tests (effect = ctrl - reprog; positive = lower A_sig in treated = frozen 'youngward' convention):
+                  endpoint  n_ctrl  n_reprog  mean_ctrl  mean_reprog  effect_ctrl_minus_reprog  welch_p  perm_p_one_sided  perm_p_two_sided  mean_young  aging_gap_ctrl_minus_young  effect_as_frac_aging_gap
+        COMPOSITE_allcells       4         4     0.0609       0.0110                    0.0499   0.1166            0.0429            0.0857      0.0375                      0.0234                     2.131
+COMPOSITE_major_unweighted       4         4     0.0294       0.0054                    0.0240   0.5680            0.4000            0.8000      0.0535                     -0.0241                    -0.992
+    type:Neuron-Excitatory       4         4     0.0731       0.0012                    0.0720   0.0258            0.0286            0.0571      0.0598                      0.0133                     5.403
+    type:Neuron-Inhibitory       4         4    -0.0088      -0.0402                    0.0314   0.3189            0.1571            0.3143     -0.0318                      0.0229                     1.369
+      type:Oligodendrocyte       4         4     0.0860       0.0390                    0.0470   0.0608            0.0429            0.0857      0.0061                      0.0799                     0.588
+            type:Astrocyte       4         4     0.4393       0.3949                    0.0444   0.1130            0.0857            0.1714      0.4725                     -0.0331                    -1.340
+          type:Endothelial       4         4    -0.2616      -0.3320                    0.0704   0.6086            0.4429            0.8857     -0.2479                     -0.0137                    -5.148
+            type:Microglia       4         4     0.1363       0.0743                    0.0620   0.0913            0.0143            0.0286      0.1380                     -0.0018                   -35.277
+                  type:NSC       4         4    -0.0997      -0.0597                   -0.0401   0.5286            0.2429            0.4857      0.0386                     -0.1383                     0.290
+           type:Neuroblast       4         4    -0.1295      -0.0340                   -0.0955   0.2468            0.1000            0.2000     -0.0070                     -0.1224                     0.780
+
+Frozen cell-level reference (major types):
+               ct  p_mwu_cell  toward_rejuv  p_mouse_welch
+        Astrocyte      0.0000          True         0.1130
+      Endothelial      0.0000          True         0.6086
+        Microglia      0.0000          True         0.0913
+              NSC      0.5742         False         0.5286
+       Neuroblast      0.1367         False         0.2468
+Neuron-Excitatory      0.0000          True         0.0258
+Neuron-Inhibitory      0.0000          True         0.3189
+  Oligodendrocyte      0.0000          True         0.0608
+
+Reading: see summary; n=4 vs 4 exact permutation min p=0.0143 (one-sided) / 0.0286 (two-sided).

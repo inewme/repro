@@ -1,0 +1,4 @@
+SVZ n=11: identity_cost vs baseline proliferation rho=-0.391, p=0.235
+SVZ n=11: efficiency vs baseline proliferation rho=0.300, p=0.370
+qNSC identity_cost=1.05; proliferating identity_cost=-0.03, proliferation=0.94
+Kidney M change 3w->12w: n=12, down=7, median=-0.044, range=-0.269 to 0.079

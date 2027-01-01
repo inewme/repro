@@ -1,5 +1,6 @@
-signature,signature_source,n_types_tested,n_significant,n_significant_youngward,n_youngward_all,neuron_shift,neuron_significant,top_youngward
-brain_top100,TMS brain residualized-age top100,12,5,4,9,-3.1496,True,proliferating;qNSC;opc;microglia
-brain_top200,TMS brain residualized-age top200 (primary),12,9,8,10,-3.6608,True,qNSC;proliferating;opc;astrocyte;neuroblast;microglia;endothelial;oligodendrocyte
-brain_top500,TMS brain residualized-age top500,12,8,7,11,-1.5173,True,qNSC;proliferating;opc;astrocyte;microglia;endothelial;neuroblast
-maca_brain_top200,MACA bulk brain age-Spearman top200,12,11,9,10,-0.5734,True,opc;mural;proliferating;endothelial;oligodendrocyte;qNSC;neuroblast;microglia;astrocyte
+signature,signature_source,organ_matched,n_types_tested,n_significant,n_significant_youngward,n_youngward_all,neuron_shift,neuron_significant,top_youngward
+brain_top100,TMS brain residualized-age top100,True,12,5,4,9,-3.1496,True,proliferating;qNSC;opc;microglia
+brain_top200,TMS brain residualized-age top200 (primary),True,12,9,8,10,-3.6608,True,qNSC;proliferating;opc;astrocyte;neuroblast;microglia;endothelial;oligodendrocyte
+brain_top500,TMS brain residualized-age top500,True,12,8,7,11,-1.5173,True,qNSC;proliferating;opc;astrocyte;microglia;endothelial;neuroblast
+maca_brain_top200,MACA bulk brain age-Spearman top200,True,12,11,9,10,-0.5734,True,opc;mural;proliferating;endothelial;oligodendrocyte;qNSC;neuroblast;microglia;astrocyte
+kidney_a500_cross_organ_reference,TMS kidney residualized-age top500 (cross-organ reference; not organ-matched),False,12,7,7,12,4.3702,True,neuron;qNSC;opc;endothelial;microglia;neuroblast;oligodendrocyte

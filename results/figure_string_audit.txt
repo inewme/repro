@@ -1,0 +1,6 @@
+[PASS] scripts/28_main_fig1_decoupling.py: no banned literals
+[PASS] scripts/29_main_fig2_sm_anchor.py: no banned literals
+[PASS] scripts/33_main_fig6_human_validation.py: no banned literals
+[PASS] scripts/70_main_fig_restructure.py: no banned literals
+[PASS] scripts/106_stemcells_fig3.py: no banned literals
+TOTAL_HITS=0

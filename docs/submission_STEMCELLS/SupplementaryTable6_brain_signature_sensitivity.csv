@@ -1,0 +1,61 @@
+signature,signature_source,organ_matched,ct,n_young,n_old,n_reprog,median_young,median_old,median_reprogrammed,shift_to_young,reprog_vs_old_p,significant_p_lt_0.05,youngward
+brain_top100,TMS brain residualized-age top100,True,aNSC_NPC,508,99,122,0.0762,0.0921,0.0403,3.2578,0.34921321075165757,False,True
+brain_top100,TMS brain residualized-age top100,True,astrocyte,631,166,96,0.2203,0.2627,0.2557,0.1651,0.16195961429269778,False,True
+brain_top100,TMS brain residualized-age top100,True,endothelial,1137,850,452,-0.0704,-0.0605,-0.0547,-0.5892,0.27685565466616335,False,False
+brain_top100,TMS brain residualized-age top100,True,ependymal,375,61,227,-0.2469,-0.0117,0.0108,-0.0957,0.37249616044549516,False,False
+brain_top100,TMS brain residualized-age top100,True,microglia,3948,1743,1549,-0.1463,-0.1215,-0.1353,0.5558,8.07211380263723e-14,True,True
+brain_top100,TMS brain residualized-age top100,True,mural,478,274,209,0.0496,0.05,0.049,2.5895,0.35712484001640177,False,True
+brain_top100,TMS brain residualized-age top100,True,neuroblast,1243,314,331,0.1613,0.1829,0.1728,0.4674,0.14947009831921057,False,True
+brain_top100,TMS brain residualized-age top100,True,neuron,771,51,318,-0.231,-0.1692,0.0257,-3.1496,6.362398255478993e-07,True,False
+brain_top100,TMS brain residualized-age top100,True,oligodendrocyte,1588,1147,659,-0.0656,-0.0652,-0.0663,2.9653,0.22585360528713028,False,True
+brain_top100,TMS brain residualized-age top100,True,opc,46,38,27,0.1212,0.247,0.168,0.6283,0.0013669116605993569,True,True
+brain_top100,TMS brain residualized-age top100,True,proliferating,1302,218,320,0.0131,0.0203,-0.0105,4.285,8.646216740569072e-06,True,True
+brain_top100,TMS brain residualized-age top100,True,qNSC,469,197,161,0.147,0.2151,0.0255,2.7835,3.966149698717712e-05,True,True
+brain_top200,TMS brain residualized-age top200 (primary),True,aNSC_NPC,508,99,122,0.0842,0.0958,0.0714,2.0949,0.22342151826655743,False,True
+brain_top200,TMS brain residualized-age top200 (primary),True,astrocyte,631,166,96,0.2734,0.3231,0.292,0.6256,0.013462458628599608,True,True
+brain_top200,TMS brain residualized-age top200 (primary),True,endothelial,1137,850,452,0.0022,0.0216,0.0154,0.3162,0.0082342012331264,True,True
+brain_top200,TMS brain residualized-age top200 (primary),True,ependymal,375,61,227,-0.2065,0.0346,0.045,-0.0433,0.8191955514142166,False,False
+brain_top200,TMS brain residualized-age top200 (primary),True,microglia,3948,1743,1549,-0.1138,-0.0855,-0.0954,0.352,1.170251571705299e-15,True,True
+brain_top200,TMS brain residualized-age top200 (primary),True,mural,478,274,209,0.0409,0.0492,0.049,0.0227,0.20050286318283594,False,True
+brain_top200,TMS brain residualized-age top200 (primary),True,neuroblast,1243,314,331,0.1489,0.1665,0.1595,0.3987,0.023490101009474736,True,True
+brain_top200,TMS brain residualized-age top200 (primary),True,neuron,771,51,318,-0.1959,-0.144,0.0461,-3.6608,5.495230551010044e-07,True,False
+brain_top200,TMS brain residualized-age top200 (primary),True,oligodendrocyte,1588,1147,659,0.0131,0.0239,0.022,0.1767,0.021656660971301495,True,True
+brain_top200,TMS brain residualized-age top200 (primary),True,opc,46,38,27,0.1597,0.292,0.1926,0.7512,0.006226165154675314,True,True
+brain_top200,TMS brain residualized-age top200 (primary),True,proliferating,1302,218,320,0.0525,0.0612,0.0359,2.9132,1.2159977148252742e-06,True,True
+brain_top200,TMS brain residualized-age top200 (primary),True,qNSC,469,197,161,0.1867,0.2382,0.0522,3.6134,1.1564299410358633e-06,True,True
+brain_top500,TMS brain residualized-age top500,True,aNSC_NPC,508,99,122,0.1056,0.1303,0.1154,0.6015,0.6183400010337476,False,True
+brain_top500,TMS brain residualized-age top500,True,astrocyte,631,166,96,0.226,0.2806,0.2563,0.4455,0.0021263914707047855,True,True
+brain_top500,TMS brain residualized-age top500,True,endothelial,1137,850,452,-0.0724,-0.0459,-0.0529,0.2668,0.001365488247258548,True,True
+brain_top500,TMS brain residualized-age top500,True,ependymal,375,61,227,-0.2077,0.1011,0.0938,0.0236,0.463866947889628,False,True
+brain_top500,TMS brain residualized-age top500,True,microglia,3948,1743,1549,-0.0623,-0.0281,-0.041,0.3769,1.1536961505763187e-26,True,True
+brain_top500,TMS brain residualized-age top500,True,mural,478,274,209,0.0729,0.0951,0.0909,0.1917,0.11696003793004717,False,True
+brain_top500,TMS brain residualized-age top500,True,neuroblast,1243,314,331,0.1425,0.1664,0.1608,0.2352,0.006514733143262206,True,True
+brain_top500,TMS brain residualized-age top500,True,neuron,771,51,318,-0.19,-0.07,0.1122,-1.5173,1.02576135215074e-07,True,False
+brain_top500,TMS brain residualized-age top500,True,oligodendrocyte,1588,1147,659,0.0848,0.102,0.101,0.0536,0.965982142951874,False,True
+brain_top500,TMS brain residualized-age top500,True,opc,46,38,27,0.1208,0.2351,0.1366,0.8623,0.016268961231753174,True,True
+brain_top500,TMS brain residualized-age top500,True,proliferating,1302,218,320,0.1045,0.1215,0.0987,1.3357,6.244068182295814e-07,True,True
+brain_top500,TMS brain residualized-age top500,True,qNSC,469,197,161,0.1652,0.221,0.0988,2.191,3.500605217637242e-05,True,True
+maca_brain_top200,MACA bulk brain age-Spearman top200,True,aNSC_NPC,508,99,122,-0.0953,-0.16,-0.1153,0.6899,0.23823853366185965,False,True
+maca_brain_top200,MACA bulk brain age-Spearman top200,True,astrocyte,631,166,96,0.1035,-0.0354,-0.0158,0.1408,0.01212376639663204,True,True
+maca_brain_top200,MACA bulk brain age-Spearman top200,True,endothelial,1137,850,452,0.1005,0.0683,0.0887,0.6337,2.9008500378055753e-05,True,True
+maca_brain_top200,MACA bulk brain age-Spearman top200,True,ependymal,375,61,227,0.6084,0.0357,0.01,-0.0448,0.0001787319753008423,True,False
+maca_brain_top200,MACA bulk brain age-Spearman top200,True,microglia,3948,1743,1549,0.5409,0.4031,0.4324,0.2126,4.4416105859077445e-26,True,True
+maca_brain_top200,MACA bulk brain age-Spearman top200,True,mural,478,274,209,-0.0103,-0.0288,-0.0146,0.7633,0.0029731793208866535,True,True
+maca_brain_top200,MACA bulk brain age-Spearman top200,True,neuroblast,1243,314,331,-0.1555,-0.2058,-0.1888,0.3362,5.676686172856882e-07,True,True
+maca_brain_top200,MACA bulk brain age-Spearman top200,True,neuron,771,51,318,0.5229,0.1594,-0.049,-0.5734,1.799917055884659e-05,True,False
+maca_brain_top200,MACA bulk brain age-Spearman top200,True,oligodendrocyte,1588,1147,659,0.0462,0.0552,0.0497,0.6098,1.8339698359665783e-05,True,True
+maca_brain_top200,MACA bulk brain age-Spearman top200,True,opc,46,38,27,-0.0918,-0.1455,-0.0591,1.6086,0.005978859489823526,True,True
+maca_brain_top200,MACA bulk brain age-Spearman top200,True,proliferating,1302,218,320,-0.1097,-0.1656,-0.1285,0.6638,0.0001401539962411552,True,True
+maca_brain_top200,MACA bulk brain age-Spearman top200,True,qNSC,469,197,161,0.0464,-0.0165,0.0135,0.4763,0.001307831771222981,True,True
+kidney_a500_cross_organ_reference,TMS kidney residualized-age top500 (cross-organ reference; not organ-matched),False,aNSC_NPC,508,99,122,0.0619,0.0671,0.0648,0.4356,0.9569784292143125,False,True
+kidney_a500_cross_organ_reference,TMS kidney residualized-age top500 (cross-organ reference; not organ-matched),False,astrocyte,631,166,96,0.0664,0.0717,0.0673,0.8295,0.6435176094716617,False,True
+kidney_a500_cross_organ_reference,TMS kidney residualized-age top500 (cross-organ reference; not organ-matched),False,endothelial,1137,850,452,0.0535,0.0615,0.0575,0.5031,0.001664229262550519,True,True
+kidney_a500_cross_organ_reference,TMS kidney residualized-age top500 (cross-organ reference; not organ-matched),False,ependymal,375,61,227,0.039,0.0663,0.0594,0.2534,0.8367376979160586,False,True
+kidney_a500_cross_organ_reference,TMS kidney residualized-age top500 (cross-organ reference; not organ-matched),False,microglia,3948,1743,1549,0.0965,0.0813,0.0879,0.4382,1.9138732555272215e-24,True,True
+kidney_a500_cross_organ_reference,TMS kidney residualized-age top500 (cross-organ reference; not organ-matched),False,mural,478,274,209,0.0676,0.0832,0.0767,0.42,0.061072596454594105,False,True
+kidney_a500_cross_organ_reference,TMS kidney residualized-age top500 (cross-organ reference; not organ-matched),False,neuroblast,1243,314,331,0.0762,0.0829,0.08,0.4255,0.02963782811453485,True,True
+kidney_a500_cross_organ_reference,TMS kidney residualized-age top500 (cross-organ reference; not organ-matched),False,neuron,771,51,318,0.0287,0.0133,0.0807,4.3702,1.476079472616808e-08,True,True
+kidney_a500_cross_organ_reference,TMS kidney residualized-age top500 (cross-organ reference; not organ-matched),False,oligodendrocyte,1588,1147,659,0.0831,0.0902,0.0881,0.2878,0.00675359123048707,True,True
+kidney_a500_cross_organ_reference,TMS kidney residualized-age top500 (cross-organ reference; not organ-matched),False,opc,46,38,27,0.0742,0.1027,0.0668,1.2588,0.0315634225834327,True,True
+kidney_a500_cross_organ_reference,TMS kidney residualized-age top500 (cross-organ reference; not organ-matched),False,proliferating,1302,218,320,0.0872,0.0919,0.0908,0.2324,0.7090480736140105,False,True
+kidney_a500_cross_organ_reference,TMS kidney residualized-age top500 (cross-organ reference; not organ-matched),False,qNSC,469,197,161,0.0589,0.067,0.0553,1.438,0.0001989351497551468,True,True

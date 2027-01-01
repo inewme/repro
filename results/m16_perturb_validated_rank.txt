@@ -1,0 +1,8 @@
+n=371; validated=4
+     pert    tf mode  A_shift  identity_cost safety_call  rank_youngward  n_cells rank_of
+  CRI_ZFX   ZFX  CRI   -0.279          0.301        safe              22      160  of 371
+ CRA_E2F3  E2F3  CRA   -0.253          0.248        safe              28      143  of 371
+ CRA_EZH2  EZH2  CRA   -0.224          0.307        safe              39      121  of 371
+CRI_STAT3 STAT3  CRI   -0.187          0.416        safe              56       92  of 371
+AUROC (A_shift youngward score, validated vs rest) = 0.908 (MWU two-sided p=0.005059)
+leave-4-out: 367 remaining perturbations, 38 safe calls; validated 4/4 safe; Fisher exact enrichment of safe calls in validated vs remaining OR=inf, one-sided p=0.0001441

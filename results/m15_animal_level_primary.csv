@@ -1,0 +1,13 @@
+cell_type,n_oc_animals,n_rp_animals,n_yc_animals,sd_oc_pooled_cell,cell_level_shift_SD,cell_level_p,animal_level_shift_SD,animal_ci95_lo,animal_ci95_hi,welch_df,perm_p_two,n_permutations,direction,youngward_fraction,bh_q,animal_significant_q05,animal_youngward_significant
+aNSC_NPC,1,3,5,0.1388,2.095,0.22342151826655743,,,,,,0,not_estimable,,,False,False
+astrocyte,4,3,5,0.1104,0.626,0.013462458628599608,-0.593,-2.265,1.079,2.4,0.2,35,youngward,0.574,0.28445714285714285,False,False
+endothelial,6,6,5,0.04,0.316,0.0082342012331264,-0.177,-0.483,0.129,9.8,0.2186,924,youngward,0.179,0.28445714285714285,False,False
+ependymal,1,5,5,0.1532,-0.043,0.8191955514142166,,,,,,0,not_estimable,,,False,False
+microglia,6,6,5,0.0577,0.352,1.170251571705299e-15,-0.237,-0.366,-0.107,9.9,0.0022,924,youngward,0.437,0.0176,True,True
+mural,5,4,5,0.0594,0.023,0.20050286318283594,-0.297,-0.76,0.166,6.0,0.1746,126,youngward,0.521,0.28445714285714285,False,False
+neuroblast,6,6,5,0.0413,0.399,0.023490101009474736,-0.186,-0.515,0.143,9.9,0.2359,924,youngward,0.442,0.28445714285714285,False,False
+neuron,0,3,5,0.1286,-3.661,5.495230551010044e-07,,,,,,0,not_estimable,,,False,False
+oligodendrocyte,6,6,5,0.0379,0.177,0.021656660971301495,-0.026,-0.236,0.184,6.1,0.7597,924,youngward,0.111,0.7597,False,False
+opc,0,0,0,0.1051,0.751,0.006226165154675314,,,,,,0,not_estimable,,,False,False
+proliferating,5,6,5,0.1133,2.913,1.2159977148252742e-06,-0.273,-0.794,0.247,7.6,0.2489,462,youngward,2.107,0.28445714285714285,False,False
+qNSC,5,5,5,0.1485,3.613,1.1564299410358633e-06,-0.656,-1.224,-0.088,4.5,0.0238,252,youngward,2.892,0.0952,False,False

@@ -1,0 +1,12 @@
+ct,young_median,old_median,reprog_median,shift_to_young,identity_cost,safe_window,overshoot,window_if_overshoot_unsafe
+aNSC_NPC,0.084,0.096,0.071,2.095,0.19,True,True,False
+astrocyte,0.273,0.323,0.292,0.626,0.501,False,False,False
+endothelial,0.002,0.022,0.015,0.316,0.112,True,False,True
+ependymal,-0.207,0.035,0.045,-0.043,0.545,False,False,False
+microglia,-0.114,-0.085,-0.095,0.352,0.308,True,False,True
+mural,0.041,0.049,0.049,0.023,0.429,True,False,True
+neuroblast,0.149,0.167,0.159,0.399,0.208,True,False,True
+neuron,-0.196,-0.144,0.046,-3.661,-0.232,False,False,False
+oligodendrocyte,0.013,0.024,0.022,0.177,-0.008,True,False,True
+proliferating,0.052,0.061,0.036,2.913,-0.027,True,True,False
+qNSC,0.187,0.238,0.052,3.613,1.053,False,True,False
