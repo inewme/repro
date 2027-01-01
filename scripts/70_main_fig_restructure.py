@@ -1,17 +1,17 @@
 """Reviewer response M11: compress 8 main figures -> 6 (figures_restructure/).
 
 Mapping (old submission_NatureAging/main_figN -> figures_restructure/new_main_figN):
-  new 1 <- old 1 (decoupling / construction)          [byte copy]
-  new 2 <- old 2 (SM anchor)                          [byte copy]
-  new 3 <- old 3 (OSKM reset)                         [byte copy]
-  new 4 <- old 4 (escape discriminant) + old 5 (intervention map), panels a-h
-          -> re-rendered here (also fixes the broken text-table panel "a" of old fig5)
-  new 5 <- old 6 (human validation / cross-species)   [byte copy]
+  new 1 <- old 1 (decoupling / construction)          [byte copy from script 28]
+  new 2 <- old 2 (SM anchor)                          [byte copy from script 29]
+  new 3 <- script 106_stemcells_fig3.py
+  new 4 <- old 4 (escape discriminant) + old 5 (intervention map), panels a-f
+          -> re-rendered here
+  new 5 <- old 6 (human validation / cross-species)   [byte copy from script 33]
   new 6 <- old 7 (causal layer) + old 8 (cross-species predictions), panels a-h
           -> re-rendered here
 
-Nothing under figures/ or submission_NatureAging/ is modified.
-Sources: figures/*.png panels + results/*.csv (same inputs as scripts 28-33/45/67).
+All panels are redrawn at print-legible font sizes (7.2 in canvas width).
+Sources: figures/*.png panels (re-rendered by script 110) + results/*.csv.
 """
 from __future__ import annotations
 
@@ -23,6 +23,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.gridspec as gs
+import matplotlib.patheffects as pe
 import numpy as np
 import pandas as pd
 from matplotlib.patches import FancyBboxPatch, Patch
@@ -35,9 +36,16 @@ SUB = FIG
 OUT = rf"{DIR}\figures_restructure"
 os.makedirs(OUT, exist_ok=True)
 
-plt.rcParams["font.size"] = 8
-plt.rcParams["axes.linewidth"] = 0.8
-plt.rcParams["legend.fontsize"] = 7
+plt.rcParams.update({
+    "font.family": "DejaVu Sans",
+    "font.size": 8.2,
+    "axes.labelsize": 8.2,
+    "axes.titlesize": 8.8,
+    "xtick.labelsize": 7.8,
+    "ytick.labelsize": 7.8,
+    "legend.fontsize": 7.2,
+    "axes.linewidth": 0.8,
+})
 
 C_SAFE, C_BREAK, C_NR = "#27ae60", "#c0392b", "#95a5a6"
 C_BRAIN, C_GI, C_PART = "#8e44ad", "#e67e22", "#f39c12"
@@ -48,11 +56,11 @@ VERDICT_EN = {"支持": "SUPPORTED", "部分": "PARTIAL", "证伪/不可判定":
 def imshow_panel(ax, path, title):
     ax.imshow(Image.open(path))
     ax.axis("off")
-    ax.set_title(title, fontweight="bold", fontsize=10, loc="left", pad=3)
+    ax.set_title(title, fontweight="bold", fontsize=8.8, loc="left", pad=2)
 
 
 # =====================================================================
-# 1-3, 5: byte copies of existing finished figures (no re-render)
+# 1-3, 5: copies of the finished figures (no re-render here)
 # =====================================================================
 COPIES = [
     ("main_fig1_decoupling.png", "new_main_fig1.png"),
@@ -66,54 +74,88 @@ for src, dst in COPIES:
 
 
 # =====================================================================
-# new_main_fig4 = old Fig 4 (a-d) + old Fig 5 (e-h)
+# new_main_fig4 = old Fig 4 (a-d) + old Fig 5 (e-f)
 # =====================================================================
 def new_fig4():
-    fig = plt.figure(figsize=(13.5, 19.0), dpi=110)
-    outer = gs.GridSpec(3, 2, figure=fig, hspace=0.34, wspace=0.24,
-                        left=0.08, right=0.96, top=0.955, bottom=0.04)
+    fig = plt.figure(figsize=(7.2, 9.25), dpi=250)
+    outer = gs.GridSpec(3, 2, figure=fig, hspace=0.42, wspace=0.30,
+                        left=0.085, right=0.985, top=0.895, bottom=0.06)
 
-    # ---- a  M-axis escape (panel PNG, as in script 31) ----
+    # ---- a  M-axis escape in full reprogramming (redrawn directly so the
+    #         plotting frame has the same size as panel b) ----
     ax_a = fig.add_subplot(outer[0, 0])
-    imshow_panel(ax_a, rf"{FIG}\fig_mescape_gse106340.png",
-                 "a  M-axis escape in full reprogramming (MEF \u2192 iPSC)")
+    dfa = pd.read_csv(rf"{RES}\m_escape_gse106340.csv")
+    order_a = ["D0", "D2", "D4", "D6", "D8", "D9", "D10", "D11", "D12", "D16", "iPSC"]
+    pos_a = {t: i for i, t in enumerate(order_a)}
+    for route, col, mk in [("serum", "#4c78a8", "o"), ("2i", "#d62728", "s")]:
+        ga = dfa[dfa["route"] == route].copy()
+        ga["x"] = ga["tp"].map(pos_a)
+        ga = ga.sort_values("x")
+        ax_a.plot(ga["x"], ga["escape_median"], marker=mk, ms=4.2, lw=1.2,
+                  color=col, label=route)
+        ax_a.fill_between(ga["x"], ga["escape_iqr_lo"], ga["escape_iqr_hi"],
+                          color=col, alpha=0.15, lw=0)
+    thr_a = float(dfa["identity_loss_thresh_20pct_iPSC"].iloc[0])
+    ax_a.axhline(thr_a, color="#555555", ls="--", lw=0.9)
+    ax_a.text(0.15, thr_a + 0.07, "identity-loss threshold (20% iPSC)",
+              fontsize=6.9, va="bottom", color="#333333")
+    ax_a.set_xticks(range(len(order_a)), order_a, rotation=45, ha="right", fontsize=7.0)
+    ax_a.set_yticks([1, 2, 3, 4])
+    ax_a.set_ylim(0.58, 4.20)
+    ax_a.set_xlabel("reprogramming day")
+    ax_a.set_ylabel("M-axis escape (z)")
+    ax_a.legend(loc="upper left", frameon=False, handlelength=1.2, fontsize=7.0)
+    ax_a.set_title("a  M-axis escape in full reprogramming\n    (MEF \u2192 iPSC)",
+                   fontweight="bold", fontsize=8.8, loc="left", pad=2)
 
-    # ---- b  20% escape threshold (redrawn from CSV, script 31) ----
+    # ---- b  20% escape rule threshold: threshold calibration diagram ----
     ax_b = fig.add_subplot(outer[0, 1])
     df = pd.read_csv(rf"{RES}\m_escape_gse106340.csv")
-    order = ["D0", "D2", "D4", "D6", "D8", "D9", "D10", "D11", "D12", "D16", "iPSC"]
-    pos = {t: i for i, t in enumerate(order)}
-    for route, col in zip(["serum", "2i"], ["#c0392b", "#27ae60"]):
-        g = df[df["route"] == route].copy()
-        g["x"] = g["tp"].map(pos)
-        g = g.sort_values("x")
-        ax_b.plot(g["x"], g["escape_median"], marker="o", ms=5, lw=1.4,
-                  color=col, label=route)
-    ax_b.axhline(0.67, color="#e67e22", ls="--", lw=1.0,
-                 label="20% of iPSC M-coordinate = 0.67 z")
-    ax_b.axhline(1.41, color="#95a5a6", ls=":", lw=0.8,
-                 label="D0 baseline dispersion")
-    ax_b.set_xticks(range(len(order)), order, rotation=35, ha="right", fontsize=6.5)
-    ax_b.set_xlabel("reprogramming day")
-    ax_b.set_ylabel("M-axis L2 from D0 centroid (z)")
-    ax_b.legend(fontsize=6.5)
+    s_esc = df[df["route"] == "serum"].set_index("tp")
+    d0_med = float(s_esc.loc["D0", "escape_median"])
+    d0_lo = float(s_esc.loc["D0", "escape_iqr_lo"])
+    d0_hi = float(s_esc.loc["D0", "escape_iqr_hi"])
+    ipsc_med = float(s_esc.loc["iPSC", "escape_median"])
+    thr_ipsc = float(df["identity_loss_thresh_20pct_iPSC"].iloc[0])
+    thr_span = round(0.2 * (ipsc_med - d0_med), 2)
+    ax_b.axvspan(d0_lo, d0_hi, color="#2a9d8f", alpha=0.10, lw=0)
+    rows_b = [
+        (3, "iPSC\nendpoint", ipsc_med, "#7f8c8d", f"{ipsc_med:.2f}"),
+        (2, "D0\nbaseline", d0_med, "#2a9d8f", f"{d0_med:.2f} (IQR {d0_lo:.2f}\u2013{d0_hi:.2f})"),
+        (1, "20% of\niPSC", thr_ipsc, "#e67e22", f"{thr_ipsc:.2f}"),
+        (0, "20% of\nD0\u2192iPSC", thr_span, "#95a5a6", f"{thr_span:.2f}"),
+    ]
+    for yb, lab, val, col, txt in rows_b:
+        ax_b.hlines(yb, 0, val, color=col, lw=2.0, alpha=0.85)
+        ax_b.plot(val, yb, "o", ms=6.0, color=col, zorder=4)
+        x_txt = max(val + 0.09, d0_hi + 0.10) if yb == 2 else val + 0.09
+        ax_b.text(x_txt, yb, txt, va="center", ha="left",
+                  fontsize=6.9, color="#222222")
+    ax_b.errorbar(d0_med, 2, xerr=[[d0_med - d0_lo], [d0_hi - d0_med]],
+                  fmt="none", ecolor="#1f6f66", elinewidth=0.9, capsize=2.0,
+                  zorder=3)
+    ax_b.set_yticks([r[0] for r in rows_b], [r[1] for r in rows_b],
+                    fontsize=7.2)
+    ax_b.set_ylim(-0.55, 3.55)
+    ax_b.set_xlim(0, 4.25)
+    ax_b.set_xlabel("M-axis escape (z)")
     ax_b.set_title("b  20% escape rule threshold", fontweight="bold",
-                   fontsize=10, loc="left", pad=3)
+                   fontsize=8.8, loc="left", pad=2)
 
-    # ---- c  sustained 4F identity cost (script 31) ----
+    # ---- c  sustained 4F identity cost ----
     ax_c = fig.add_subplot(outer[1, 0])
     g14 = pd.read_csv(rf"{RES}\gse144600_liver_validation.csv")
     x = np.arange(len(g14))
     ax_c.bar(x, g14["identity_cost"], color="#c0392b", edgecolor="k", lw=0.6)
     ax_c.axhline(0.5, color="#e67e22", ls="--", lw=1.0,
                  label="safety threshold 0.5 SD")
-    ax_c.set_xticks(x, g14["ct"], rotation=18, fontsize=7)
-    ax_c.set_ylabel("identity cost (SD units)")
-    ax_c.legend(fontsize=7)
+    ax_c.set_xticks(x, g14["ct"], rotation=15, fontsize=7.8)
+    ax_c.set_ylabel("Identity cost (SD units)")
+    ax_c.legend(fontsize=7.2, loc="upper right")
     ax_c.set_title("c  Sustained 4F: 4/4 exceed identity threshold",
-                   fontweight="bold", fontsize=10, loc="left", pad=3)
+                   fontweight="bold", fontsize=8.8, loc="left", pad=2)
 
-    # ---- d  safety frontier scatter (script 31) ----
+    # ---- d  safety frontier scatter ----
     ax_d = fig.add_subplot(outer[1, 1])
     dfok = pd.read_csv(rf"{RES}\score_system_v1.csv")
     keep = ["aNSC_NPC", "endothelial", "microglia", "mural", "neuroblast",
@@ -121,27 +163,27 @@ def new_fig4():
             "qNSC", "neuron"]
     dfok = dfok[dfok["ct"].isin(keep)]
     ax_d.scatter(-dfok["shift_to_young"], dfok["identity_cost"],
-                 s=80, color="#27ae60", edgecolor="k", label="OSKM pulse")
+                 s=62, color="#27ae60", edgecolor="k", label="OSKM pulse")
     ax_d.scatter(g14["A_axis_shift_SD"], g14["identity_cost"],
-                 s=90, color="#c0392b", edgecolor="k", marker="X",
+                 s=70, color="#c0392b", edgecolor="k", marker="X",
                  label="4F sustained")
     ax_d.axhline(0.5, color="#e67e22", ls="--", lw=0.8)
     ax_d.axvline(0, color="k", ls=":", lw=0.6)
     ax_d.set_xlabel("A-axis shift (negative = younger)")
-    ax_d.set_ylabel("identity cost (SD)")
-    ax_d.legend(fontsize=7)
+    ax_d.set_ylabel("Identity cost (SD)")
+    ax_d.legend(fontsize=7.2, loc="upper left", framealpha=0.9)
     ax_d.set_title("d  Safety frontier", fontweight="bold",
-                   fontsize=10, loc="left", pad=3)
+                   fontsize=8.8, loc="left", pad=2)
 
-    # ---- e  intervention map table (script 32 panel a, re-rendered cleanly:
-    #         manual textwrap instead of wrap=True, which broke in the last render) ----
+    # ---- e  intervention map table (clean text summary) ----
     ax_e = fig.add_subplot(outer[2, 0])
     ax_e.axis("off")
     rows = [
         ("GSE224438 OSKM SVZ", "reset",
-         "8/12 estimable mouse-level youngward (1 FDR-significant);\n7/11 cell-level descriptive window"),
+         "8/12 estimable mouse-level youngward (1 FDR-significant); "
+         "7/11 cell-level descriptive window"),
         ("GSE144600 4F liver", "break",
-         "4/4 identity cost > 0.5 SD (2.1\u20132.9 SD, identity-break)"),
+         "4/4 identity cost > 0.5 SD (0.85\u20132.86 SD, identity-break)"),
         ("p16-OSK mouse bulk", "none",
          "4 tissues bulk A-signature \u0394 \u2248 0"),
         ("IMR90 human fibroblasts", "reset",
@@ -151,21 +193,25 @@ def new_fig4():
         ("Plasma proteome 5676 ind.", "reset",
          "MHC-II/antigen presentation z=9.5 p<1e-16"),
     ]
-    colors = {"reset": "#27ae60", "break": "#c0392b", "none": "#95a5a6"}
-    n = len(rows)
-    for i, (name, veracity, note) in enumerate(rows):
-        y = 1.0 - (i + 0.5) / n
-        ax_e.scatter([0.03], [y], s=140, color=colors[veracity], edgecolor="k",
-                     lw=0.8, zorder=2, transform=ax_e.transAxes,
-                     clip_on=False)
-        txt = f"{name}: {note}"
-        ax_e.text(0.09, y, txt, va="center", ha="left", fontsize=6.6,
-                  transform=ax_e.transAxes, linespacing=1.15)
+    colors = {"reset": C_SAFE, "break": C_BREAK, "none": C_NR}
+    wrapped = [textwrap.wrap(f"{name}: {note}", width=41, break_on_hyphens=False)
+               for name, _, note in rows]
+    n_slots = sum(len(w) for w in wrapped) + 0.9 * (len(rows) - 1)
+    slot = 1.0 / n_slots
+    yy = 1.0
+    for (name, veracity, note), lines in zip(rows, wrapped):
+        h = len(lines) * slot
+        yc = yy - 0.5 * (h - 0.1 * slot)
+        ax_e.scatter([0.02], [yc], s=60, color=colors[veracity], edgecolor="k",
+                     lw=0.7, zorder=2, transform=ax_e.transAxes, clip_on=False)
+        ax_e.text(0.07, yy, "\n".join(lines), va="top", ha="left", fontsize=7.4,
+                  transform=ax_e.transAxes, linespacing=1.2)
+        yy -= h + 0.9 * slot
     ax_e.set_xlim(0, 1); ax_e.set_ylim(0, 1)
     ax_e.set_title("e  Intervention summary table (6 datasets)", fontweight="bold",
-                   fontsize=10, loc="left", pad=3)
+                   fontsize=8.8, loc="left", pad=2)
 
-    # ---- f  parabiosis: tissue-level Stouffer z by cell type (redrawn from CSV) ----
+    # ---- f  parabiosis: tissue-level Stouffer z by cell type ----
     ax_f = fig.add_subplot(outer[2, 1])
     pb = pd.read_csv(rf"{RES}\gse193093_parabiosis_celltype_summary.csv")
     pb = pb[(pb["module"] == "A_axis") & (pb["test"] == "rejuv_HA_vs_IA")].copy()
@@ -174,23 +220,23 @@ def new_fig4():
     colpb = ["#27ae60" if c == "Endothelial" else "#95a5a6" for c in pb["cell_type"]]
     ax_f.barh(ypb, pb["stouffer_z"], color=colpb, edgecolor="k", lw=0.4)
     ax_f.set_yticks(ypb, [str(c).replace("_", " ") for c in pb["cell_type"]],
-                    fontsize=6.5)
+                    fontsize=7.8)
     ax_f.axvline(0, color="k", lw=0.6)
-    ax_f.set_xlabel("Tissue-level Stouffer z (A-axis rejuv. HA vs IA)")
+    ax_f.set_xlabel("Tissue-level Stouffer z (A-axis rejuv. HA vs IA)",
+                    fontsize=7.9)
     ax_f.set_title("f  Parabiosis: endothelial cell signal", fontweight="bold",
-                   fontsize=10, loc="left", pad=3)
-    ax_f.text(0.98, 0.02,
-              "Endothelial: z=1.80, p=0.036 (8 tissues); pooled cell-level p=0.44\n"
+                   fontsize=8.8, loc="left", pad=2)
+    ax_f.text(0.98, 0.04,
+              "Endothelial: z=1.80, p=0.036 (8 tissues)\n"
+              "pooled cell-level p=0.44\n"
               "10/14 organs pooled p=0.125",
-              transform=ax_f.transAxes, fontsize=6.1, ha="right", va="bottom",
-              bbox=dict(boxstyle="round,pad=0.2", fc="white", ec="#cccccc", alpha=0.9))
-    # panels g (plasma proteome) and h (clock benchmark) removed here:
-    # they duplicate Fig. 5c and Fig. 5d respectively.
+              transform=ax_f.transAxes, fontsize=7.0, ha="right", va="bottom",
+              bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="#cccccc", alpha=0.92))
 
-    fig.suptitle("Fig. 4 | Intervention map \u2014 reprogramming boundary, "
+    fig.suptitle("Fig. 4 | Intervention map \u2014 reprogramming boundary,\n"
                  "identity calibration and systemic interventions",
-                 fontsize=13, fontweight="bold", y=0.978)
-    fig.savefig(rf"{OUT}\new_main_fig4.png", dpi=160, bbox_inches="tight")
+                 fontsize=10.8, fontweight="bold", y=0.985)
+    fig.savefig(rf"{OUT}\new_main_fig4.png", dpi=250)
     plt.close(fig)
     print("new_main_fig4 saved")
 
@@ -203,11 +249,12 @@ def new_fig6():
     VALID_LBL = {"CRI_ZFX": "CRI-ZFX", "CRA_E2F3": "CRA-E2F3",
                  "CRA_EZH2": "CRA-EZH2", "CRI_STAT3": "CRI-STAT3"}
 
-    fig = plt.figure(figsize=(13.5, 20.0), dpi=110)
-    outer = gs.GridSpec(4, 2, figure=fig, hspace=0.50, wspace=0.30,
-                        left=0.17, right=0.96, top=0.93, bottom=0.04)
+    fig = plt.figure(figsize=(7.2, 10.5), dpi=250)
+    outer = gs.GridSpec(4, 2, figure=fig, height_ratios=[0.96, 0.96, 0.92, 1.36],
+                        hspace=0.38, wspace=0.36,
+                        left=0.10, right=0.985, top=0.905, bottom=0.05)
 
-    # ---- a  blind-call scatter (script 45) ----
+    # ---- a  blind-call scatter ----
     ax_a = fig.add_subplot(outer[0, 0])
     m = pd.read_csv(rf"{RES}\perturbseq_tf_framework_map.csv")
     sig = m[m["safety_call"] != "no_reset"]
@@ -216,35 +263,38 @@ def new_fig6():
                  s=10, c=C_NR, alpha=0.45, lw=0, label="no reset (n=323)")
     ax_a.scatter(sig.loc[sig.safety_call == "safe", "identity_cost"],
                  sig.loc[sig.safety_call == "safe", "A_shift"],
-                 s=26, c=C_SAFE, lw=0.4, edgecolors="k",
+                 s=24, c=C_SAFE, lw=0.4, edgecolors="k",
                  label="safe window (n=42)")
     ax_a.scatter(sig.loc[sig.safety_call == "identity_break", "identity_cost"],
                  sig.loc[sig.safety_call == "identity_break", "A_shift"],
-                 s=26, c=C_BREAK, marker="^", lw=0.4, edgecolors="k",
+                 s=24, c=C_BREAK, marker="^", lw=0.4, edgecolors="k",
                  label="identity-breaking (n=6)")
     ax_a.axvspan(0, 0.5, ymin=0, ymax=0.5, color=C_SAFE, alpha=0.10, zorder=0)
     ax_a.axhline(0, color="k", lw=0.6, ls="--")
     ax_a.axvline(0.5, color="k", lw=0.6, ls="--")
-    ax_a.text(0.02, -0.02, "safe window\n(A-shift < 0, cost < 0.5 SD)",
-              fontsize=6.5, color="#1e8449", va="top")
-    LBL_OFF = {"CRI_ZFX": (12, 16), "CRA_E2F3": (-65, -22),
-               "CRA_EZH2": (8, 14), "CRI_STAT3": (18, -14)}
+    ax_a.text(0.02, 0.06, "safe window\n(A-shift < 0, cost < 0.5 SD)",
+              fontsize=7.0, color="#1e8449", va="bottom",
+              transform=ax_a.transAxes,
+              path_effects=[pe.withStroke(linewidth=1.8, foreground="white")])
+    LBL_OFF = {"CRI_ZFX": (-2, -18), "CRA_E2F3": (-44, -12),
+               "CRA_EZH2": (0, 12), "CRI_STAT3": (18, -12)}
     for _, r in m[m.pert.isin(VALID)].iterrows():
-        ax_a.scatter(r.identity_cost, r.A_shift, s=90, marker="*", c="#8e44ad",
+        ax_a.scatter(r.identity_cost, r.A_shift, s=78, marker="*", c="#8e44ad",
                      edgecolors="k", lw=0.5, zorder=5)
         ax_a.annotate(f"{VALID_LBL[r.pert]}",
                       (r.identity_cost, r.A_shift), textcoords="offset points",
-                      xytext=LBL_OFF[r.pert], fontsize=6.5, color="#8e44ad",
-                      fontweight="bold",
+                      xytext=LBL_OFF[r.pert], fontsize=7.2, color="#8e44ad",
+                      fontweight="bold", zorder=6,
+                      path_effects=[pe.withStroke(linewidth=2.0, foreground="white")],
                       arrowprops=dict(arrowstyle="-", color="#8e44ad", lw=0.5))
     ax_a.set_xlabel("Identity cost (SD, same-library NT reference)")
     ax_a.set_ylabel("A-axis shift (SD; negative = youngward)")
     ax_a.set_ylim(-0.75, 0.75)
-    ax_a.legend(fontsize=6.5, loc="upper right", framealpha=0.9)
-    ax_a.set_title("a  Exploratory blinded screen (371 TFs; 4/4 validated)",
-                   fontweight="bold", fontsize=9.5, loc="left", pad=3)
+    ax_a.legend(fontsize=7.0, loc="upper right", framealpha=0.92)
+    ax_a.set_title("a  Exploratory blinded screen\n    (371 TFs; 4/4 validated)",
+                   fontweight="bold", fontsize=8.8, loc="left", pad=2)
 
-    # ---- b  bootstrap CIs (script 45) ----
+    # ---- b  bootstrap CIs ----
     ax_b = fig.add_subplot(outer[0, 1])
     st = pd.read_csv(rf"{RES}\perturbseq_tf_framework_stats.csv")
     v = st[st.pert.isin(VALID)].copy()
@@ -254,28 +304,28 @@ def new_fig6():
     for i, (_, r) in enumerate(v.iterrows()):
         ax_b.plot([r.boot_lo, r.boot_hi], [i, i], color="#8e44ad", lw=2,
                   solid_capstyle="round")
-        ax_b.scatter(r.A_shift, i, s=40, c="#8e44ad", zorder=3,
+        ax_b.scatter(r.A_shift, i, s=36, c="#8e44ad", zorder=3,
                      edgecolors="k", lw=0.4)
     ax_b.axvline(0, color="k", lw=0.8, ls="--")
     ax_b.set_yticks(y)
-    ax_b.set_yticklabels([VALID_LBL[p] for p in v.pert])
+    ax_b.set_yticklabels([VALID_LBL[p] for p in v.pert], fontsize=7.8)
     for i, (_, r) in enumerate(v.iterrows()):
-        ax_b.text(r.boot_hi + 0.03, i,
-                  f"perm p={r.A_perm_p:.3f}, q={min(r.q_perm, r.q_mwu):.3f}, "
-                  f"n={r.n_cells}", fontsize=6.5, va="center")
-    ax_b.set_xlabel("A-axis shift (SD) with bootstrap 95% CI (1,000 resamples)")
-    ax_b.set_xlim(-1.0, 0.45)
-    ax_b.set_title("b  Validated TFs: A-axis shift with 95% CI",
-                   fontweight="bold", fontsize=9.5, loc="left", pad=3)
+        ax_b.text(0.41, i,
+                  f"perm p={r.A_perm_p:.3f}\nq={min(r.q_perm, r.q_mwu):.3f}, n={int(r.n_cells)}",
+                  fontsize=6.9, va="center", ha="right")
+    ax_b.set_xlabel("A-axis shift (SD) with bootstrap 95% CI")
+    ax_b.set_xlim(-0.46, 0.42)
+    ax_b.set_ylim(-0.85, 3.95)
+    ax_b.set_title("b  Validated TFs: A-axis shift",
+                   fontweight="bold", fontsize=8.8, loc="left", pad=2)
 
-    # ---- c  mechanism loop (script 45) ----
+    # ---- c  mechanism loop ----
     ax_c = fig.add_subplot(outer[1, 0])
     ar = pd.read_csv(rf"{RES}\perturbseq_axis_response.csv")
-    axes_lab = [("IFN", "Interferon axis"), ("MHC2", "MHC-II axis"),
-                ("TARGET", "Target axis")]
-    x = np.arange(3); w = 0.38
-    stats_txt = ["MWU p = 3.8e-4", "MWU p = 0.47",
-                 "CRI-STAT3: \u22120.215 (strongest of 371)"]
+    axes_lab = [("IFN", "Interferon\naxis"), ("MHC2", "MHC-II\naxis"),
+                ("TARGET", "Target\naxis")]
+    x = np.arange(3); w = 0.36
+    stats_txt = ["MWU\np = 3.8e-4", "MWU\np = 0.47", "CRI-STAT3:\n\u22120.215"]
     for k, (ax_key, lab) in enumerate(axes_lab):
         sub = ar[ar.axis == ax_key]
         s = sub[sub.safety_call_fdr == "safe"].axis_shift
@@ -288,20 +338,21 @@ def new_fig6():
                       color="k", lw=0.8, capsize=2)
         ax_c.errorbar(k + w / 2, nr.mean(), yerr=nr.std() / np.sqrt(len(nr)),
                       color="k", lw=0.8, capsize=2)
-        ax_c.text(k, max(s.mean(), nr.mean(), 0) + 0.006, stats_txt[k],
-                  ha="center", fontsize=6.5)
+        ax_c.text(k, 0.033, stats_txt[k], ha="center", va="bottom", fontsize=6.9)
     st3 = ar[(ar.pert == "CRI_STAT3") & (ar.axis == "TARGET")]
-    ax_c.scatter(2 - w / 2, st3.axis_shift.iloc[0], s=90, marker="*",
+    ax_c.scatter(2 - w / 2, st3.axis_shift.iloc[0], s=78, marker="*",
                  c="#8e44ad", edgecolors="k", lw=0.5, zorder=5)
     ax_c.axhline(0, color="k", lw=0.6)
     ax_c.set_xticks(x)
-    ax_c.set_xticklabels([lab for _, lab in axes_lab])
-    ax_c.set_ylabel("Axis shift vs same-library NT (log1p-CPM units)")
-    ax_c.legend(fontsize=6.5, loc="lower left")
+    ax_c.set_xticklabels([lab for _, lab in axes_lab], fontsize=7.8)
+    ax_c.set_ylabel("Axis shift vs NT\n(log1p-CPM units)")
+    ax_c.set_ylim(-0.235, 0.085)
+    ax_c.legend(fontsize=6.9, loc="center left", bbox_to_anchor=(0.01, 0.55),
+                framealpha=0.9)
     ax_c.set_title("c  Mechanism loop: safe TFs suppress IFN",
-                   fontweight="bold", fontsize=9.5, loc="left", pad=3)
+                   fontweight="bold", fontsize=8.8, loc="left", pad=2)
 
-    # ---- d  LINCS reversal (script 45) ----
+    # ---- d  LINCS reversal ----
     ax_d = fig.add_subplot(outer[1, 1])
     l = pd.read_csv(rf"{RES}\lincs_aaxis_reversal_top.csv").head(15).iloc[::-1]
     P38 = {"SB-203580", "doramapimod", "TAK-715", "SB-239063"}
@@ -310,195 +361,194 @@ def new_fig6():
             for n in l.pert_iname]
     ax_d.barh(np.arange(len(l)), l.conn_median, color=cols, edgecolor="k", lw=0.4)
     ax_d.set_yticks(np.arange(len(l)))
-    ax_d.set_yticklabels(l.pert_iname, fontsize=7)
+    ax_d.set_yticklabels(l.pert_iname, fontsize=7.2)
     ax_d.axvline(0, color="k", lw=0.8)
-    ax_d.set_xlabel("Median connectivity (young direction < 0; plate-controlled z)")
-    ax_d.legend(handles=[Patch(fc="#c0392b", label="p38\u03b1/MAPK14 inhibitors"),
-                         Patch(fc="#e67e22", label="JAK1/2 inhibitor")],
-                fontsize=6.5, loc="lower right")
-    ax_d.text(0.03, 0.05,
-              "4/4 p38\u03b1 inhibitors in top 12 (hypergeom. p = 2.2e-6)\n"
-              "8/13 MAPK/JAK family in top 20 (p = 1.9e-7)\n"
-              "rapalogs rank 209/218 \u2014 aging direction (negative control)",
-              transform=ax_d.transAxes, fontsize=6.5,
-              bbox=dict(boxstyle="round,pad=0.3", fc="white", ec="#999999",
-                        alpha=0.9))
+    ax_d.set_xlim(-0.095, 0.070)
+    ax_d.set_xlabel("Median connectivity (young < 0; plate-controlled z)",
+                    fontsize=7.9)
+    note_d = textwrap.fill(
+        "4/4 p38\u03b1 inhibitors in top 12 (p=2.2e-6); "
+        "8/13 MAPK/JAK in top 20 (p=1.9e-7); "
+        "rapalogs 209/218: aging direction (neg. control); "
+        "red = p38\u03b1/MAPK14; orange = JAK1/2",
+        width=23)
+    ax_d.text(0.985, 0.5, note_d, transform=ax_d.transAxes, fontsize=6.6,
+              ha="right", va="center", linespacing=1.12,
+              bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="#999999",
+                        alpha=0.95))
     ax_d.set_title("d  LINCS reversal: MAPK/JAK inhibitors",
-                   fontweight="bold", fontsize=9.5, loc="left", pad=3)
+                   fontweight="bold", fontsize=8.8, loc="left", pad=2)
 
-    # ---- e  GTEx (script 67) ----
+    # ---- e  GTEx (grouped dot plot; all 46 units shown) ----
     ax_e = fig.add_subplot(outer[2, 0])
-    g = pd.read_csv(rf"{RES}\gtex_tissue_rhos.csv").sort_values("rho").reset_index(drop=True)
-    y = np.arange(len(g))
+    g = pd.read_csv(rf"{RES}\gtex_tissue_rhos.csv")
     GI = {"Esophagus", "Colon", "Stomach", "Small Intestine"}
-
-    def _color_e(r):
-        if r.smts == "Brain":
-            return C_BRAIN
-        if r.smts in GI:
-            return C_GI
-        return "#7f8c8d"
-
-    cols = np.array([_color_e(r) for _, r in g.iterrows()])
+    g["grp"] = np.where(g["smts"] == "Brain", "Brain",
+                        np.where(g["smts"].isin(GI), "GI", "Other"))
+    g["grp"] = pd.Categorical(g["grp"], categories=["GI", "Other", "Brain"],
+                              ordered=True)
+    g = g.sort_values(["grp", "rho"]).reset_index(drop=True)
+    y = np.arange(len(g))
+    colmap = {"Brain": C_BRAIN, "GI": C_GI, "Other": "#7f8c8d"}
+    cols = np.array([colmap[s] for s in g["grp"]])
     sigm = (g.q < 0.05).values
-    ax_e.scatter(g.rho.values[~sigm], y[~sigm], s=22, c=cols[~sigm],
+    ax_e.scatter(g.rho.values[~sigm], y[~sigm], s=20, c=cols[~sigm],
                  alpha=0.40, lw=0, zorder=2)
-    ax_e.scatter(g.rho.values[sigm], y[sigm], s=30, c=cols[sigm], alpha=1.0,
+    ax_e.scatter(g.rho.values[sigm], y[sigm], s=26, c=cols[sigm], alpha=1.0,
                  lw=0.5, edgecolors="k", zorder=3)
     ax_e.axvline(0, color="k", lw=0.8, ls="--")
-    ax_e.set_yticks(y)
-
-    def _short_gt(s):
-        s = s.replace("Brain - ", "Br ")
-        s = s.replace(" (basal ganglia)", "")
-        s = s.replace("Gastroesophageal Junction", "GEJ")
-        s = s.replace("Small Intestine - Terminal Ileum", "SI TerminalIleum")
-        s = s.replace("Cultured fibroblasts", "Fibroblasts")
-        s = s.replace("EBV-transformed lymphocytes", "EBV-LCL")
-        s = s.replace("Minor Salivary Gland", "Salivary")
-        s = s.replace(" - Atrial Appendage", " AtrialApp")
-        s = s.replace(" - Left Ventricle", " LeftVent")
-        s = s.replace(" - Not Sun Exposed (Suprapubic)", " NotSun")
-        s = s.replace(" - Sun Exposed (Lower leg)", " Sun")
-        s = s.replace(" - Subcutaneous", " Subcut")
-        s = s.replace(" - Visceral (Omentum)", " Visceral")
-        s = s.replace("Whole Blood", "WholeBlood")
-        s = s.replace(" - ", " ")
-        return s
-
-    ax_e.set_yticklabels([_short_gt(x) for x in g.smtsd], fontsize=3.4)
-    for lbl, smts in zip(ax_e.get_yticklabels(), g.smts):
-        if smts == "Brain":
-            lbl.set_color(C_BRAIN); lbl.set_fontweight("bold")
-        elif smts in GI:
-            lbl.set_color(C_GI)
-    ax_e.set_xlabel("A-axis signature vs donor age, Spearman \u03c1 "
-                    "(GTEx, 980 donors, 6 age bins)")
+    # group labels at band centres
+    ticks, tlabels = [], []
+    for grp_name in ["GI", "Other", "Brain"]:
+        idx = np.where(g["grp"].values == grp_name)[0]
+        ticks.append(idx.mean())
+        if grp_name == "Brain":
+            tlabels.append(f"Brain ({len(idx)})\n9 q<0.05")
+        elif grp_name == "GI":
+            tlabels.append(f"GI ({len(idx)})")
+        else:
+            tlabels.append(f"Other ({len(idx)})")
+    ax_e.set_yticks(ticks)
+    ax_e.set_yticklabels(tlabels, fontsize=7.4)
+    for a, b in zip(ticks[:-1], ticks[1:]):
+        ax_e.axhline(0.5 * (a + b), color="#cccccc", lw=0.5)
     ax_e.set_xlim(-0.40, 0.48)
-    ax_e.text(0.97, 0.04,
-              "Brain (11 regions): all positive, 9 significant \u2014 "
-              "Stouffer z = 10.65\nGI high-turnover units concordantly "
-              "negative (filled = q<0.05)",
-              transform=ax_e.transAxes, fontsize=6.5, ha="right",
-              bbox=dict(boxstyle="round,pad=0.3", fc="white", ec="#999999",
-                        alpha=0.9))
-    ax_e.set_title("e  P18 | GTEx: mouse core tracks age across 46 human units",
-                   fontweight="bold", fontsize=10, loc="left", pad=3)
+    ax_e.set_ylim(-1.5, len(g) - 0.5)
+    ax_e.set_xlabel("Spearman \u03c1 with donor age (GTEx, n=980)",
+                    fontsize=7.9)
+    ax_e.text(0.98, 0.04,
+              "Brain (11): 11/11 positive,\n9 significant; Stouffer z = 10.65\n"
+              "GI units concordantly negative",
+              transform=ax_e.transAxes, fontsize=6.9, ha="right", va="bottom",
+              bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="#999999",
+                        alpha=0.90))
+    ax_e.set_title("e  P18 | GTEx: mouse core tracks age\n    across 46 human units",
+                   fontweight="bold", fontsize=8.8, loc="left", pad=2)
 
-    # ---- f  macaque (script 67) ----
+    # ---- f  macaque (grouped dot plot; all 32 units shown) ----
     ax_f = fig.add_subplot(outer[2, 1])
-    mm = pd.read_csv(rf"{RES}\task47_tissue_rhos.csv").sort_values("rho").reset_index(drop=True)
-    y = np.arange(len(mm))
+    mm = pd.read_csv(rf"{RES}\task47_tissue_rhos.csv")
     BRAIN_M = {"Frontal_pole", "Hippocampus", "Hypothalamus",
                "Superior_temporal_gyrus", "Supramarginal_gyrus"}
-
-    def _color_f(r):
-        return C_BRAIN if r.tissue in BRAIN_M else "#7f8c8d"
-
-    cols = np.array([_color_f(r) for _, r in mm.iterrows()])
+    mm["grp"] = np.where(mm["tissue"].isin(BRAIN_M), "Brain", "Other")
+    mm["grp"] = pd.Categorical(mm["grp"], categories=["Other", "Brain"],
+                               ordered=True)
+    mm = mm.sort_values(["grp", "rho"]).reset_index(drop=True)
+    y = np.arange(len(mm))
+    cols = np.array([C_BRAIN if s == "Brain" else "#7f8c8d" for s in mm["grp"]])
     sigm = (mm.q < 0.05).values
-    ax_f.scatter(mm.rho.values[~sigm], y[~sigm], s=22, c=cols[~sigm],
-                 alpha=0.40, lw=0, zorder=2)
-    ax_f.scatter(mm.rho.values[sigm], y[sigm], s=30, c=cols[sigm], alpha=1.0,
+    ax_f.scatter(mm.rho.values[~sigm], y[~sigm], s=20, c=cols[~sigm],
+                 alpha=0.42, lw=0, zorder=2)
+    ax_f.scatter(mm.rho.values[sigm], y[sigm], s=26, c=cols[sigm], alpha=1.0,
                  lw=0.5, edgecolors="k", zorder=3)
     ax_f.axvline(0, color="k", lw=0.8, ls="--")
-    ax_f.set_yticks(y)
-    ax_f.set_yticklabels([t.replace("_", " ") for t in mm.tissue], fontsize=4.0)
-    for lbl, t in zip(ax_f.get_yticklabels(), mm.tissue):
-        if t in BRAIN_M:
-            lbl.set_color(C_BRAIN); lbl.set_fontweight("bold")
-    ax_f.set_xlabel("A-axis signature vs age, Spearman \u03c1 "
-                    "(rhesus macaque, 17 females, 3\u201327 y)")
+    ticks, tlabels = [], []
+    for grp_name in ["Other", "Brain"]:
+        idx = np.where(mm["grp"].values == grp_name)[0]
+        ticks.append(idx.mean())
+        tlabels.append(f"Brain ({len(idx)})" if grp_name == "Brain"
+                       else f"Other ({len(idx)})")
+    ax_f.set_yticks(ticks)
+    ax_f.set_yticklabels(tlabels, fontsize=7.4)
+    ax_f.axhline(0.5 * (ticks[0] + ticks[1]), color="#cccccc", lw=0.5)
     ax_f.set_xlim(-0.55, 1.05)
-    ax_f.text(0.97, 0.04,
-              "Pan-tissue drift conserved: 26/32 positive, 14 significant\n"
-              "Brain (5 regions) does not replicate the human brain pattern \u2014\n"
-              "tissue-level organization is species-specific",
-              transform=ax_f.transAxes, fontsize=6.5, ha="right",
-              bbox=dict(boxstyle="round,pad=0.3", fc="white", ec="#999999",
-                        alpha=0.9))
-    ax_f.set_title("f  P21 | Macaque: drift conserved, brain discordant",
-                   fontweight="bold", fontsize=10, loc="left", pad=3)
+    ax_f.set_ylim(-1.5, len(mm) - 0.5)
+    ax_f.set_xlabel("Spearman \u03c1 with age (macaque, 17 females)",
+                    fontsize=7.9)
+    ax_f.text(0.98, 0.04,
+              "26/32 positive, 14 significant\nBrain (5 regions) discordant",
+              transform=ax_f.transAxes, fontsize=6.9, ha="right", va="bottom",
+              bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="#999999",
+                        alpha=0.90))
+    ax_f.set_title("f  P21 | Macaque: drift conserved,\n    brain discordant",
+                   fontweight="bold", fontsize=8.8, loc="left", pad=2)
 
-    # ---- g  prospective prediction cards (script 67) ----
+    # ---- g  prospective prediction cards ----
     ax_g = fig.add_subplot(outer[3, 0])
     ax_g.set_xlim(0, 1); ax_g.set_ylim(0, 1); ax_g.axis("off")
     cards = [
-        ("P18", "Mouse pan-organ core signature tracks donor age\n"
-                "across human GTEx tissues (pre-registered)",
+        ("P18", "Mouse pan-organ core signature tracks donor age across human "
+                "GTEx tissues (pre-registered)",
          "SUPPORTED", C_SAFE, "46 units; brain 11/11 positive, 9 significant"),
-        ("P19", "Dietary restriction resets the A axis in mouse\n"
-                "bulk tissues (prospective, frozen before run)",
-         "FALSIFIED", C_BREAK,
-         "aging replicated 8/8, but DR: LTDR z = \u22120.554, STDR oldward"),
-        ("P20", "Human MPTR falls in the OSK reset band;\n"
-                "iPSC does not reset (prospective)",
-         "FALSIFIED", C_BREAK,
-         "MPTR pooled d = \u22120.045; iPSC non-reset confirmed (+0.166)"),
-        ("P21", "Macaque pan-tissue A-axis drift is positive\n"
-                "and brain-concordant (prospective)",
-         "PARTIAL", C_PART,
-         "26/32 positive, 14 significant; brain 5 regions discordant"),
+        ("P19", "Dietary restriction resets the A axis in mouse bulk tissues "
+                "(prospective, frozen before run)",
+         "FALSIFIED", C_BREAK, "aging 8/8; DR: LTDR z=\u22120.554, STDR oldward"),
+        ("P20", "Human MPTR falls in the OSK reset band; iPSC does not reset "
+                "(prospective)",
+         "FALSIFIED", C_BREAK, "MPTR pooled d=\u22120.045; iPSC non-reset (+0.166)"),
+        ("P21", "Macaque pan-tissue A-axis drift is positive and "
+                "brain-concordant (prospective)",
+         "PARTIAL", C_PART, "26/32 positive, 14 significant; brain discordant"),
     ]
-    ys = [0.80, 0.56, 0.32, 0.08]
-    for (pid, pred, verdict, vc, ev), ytop in zip(cards, ys):
-        ax_g.add_patch(FancyBboxPatch((0.02, ytop), 0.96, 0.20,
-                                      boxstyle="round,pad=0.008",
-                                      fc="#fafafa", ec="#aaaaaa", lw=0.8))
-        ax_g.text(0.05, ytop + 0.155, pid, fontsize=10, fontweight="bold",
-                  color="#2c3e50")
-        ax_g.text(0.13, ytop + 0.155, pred, fontsize=7, va="top")
-        ax_g.text(0.96, ytop + 0.165, verdict, fontsize=8.5,
-                  fontweight="bold", color=vc, ha="right")
-        ax_g.text(0.13, ytop + 0.028, ev, fontsize=6.5, color="#555555",
-                  va="bottom")
-    ax_g.set_title("g  Prospective cards P18–P21 "
-                   "(P23 post hoc, not shown)",
-                   fontweight="bold", fontsize=9.2, loc="left", pad=3)
+    wrapped_cards = []
+    for pid, pred, verdict, vc, ev in cards:
+        plines = textwrap.wrap(pred, width=46)
+        wrapped_cards.append((pid, plines, verdict, vc, ev))
+    n = len(wrapped_cards)
+    gap = 0.012
+    h = (0.99 - gap * (n - 1)) / n
+    ytop = 1.0
+    for pid, plines, verdict, vc, ev in wrapped_cards:
+        ax_g.add_patch(FancyBboxPatch((0.01, ytop - h), 0.98, h,
+                                      boxstyle="round,pad=0.006",
+                                      fc="#fafafa", ec="#aaaaaa", lw=0.7,
+                                      clip_on=False))
+        ax_g.text(0.04, ytop - 0.032, pid, fontsize=8.4, fontweight="bold",
+                  color="#2c3e50", va="top")
+        ax_g.text(0.96, ytop - 0.032, verdict, fontsize=7.4,
+                  fontweight="bold", color=vc, ha="right", va="top")
+        ax_g.text(0.04, ytop - 0.078, "\n".join(plines), fontsize=6.7,
+                  va="top", linespacing=1.06)
+        ax_g.text(0.04, ytop - h + 0.022, ev, fontsize=6.3,
+                  color="#555555", va="bottom")
+        ytop -= h + gap
+    ax_g.set_title("g  Prospective cards P18\u2013P21\n    (P23 post hoc, not shown)",
+                   fontweight="bold", fontsize=8.8, loc="left", pad=2)
 
-    # ---- h  prediction matrix (script 67) ----
+    # ---- h  prediction matrix ----
     ax_h = fig.add_subplot(outer[3, 1])
     pm = pd.read_csv(rf"{RES}\prediction_matrix.csv", encoding="utf-8-sig")
     pm["verdict"] = pm["verdict"].str.strip()
-    LAYERS = ["构造", "干预", "机制", "外推"]
-    LAYER_EN = {"构造": "Construction", "干预": "Intervention",
-                "机制": "Mechanism", "外推": "Extrapolation"}
-    VCATS = ["支持", "部分", "证伪/不可判定"]
+    LAYERS = ["\u6784\u9020", "\u5e72\u9884", "\u673a\u5236", "\u5916\u63a8"]
+    LAYER_EN = {"\u6784\u9020": "Construction", "\u5e72\u9884": "Intervention",
+                "\u673a\u5236": "Mechanism", "\u5916\u63a8": "Extrapolation"}
+    VCATS = ["\u652f\u6301", "\u90e8\u5206", "\u8bc1\u4f2a/\u4e0d\u53ef\u5224\u5b9a"]
     counts = {vv: [int(((pm.layer == L) & (pm.verdict == vv)).sum())
                    for L in LAYERS] for vv in VCATS}
     left = np.zeros(len(LAYERS))
     for vv in VCATS:
         vals = np.array(counts[vv], dtype=float)
-        ax_h.barh(np.arange(len(LAYERS))[::-1], vals, left=left,
+        ax_h.barh(np.arange(len(LAYERS))[::-1], vals, left=left, height=0.68,
                   color=VERDICT_C[vv], edgecolor="k", lw=0.5,
                   label=VERDICT_EN[vv])
         for i, val in enumerate(vals):
             if val > 0:
                 ax_h.text(left[i] + val / 2, (len(LAYERS) - 1 - i), str(int(val)),
-                          ha="center", va="center", fontsize=8,
+                          ha="center", va="center", fontsize=7.6,
                           fontweight="bold", color="white")
         left += vals
     ax_h.set_yticks(np.arange(len(LAYERS))[::-1])
-    ax_h.set_yticklabels([LAYER_EN[L] for L in LAYERS], fontsize=8)
-    ax_h.set_xlabel("Number of pre-registered predictions")
+    ax_h.set_yticklabels([LAYER_EN[L] for L in LAYERS], fontsize=7.8)
+    ax_h.set_xlabel("Number of pre-registered predictions", fontsize=8.0)
     tot = {vv: int((pm.verdict == vv).sum()) for vv in VCATS}
     ax_h.set_xlim(0, max(left) + 0.5)
-    ax_h.text(0.97, 0.99,
-              f"21 predictions: {tot['支持']} SUPPORTED / {tot['部分']} PARTIAL / "
-              f"{tot['证伪/不可判定']} FALSIFIED\n"
-              "falsifications include prospective cards (P19, P20) \u2014\n"
-              "the framework discriminates, it does not confirm everything",
-              transform=ax_h.transAxes, fontsize=6.0, ha="right", va="top",
+    ax_h.text(0.44, 0.98,
+              "21 predictions:\n"
+              f"green = SUPPORTED ({tot['支持']})\n"
+              f"orange = PARTIAL ({tot['部分']})\n"
+              f"red = FALSIFIED ({tot['证伪/不可判定']})\n"
+              "falsifications include\nprospective cards (P19, P20)\n"
+              "\u2014 discriminates, does not\nconfirm everything",
+              transform=ax_h.transAxes, fontsize=6.7, ha="left", va="top",
               bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="#999999",
-                        alpha=0.9))
-    ax_h.legend(fontsize=6.5, loc="lower right", framealpha=0.9)
-    ax_h.set_title("h  Prediction matrix overview by framework layer",
-                   fontweight="bold", fontsize=10, loc="left", pad=3)
+                        alpha=0.92))
+    ax_h.set_title("h  Prediction matrix by framework layer",
+                   fontweight="bold", fontsize=8.8, loc="left", pad=2)
 
-    fig.suptitle("Fig. 6 | Exploratory blinded Perturb-seq scoring and cross-species "
+    fig.suptitle("Fig. 6 | Exploratory blinded Perturb-seq scoring and cross-species\n"
                  "generalization of the immune core",
-                 fontsize=12.5, fontweight="bold", y=0.987)
-    fig.savefig(rf"{OUT}\new_main_fig6.png", dpi=160, bbox_inches="tight")
+                 fontsize=10.6, fontweight="bold", y=0.985)
+    fig.savefig(rf"{OUT}\new_main_fig6.png", dpi=250)
     plt.close(fig)
     print("new_main_fig6 saved")
 

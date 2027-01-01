@@ -1,11 +1,12 @@
-"""STEM CELLS round-2: redraw Fig. 5a (human PFC myeloid atlas) from cached scores.
+"""STEM CELLS Fig. 5a: human PFC myeloid atlas (re-rendered with print-legible fonts).
 
-Fixes the figure/text mismatch:
-  - donor-level n are unique donors with >=20 cells per type (H 90, M 283, R 23; total 396
-    of 423 donors in the frozen atlas), not donor x cell-type rows;
-  - within-cohort Spearman results are printed on the figure for the M cohort as well
-    (the source of the pooled Stouffer z = 2.93, p = 3.4e-3);
-  - panel C uses readable 'cell type | cohort' labels.
+Data/statistics unchanged from the round-2 version:
+  - donor-level n are unique donors with >=20 cells per type (H 90, M 283, R 23);
+  - within-cohort Spearman rho/p shown for all three cohorts;
+  - panel C uses 'cell type | cohort' labels.
+
+Revision: legends for panels A/B moved below the x-axis (outside the scatter
+axes) and set 20% smaller (5.5 pt) so they no longer obscure data points.
 Output: figures/fig_human_pfc_myeloid_aging.png
 """
 from __future__ import annotations
@@ -13,6 +14,7 @@ from __future__ import annotations
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import matplotlib.gridspec as gs
 import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr
@@ -29,55 +31,91 @@ don = (mv.groupby(["donor_id", "cell_type"], as_index=False)
 da = (don.groupby(["donor_id", "Source"], as_index=False)
       .agg(age=("age", "first"), score=("score", "mean")))
 
-plt.rcParams["font.size"] = 9
-fig, axes = plt.subplots(1, 3, figsize=(15, 4.6), dpi=120)
+
+def fmt_p(p):
+    if p >= 0.001:
+        return f"{p:.2f}"
+    mant, exp = f"{p:.1e}".split("e-")
+    return f"{mant}e-{int(exp)}"
+
+
+plt.rcParams.update({
+    "font.family": "DejaVu Sans",
+    "font.size": 8.0,
+    "axes.labelsize": 8.0,
+    "axes.titlesize": 8.0,
+    "xtick.labelsize": 7.4,
+    "ytick.labelsize": 7.4,
+    "legend.fontsize": 5.5,
+    "axes.linewidth": 0.8,
+})
+
+fig = plt.figure(figsize=(6.45, 2.82), dpi=240)
+# Explicit panel rectangles (inches -> figure fractions): A/B scatter frames
+# enlarged ~20% and all three panels share the same top/bottom baseline.
+W, H = 6.45, 2.82
+axA = fig.add_axes([0.50 / W, 0.625 / H, 1.69 / W, 1.75 / H])
+axB = fig.add_axes([2.75 / W, 0.625 / H, 1.69 / W, 1.75 / H])
+axC = fig.add_axes([5.18 / W, 0.625 / H, 1.21 / W, 1.75 / H])
+legA = fig.add_axes([0.50 / W, 0.035 / H, 1.69 / W, 0.36 / H]); legA.axis("off")
+legB = fig.add_axes([2.75 / W, 0.035 / H, 1.69 / W, 0.36 / H]); legB.axis("off")
 cmap = {"H": "#3b7bb8", "M": "#c0392b", "R": "#e0973f"}
 
 # A: all myeloid cells pooled, one point per unique donor
-ax = axes[0]
 for src, c in cmap.items():
     g = da[da["Source"] == src]
     r, p = spearmanr(g["score"], g["age"])
-    ax.scatter(g["age"], g["score"], s=16, alpha=0.65, color=c,
-               label=f"{src} (n={len(g)}): ρ={r:.2f}, p={p:.1e}")
-ax.set_xlabel("Donor age (years)")
-ax.set_ylabel("Mouse brain aging signature (donor mean)")
-ax.legend(title="Cohort", fontsize=7, title_fontsize=7)
-ax.set_title("A. All myeloid cells, donor level (unique donors)")
+    axA.scatter(g["age"], g["score"], s=10, alpha=0.62, color=c, lw=0,
+                label=f"{src} (n={len(g)}): \u03c1={r:.2f}, p={fmt_p(p)}")
+axA.set_xlabel("Donor age (years)")
+axA.set_ylabel("Mouse aging signature\n(donor mean)")
+axA.set_title("A  All myeloid cells\n    (donor level)", loc="left",
+              fontweight="bold")
+axA.spines[["top", "right"]].set_visible(False)
+h, l = axA.get_legend_handles_labels()
+legA.legend(h, l, loc="center", frameon=True, framealpha=1.0,
+            borderpad=0.3, labelspacing=0.35, handletextpad=0.35,
+            handlelength=0.8, borderaxespad=0.0, fancybox=False,
+            edgecolor="#bbbbbb")
 
 # B: microglia only, per cohort
-ax = axes[1]
 mi = don[don["cell_type"] == "microglial cell"]
 for src, c in cmap.items():
     g = mi[mi["Source"] == src]
     r, p = spearmanr(g["score"], g["age"])
-    ax.scatter(g["age"], g["score"], s=16, alpha=0.65, color=c,
-               label=f"{src} (n={len(g)}): ρ={r:.2f}, p={p:.1e}")
+    axB.scatter(g["age"], g["score"], s=10, alpha=0.62, color=c, lw=0,
+                label=f"{src} (n={len(g)}): \u03c1={r:.2f}, p={fmt_p(p)}")
     if len(g) > 3:
         coef = np.polyfit(g["age"], g["score"], 1)
         xs = np.linspace(g["age"].min(), g["age"].max(), 50)
-        ax.plot(xs, np.polyval(coef, xs), color=c, lw=1.0, ls="--", alpha=0.8)
-ax.set_xlabel("Donor age (years)")
-ax.set_ylabel("Signature score")
-ax.legend(title="Microglia", fontsize=7, title_fontsize=7)
-ax.set_title("B. Microglia per cohort (signal driven by M)")
+        axB.plot(xs, np.polyval(coef, xs), color=c, lw=1.0, ls="--", alpha=0.8)
+axB.set_xlabel("Donor age (years)")
+axB.set_ylabel("Signature score")
+axB.set_title("B  Microglia by cohort\n    (signal driven by M)", loc="left",
+              fontweight="bold")
+axB.spines[["top", "right"]].set_visible(False)
+h, l = axB.get_legend_handles_labels()
+legB.legend(h, l, loc="center", frameon=True, framealpha=1.0,
+            borderpad=0.3, labelspacing=0.35, handletextpad=0.35,
+            handlelength=0.8, borderaxespad=0.0, fancybox=False,
+            edgecolor="#bbbbbb")
 
 # C: per type x cohort bars
-ax = axes[2]
 dfr = pd.read_csv(rf"{RES}\gse291605human_pfc_myeloid_aging.csv")
 d2 = dfr.dropna(subset=["donor_rho"]).sort_values(["cell_type", "Source"])
 y = np.arange(len(d2))
-ax.barh(y, d2["donor_rho"], color=[cmap.get(s, "#999") for s in d2["Source"]])
-labels = [f"{('microglia' if a=='microglial cell' else 'PVM')} | {s} (n={int(n)})"
+axC.barh(y, d2["donor_rho"], color=[cmap.get(s, "#999") for s in d2["Source"]])
+labels = [f"{('microglia' if a == 'microglial cell' else 'PVM')} | {s}\n(n={int(n)})"
           for a, s, n in zip(d2["cell_type"], d2["Source"], d2["n_donors"])]
-ax.set_yticks(y, labels, fontsize=7)
-ax.axvline(0, color="k", lw=0.7)
-ax.set_xlabel("Donor-level Spearman ρ (within cohort)")
-ax.set_title("C. Per type × cohort (n = donors)")
+axC.set_yticks(y, labels, fontsize=6.5)
+for _lbl in axC.get_yticklabels():
+    _lbl.set_linespacing(1.0)
+axC.axvline(0, color="k", lw=0.7)
+axC.set_xlabel("Donor-level Spearman \u03c1")
+axC.set_title("C  Type \u00d7 cohort\n    (n donors)", loc="left",
+              fontweight="bold")
+axC.spines[["top", "right"]].set_visible(False)
 
-fig.suptitle("Human PFC myeloid atlas (423 donors; 396 with ≥20 cells/type): "
-             "mouse brain signature tracks age in the M cohort", fontsize=11.5,
-             fontweight="bold", y=1.0)
-fig.tight_layout()
-fig.savefig(rf"{FIG}\fig_human_pfc_myeloid_aging.png", dpi=200, bbox_inches="tight")
+fig.savefig(rf"{FIG}\fig_human_pfc_myeloid_aging.png", bbox_inches="tight",
+            pad_inches=0.03)
 print("saved", rf"{FIG}\fig_human_pfc_myeloid_aging.png")

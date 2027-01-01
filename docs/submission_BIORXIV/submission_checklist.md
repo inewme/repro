@@ -33,7 +33,7 @@ partial reprogramming; cellular aging; single-cell transcriptomics; cell identit
 - Competing interests: The author declares no competing interests.
 - Ethics: Not applicable（全部为公开数据的回顾性重分析，无人类/动物新实验）。
 - Data availability: 已写入正文 Data Availability Statement（GEO/ArrayExpress 登录号 + GitHub + Zenodo）。
-- Code availability: github.com/inewme/repro（tag v1.4-submission）；Zenodo concept DOI 10.5281/zenodo.25792845。
+- Code availability: github.com/inewme/repro（tag v1.5-submission）；Zenodo concept DOI 10.5281/zenodo.25792845。
 - Referees: 建议选 "No preferred reviewers"（独立研究者，不点名审稿人）。
 
 ## 8. License
