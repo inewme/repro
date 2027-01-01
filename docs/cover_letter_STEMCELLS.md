@@ -21,7 +21,7 @@ I believe the work fits the journal's readership well: it addresses partial repr
 
 The manuscript is an Original Research Article. It contains 6 figures; the abstract is 217 words, the main text (Introduction through Conclusion) is 4,851 words (4,944 including the Significance Statement, counted excluding abstract, references and figure legends), and there are 43 references. Full detailed methods, Supplementary Notes 1–11 and Supplementary Tables 1–8 are provided in the Supplementary Material.
 
-This work is original, has not been published previously, and is not under consideration elsewhere. It is single-authored, conducted independently without external funding; all data analysed are publicly available and all code and pre-registration documents are archived in a versioned public repository (github.com/inewme/repro; Zenodo concept DOI 10.5281/zenodo.25792845, version DOI 10.5281/zenodo.25861566). The author declares no conflicts of interest. The work is submitted on the standard non-OA (free-to-publish) route.
+This work is original, has not been published previously, and is not under consideration elsewhere. It is single-authored, conducted independently without external funding; all data analysed are publicly available and all code and pre-registration documents are archived in a versioned public repository (github.com/inewme/repro; Zenodo concept DOI 10.5281/zenodo.25792845, version DOI 10.5281/zenodo.25862145). The author declares no conflicts of interest. The work is submitted on the standard non-OA (free-to-publish) route.
 
 Thank you for your consideration.
 
