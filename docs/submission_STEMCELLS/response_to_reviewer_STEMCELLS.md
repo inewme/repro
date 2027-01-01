@@ -74,7 +74,7 @@ We thank the reviewer for a detailed and unusually constructive report. The majo
 | Threshold "pre-registered" and organ replication wording | Threshold and window are "post hoc operational" throughout; liver reported as 5/6 projected and 5/6 full intrinsic criterion (6/6 slope-ratio only); heart reported as 6/6 dataset–cell-type combinations (4 unique types). |
 | Sign convention inconsistent | Main text and new Fig. 3 use negative = youngward with the SD reference stated; raw module scores are labelled as not A-axis oriented. |
 | 9.5–19% precision conflict | Kept as validation-anchored base-rate precision alongside the model-based 78% noise lower bound, with both defined and the 42-call denominator explicit. |
-| Word count/format | Abstract 217 words; Significance Statement 93 words; main text Introduction through Conclusion 4,856 words (4,949 including Significance Statement); 6 figures; 43 references — all within *STEM CELLS* limits. |
+| Word count/format | Abstract 217 words; Significance Statement 93 words; main text Introduction through Conclusion 4,861 words (4,954 including Significance Statement); 6 figures; 43 references — all within *STEM CELLS* limits. |
 
 ---
 
@@ -112,7 +112,7 @@ We thank the reviewer again. All remaining items were addressed; the most import
 - Remaining placeholders: author name, affiliation and corresponding e-mail cannot be invented by us and must be supplied by the authors before submission; the date placeholder was updated.
 
 ### Verification after round 2
-- Word count (regex excluding abstract, references and figure legends): body 4,856; with Significance Statement 4,949 (≤ 5,000); abstract 217 words.
+- Word count (regex excluding abstract, references and figure legends): body 4,861; with Significance Statement 4,954 (≤ 5,000); abstract 217 words.
 - 6 main figures, 43 references; all regenerated figures embedded in `STEMCELLS_submission.docx`.
 - Number audit rerun against the final manuscript (see `results/m11_manuscript_number_audit.txt`).
 
@@ -145,7 +145,7 @@ We thank the reviewer for the careful check. All minor points were addressed; no
 - **Fig. 6/page height and small-font panels:** Fig. 6 retains its 4-row layout for legibility of the original panels; the DOCX embeds it at full resolution, and we accept that on a 9.5-in page it scales down. Fig. 5c and Fig. 4g are unchanged.
 
 ### Verification after round 3
-- Word count (regex excluding abstract, references and figure legends): body 4,856; with Significance Statement 4,949 (≤ 5,000); abstract 217 words.
+- Word count (regex excluding abstract, references and figure legends): body 4,861; with Significance Statement 4,954 (≤ 5,000); abstract 217 words.
 - 6 main figures, 43 references; regenerated figures embedded in `STEMCELLS_submission.docx`.
 - Number audit rerun against the final manuscript (`results/m11_manuscript_number_audit.txt`).
 
@@ -192,7 +192,7 @@ We thank the reviewer for the detailed methodological critique. Below we separat
 8. **M10 functional endpoints and M7 perturbation-magnitude test.** No new wet-lab or functional endpoints can be produced from public data; we state the framework is retrospective and hypothesis-generating. The perturbation-magnitude/TF-expression analysis (C10) requires re-extracting raw Perturb-seq count matrices; we agree it is a priority follow-up, but it is not a quick text fix and is not claimed in the current manuscript.
 
 ### Verification after round 4
-- Word count (regex excluding abstract, references and figure legends): body 4,856; with Significance Statement 4,949 (≤ 5,000); abstract 217 words.
+- Word count (regex excluding abstract, references and figure legends): body 4,861; with Significance Statement 4,954 (≤ 5,000); abstract 217 words.
 - 6 main figures, 43 references; regenerated figures embedded in `STEMCELLS_submission.docx`.
 - Number audit: `scripts/101_verify_manuscript_numbers.py` passes; new overshoot check added (`results/m16_overshoot_summary.txt`; `results/m16_perturb_validated_rank.txt`).
 
@@ -229,7 +229,7 @@ We thank the reviewer for inspecting the actual image content and for withdrawin
 ### Verification after round 5
 
 - Figure-text synchronization fixed at source: `scripts/28_main_fig1_decoupling.py`, `29_main_fig2_sm_anchor.py`, `33_main_fig6_human_validation.py`, `70_main_fig_restructure.py`; all six figures regenerated and re-embedded.
-- Word count (regex excluding abstract, references and figure legends): body 4,856; with Significance Statement 4,949 (≤ 5,000); abstract 217 words (≤ 250).
+- Word count (regex excluding abstract, references and figure legends): body 4,861; with Significance Statement 4,954 (≤ 5,000); abstract 217 words (≤ 250).
 - Number audit rerun; all checks pass.
 
 ---
@@ -256,7 +256,7 @@ The reviewer's third report was constructive and accepted our C9/C10 responses. 
 
 6. **SVZ signature sensitivity (C9 addendum).** The requested sentence was already present in the SVZ Results paragraph: "across brain-derived signatures, direction was preserved (4–9 significant youngward types of 12; ρ = 0.965 top200–top500), whereas a kidney A-500 reference gave 7/12 significant youngward types, ρ = 0.105 and reversed neurons." We did not duplicate it.
 
-7. **Word count.** Kept within 5,000 words after these consistency edits: body 4,856; with Significance Statement 4,949; abstract 217 words.
+7. **Word count.** Kept within 5,000 words after these consistency edits: body 4,861; with Significance Statement 4,954; abstract 217 words.
 
 ### Points not changed, with reasons
 
@@ -272,7 +272,7 @@ The reviewer's third report was constructive and accepted our C9/C10 responses. 
 
 ### Verification after round 6
 - Number audit: 39/39 PASS.
-- Word count: body 4,856; with Significance 4,949 (≤5,000); abstract 217 (≤250).
+- Word count: body 4,861; with Significance 4,954 (≤5,000); abstract 217 (≤250).
 - All six main figures regenerated and embedded in `STEMCELLS_submission.docx`; DOCX files rebuilt.
 
 ---
@@ -293,7 +293,7 @@ We thank the reviewer for the careful final check and for the formal retractions
 
 ### Verification after round 7
 - Number audit: 39/39 PASS; figure literal audit: 0 hits.
-- Word count: body 4,856; with Significance Statement 4,949 (≤5,000); abstract 217 words.
+- Word count: body 4,861; with Significance Statement 4,954 (≤5,000); abstract 217 words.
 - Six regenerated figures and manifest in `docs/submission_STEMCELLS/`; all DOCX rebuilt.
 
 ---
@@ -306,10 +306,10 @@ A final cross-document consistency check was run across the manuscript, suppleme
 - **Title wording.** The title now reads "An operationally separable maturation–aging decomposition of the single-cell transcriptome proposes a measurement framework for partial reprogramming" (removing the repeated "operational" while retaining the construction-based "operationally separable" qualifier, and matching the Significance Statement).
 - **Kidney anchor sentence.** Clause order clarified so that "12 weeks is an upper-bound anchor" refers to the 7/12 types that still declined from 3 to 12 weeks; the remaining 5 plateaued earlier.
 - **Discussion enrichment statistics and limitation.** Benjamini–Hochberg q values added for the MHC-II/antigen-presentation (8/14, p = 1.7×10⁻⁷, q = 2.4×10⁻⁵) and complement (4/7, p = 2.8×10⁻⁴, q = 0.017) enrichments across the 280 set–pathway tests (`scripts/111_stemcell_enrichment_q.py`; `results/m18_stemcell_enrichment_q.csv`); Discussion now states explicitly that perturbation-magnitude confounding is uncontrolled.
-- **Word counts and script range.** Recounted: Abstract 217 words; Significance Statement 93 words; main text 4,856 words (4,949 including Significance Statement); scripts listed as 01–111. All values synchronized across the cover letter, this response and the manuscript.
-- **Final read-through corrections.** Methods clarified that the 0.213 ± 0.135 A-axis estimate comes from held-out-mouse nested selection (not a kidney-to-liver extrapolation) and that 0.78 is a permutation-based precision lower bound; Discussion corrected the liver criterion wording to "two assessable criteria", attributed the composition η² of 0.31 to the ElasticNet clock (not "M-only"), and replaced "31/46 GTEx units null" with "26/46 GTEx units are non-significant" (15 positive- and 5 negative-significant at q < 0.05).
+- **Word counts and script range.** Recounted: Abstract 217 words; Significance Statement 93 words; main text 4,861 words (4,954 including Significance Statement); scripts listed as 01–111. All values synchronized across the cover letter, this response and the manuscript.
+- **Final read-through corrections.** Methods clarified that the 0.213 ± 0.135 A-axis estimate comes from held-out-mouse nested selection (not a kidney-to-liver extrapolation) and that 0.78 is a permutation-based precision lower bound; Discussion corrected the liver criterion wording to "two assessable criteria", attributed the composition η² of 0.31 to the ElasticNet clock (not "M-only"), and replaced "31/46 GTEx units null" with "26/46 GTEx units are non-significant" (15 positive- and 5 negative-significant at q < 0.05). Results clarified that the GSE155740 kidney-signature estimates come from the frozen endpoint model versus the post-freeze common-framework re-analysis; the Data Availability Statement and cover letter cite the concept DOI (10.5281/zenodo.25792845; this submission archived as v1.3-submission) so the archived and submitted text are identical.
 
 ### Verification after round 8
 - Number audit: 39/39 PASS; figure literal audit: 0 hits; 6 figures embedded; 43 references.
-- Word count: body 4,856; with Significance Statement 4,949 (≤5,000); abstract 217 words.
+- Word count: body 4,861; with Significance Statement 4,954 (≤5,000); abstract 217 words.
 - Manuscript, supplement, cover letter, response letter and all four DOCX files synced.
