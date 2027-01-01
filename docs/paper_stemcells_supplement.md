@@ -2,7 +2,7 @@
 
 **Author:** Lianqing Huang, Independent Researcher, Changzhi, China; ORCID 0009-0001-7723-066X; ihwork@163.com
 
-Supplementary Material for the STEM CELLS submission: main manuscript ("An operationally separable maturation–aging decomposition of the single-cell transcriptome proposes an operational framework for partial reprogramming").
+Supplementary Material for the STEM CELLS submission: main manuscript ("An operationally separable maturation–aging decomposition of the single-cell transcriptome proposes a measurement framework for partial reprogramming").
 
 **Provenance and status of these notes.** The content of these notes consolidates, without any reanalysis, the results of a **separate preregistered audit** performed in an **separate codebase** (audit repository "axis2"; final harvest report, tag v1.0-harvest, 2026-12-13; sources: f3_f5_step3_summary, f5_batchD_report, f5_batchD1_report, stage5_report, final_harvest). Every number below is transcribed verbatim from that audit's reports; the frozen transcriptions consumed by the figure pipeline live in `results/register_extension/`. All interpretations are the audit's own readings, quoted or closely paraphrased with attribution, and are not claims of the present manuscript. The audit's replication capsules are listed under the Data Availability Statement in the main manuscript. Notes 6–7 differ in provenance: they report extension analyses performed within the present manuscript's own codebase and pre-registration chain, not by the separate preregistered audit.
 

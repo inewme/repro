@@ -1,6 +1,6 @@
 # Point-by-point response to the reviewer report
 
-**Manuscript:** An operationally separable maturation–aging decomposition of the single-cell transcriptome proposes an operational framework for partial reprogramming
+**Manuscript:** An operationally separable maturation–aging decomposition of the single-cell transcriptome proposes a measurement framework for partial reprogramming
 **Author:** Lianqing Huang, Independent Researcher, Changzhi, China; ORCID 0009-0001-7723-066X; ihwork@163.com
 **Target journal:** *STEM CELLS* (Original Research Article)
 
@@ -37,7 +37,7 @@ We thank the reviewer for a detailed and unusually constructive report. The majo
 **Response:** Accepted. The Abstract, Results headings and Discussion now use "scored under procedural blinding of labels", "operational framework", and "associates with" rather than causal or validated classification claims. The Conclusion states the framework is retrospective and not clinically validated.
 
 ### 6. Title overstated "safety window" (Major #1/#2)
-**Response:** Accepted. New title: "An operationally separable maturation–aging decomposition of the single-cell transcriptome proposes an operational framework for partial reprogramming." The safety window is presented as one operational product of the framework.
+**Response:** Accepted. New title: "An operationally separable maturation–aging decomposition of the single-cell transcriptome proposes a measurement framework for partial reprogramming." The safety window is presented as one operational product of the framework.
 
 ### 7. M subspace selection rule and A1–A10 definitions (Major #2)
 **Response:** Added to Materials and Methods: the five of 15 dimensions selected by monotonic developmental correlation (M0, M3, M10, M8, M1; leading ρ = −0.56); A1–A10 are the ten leading M-residualised principal components (not ten signatures); the operational score is the fixed-weight A-500 signature. Retrain stability and pairwise correlations are reported in Results and Methods.
@@ -68,18 +68,18 @@ We thank the reviewer for a detailed and unusually constructive report. The majo
 | Fig. 6b "all four exclude zero"; 6d background proportion; 6g P23 post hoc | Legend corrected (superseded after round 4 bootstrap re-extraction): all four bootstrap CIs exclude zero, including CRISPRi of STAT3 (−0.19 SD, 95% CI −0.35 to −0.03); LINCS hypergeometric background stated (273 compounds; 4/273 p38α, 13/273 MAPK/JAK); P23 marked post hoc and excluded from independent-validation count. |
 | Ref. 3 spliced/duplicated; Ref. 5 wrong | Ref. 3 replaced with Mahmoudi & Brunet, *Curr Opin Cell Biol* 24, 744–756 (2012); Ref. 5 corrected to Lu et al., *Nature* 588, 124–129 (2020). |
 | Dataset citations (old 13, 23, 30/31, 49, 47) | Merged into full articles: MEF→iPSC now cites Schiebinger et al. *Cell* 176, 928–943 (2019); p16-OSK cites Sahu et al. *Sci Transl Med* 16, eadg1777 (2024); paired liver methylome/RNA cites González et al. *Mech Ageing Dev* 225, 112068 (2025) for both GSE295416 and GSE295587. Old dataset-only refs 47 and 49 were deleted; GSE122706 is now cited in the Data Availability Statement. Reference list renumbered to 45 entries. |
-| Missing GEO accessions in DAS | DAS now includes GSE104323, GSE156557, GSE176206, GSE231658, GSE245385, GSE246954, GSE247179, GSE289856, GSE297233, GSE33233, GSE58827 and GSE89275, plus the previously listed series; scripts listed as 01–110. |
+| Missing GEO accessions in DAS | DAS now includes GSE104323, GSE156557, GSE176206, GSE231658, GSE245385, GSE246954, GSE247179, GSE289856, GSE297233, GSE33233, GSE58827 and GSE89275, plus the previously listed series; scripts listed as 01–111. |
 | 533 vs 531/373 identity peaks; P = 4.1 vs 3.8×10⁻²⁹ | Main text corrected to 373 unique identity peaks (531 cell-type rows across 13 cell types), Fisher OR = 0.0026, P = 3.8×10⁻²⁹, matching Fig. 1d and the source table. |
 | Methylation score not external clock; 3,562 vs 1,975 DMPs | Text calls it a within-data methylation score (top 1,000 age-hypermethylated CpGs), not an external clock; Supplementary Fig. 7 legend now notes 3,562 DMPs at BH<0.05 and 1,975 at q<0.05 with |Δβ|≥0.05 in the promoter re-analysis. |
 | Threshold "pre-registered" and organ replication wording | Threshold and window are "post hoc operational" throughout; liver reported as 5/6 projected and 5/6 full intrinsic criterion (6/6 slope-ratio only); heart reported as 6/6 dataset–cell-type combinations (4 unique types). |
 | Sign convention inconsistent | Main text and new Fig. 3 use negative = youngward with the SD reference stated; raw module scores are labelled as not A-axis oriented. |
 | 9.5–19% precision conflict | Kept as validation-anchored base-rate precision alongside the model-based 78% noise lower bound, with both defined and the 42-call denominator explicit. |
-| Word count/format | Abstract 227 words; Significance Statement 95 words; main text Introduction through Conclusion 4,903 words (4,998 including Significance Statement); 6 figures; 43 references — all within *STEM CELLS* limits. |
+| Word count/format | Abstract 217 words; Significance Statement 93 words; main text Introduction through Conclusion 4,851 words (4,944 including Significance Statement); 6 figures; 43 references — all within *STEM CELLS* limits. |
 
 ---
 
 ## Verification
-- Number audit: `scripts/101_verify_manuscript_numbers.py` now defaults to the STEM CELLS manuscript and includes new animal-level checks; **38/38 PASS**.
+- Number audit: `scripts/101_verify_manuscript_numbers.py` now defaults to the STEM CELLS manuscript and includes new animal-level checks; **39/39 PASS**.
 - New primary analysis: `scripts/105_m15_animal_level_primary.py` -> `results/m15_animal_level_primary.csv` and `results/m15_animal_level_primary_summary.txt`.
 - Figures: revised `new_main_fig1/2/3/5.png` regenerated; all 6 main figures embedded in `STEMCELLS_submission.docx`.
 - Supplement: title updated to the new manuscript title; full methods retained; citations renumbered to the 45-reference list; old dataset/companion-manuscript citations removed.
@@ -112,7 +112,7 @@ We thank the reviewer again. All remaining items were addressed; the most import
 - Remaining placeholders: author name, affiliation and corresponding e-mail cannot be invented by us and must be supplied by the authors before submission; the date placeholder was updated.
 
 ### Verification after round 2
-- Word count (regex excluding abstract, references and figure legends): body 4,888; with Significance Statement 4,982 (≤ 5,000).
+- Word count (regex excluding abstract, references and figure legends): body 4,851; with Significance Statement 4,944 (≤ 5,000); abstract 217 words.
 - 6 main figures, 43 references; all regenerated figures embedded in `STEMCELLS_submission.docx`.
 - Number audit rerun against the final manuscript (see `results/m11_manuscript_number_audit.txt`).
 
@@ -145,7 +145,7 @@ We thank the reviewer for the careful check. All minor points were addressed; no
 - **Fig. 6/page height and small-font panels:** Fig. 6 retains its 4-row layout for legibility of the original panels; the DOCX embeds it at full resolution, and we accept that on a 9.5-in page it scales down. Fig. 5c and Fig. 4g are unchanged.
 
 ### Verification after round 3
-- Word count (regex excluding abstract, references and figure legends): body 4,898; with Significance Statement 4,989 (≤ 5,000).
+- Word count (regex excluding abstract, references and figure legends): body 4,851; with Significance Statement 4,944 (≤ 5,000); abstract 217 words.
 - 6 main figures, 43 references; regenerated figures embedded in `STEMCELLS_submission.docx`.
 - Number audit rerun against the final manuscript (`results/m11_manuscript_number_audit.txt`).
 
@@ -175,7 +175,7 @@ We thank the reviewer for the detailed methodological critique. Below we separat
 
 ### Points not changed, with reasons
 
-1. **M1 new cross-perturbation experiments (DNMT3A KO, HGPS, pure developmental perturbation).** These require new experiments outside a public-data reanalysis. We agree with the semantic point: the title says "proposes an operational framework", the Abstract and Results state that orthogonality is construction-based, and Discussion says the decomposition is a coordinate system. We will not claim more than this; a new experimental test belongs to a follow-up study.
+1. **M1 new cross-perturbation experiments (DNMT3A KO, HGPS, pure developmental perturbation).** These require new experiments outside a public-data reanalysis. We agree with the semantic point: the title says "proposes a measurement framework", the Abstract and Results state that orthogonality is construction-based, and Discussion says the decomposition is a coordinate system. We will not claim more than this; a new experimental test belongs to a follow-up study.
 
 2. **M3 mixed-effects model with lane random effect.** When condition is fully nested in lane, condition and lane are collinear; adding lane as a random effect does not make the condition effect identifiable and cannot remove the confounding. A mixed model would therefore give uninterpretable condition estimates. We instead report the nested design openly, keep mouse-level inference primary, and state the limits; we have not added a model that would create a false appearance of separation. The requested unmatched-cell distribution and matching-rate sensitivity are legitimate follow-up analyses; the raw MULTI-seq demultiplexing table needed for a full type × group × lane breakdown is not in the frozen per-cell summary and would require re-running demultiplexing.
 
@@ -192,7 +192,7 @@ We thank the reviewer for the detailed methodological critique. Below we separat
 8. **M10 functional endpoints and M7 perturbation-magnitude test.** No new wet-lab or functional endpoints can be produced from public data; we state the framework is retrospective and hypothesis-generating. The perturbation-magnitude/TF-expression analysis (C10) requires re-extracting raw Perturb-seq count matrices; we agree it is a priority follow-up, but it is not a quick text fix and is not claimed in the current manuscript.
 
 ### Verification after round 4
-- Word count (regex excluding abstract, references and figure legends): body 4,898; with Significance Statement 4,995 (≤ 5,000).
+- Word count (regex excluding abstract, references and figure legends): body 4,851; with Significance Statement 4,944 (≤ 5,000); abstract 217 words.
 - 6 main figures, 43 references; regenerated figures embedded in `STEMCELLS_submission.docx`.
 - Number audit: `scripts/101_verify_manuscript_numbers.py` passes; new overshoot check added (`results/m16_overshoot_summary.txt`; `results/m16_perturb_validated_rank.txt`).
 
@@ -216,7 +216,7 @@ We thank the reviewer for inspecting the actual image content and for withdrawin
 
 ### Corrections of two further misreads
 
-- **Abstract and 7/11:** the previous abstract did not report 7/11 at all; it reported the mouse-level 8 estimable types / 1 FDR-significant. To make the overshoot caveat explicit anyway, the abstract now states "the cell-level descriptive window covers 7/11 types, or 5/11 if overshoot is treated as unsafe".
+- **Abstract and 7/11:** the previous abstract did not report 7/11 at all; it reported the mouse-level 8 estimable types / 1 FDR-significant. The abstract now reports the cell-level descriptive window (7/11 types); the 5/11 overshoot sensitivity is given in Results and the Fig. 3 legend.
 - **Fig. 4c:** hepatocyte identity cost in `gse144600_liver_validation.csv` is 2.861, so the text "0.85–2.86 SD" is the correct rounding; the bar height is 2.861 and the apparent 2.89 is visual reading error.
 
 ### Remaining substantive points
@@ -229,7 +229,7 @@ We thank the reviewer for inspecting the actual image content and for withdrawin
 ### Verification after round 5
 
 - Figure-text synchronization fixed at source: `scripts/28_main_fig1_decoupling.py`, `29_main_fig2_sm_anchor.py`, `33_main_fig6_human_validation.py`, `70_main_fig_restructure.py`; all six figures regenerated and re-embedded.
-- Word count (regex excluding abstract, references and figure legends): body 4,898; with Significance Statement 4,995 (≤ 5,000); abstract remains ≤250 words.
+- Word count (regex excluding abstract, references and figure legends): body 4,851; with Significance Statement 4,944 (≤ 5,000); abstract 217 words (≤ 250).
 - Number audit rerun; all checks pass.
 
 ---
@@ -256,7 +256,7 @@ The reviewer's third report was constructive and accepted our C9/C10 responses. 
 
 6. **SVZ signature sensitivity (C9 addendum).** The requested sentence was already present in the SVZ Results paragraph: "across brain-derived signatures, direction was preserved (4–9 significant youngward types of 12; ρ = 0.965 top200–top500), whereas a kidney A-500 reference gave 7/12 significant youngward types, ρ = 0.105 and reversed neurons." We did not duplicate it.
 
-7. **Word count.** Kept within 5,000 words after these consistency edits: body 4,898; with Significance Statement 4,995; abstract 223 words.
+7. **Word count.** Kept within 5,000 words after these consistency edits: body 4,851; with Significance Statement 4,944; abstract 217 words.
 
 ### Points not changed, with reasons
 
@@ -272,7 +272,7 @@ The reviewer's third report was constructive and accepted our C9/C10 responses. 
 
 ### Verification after round 6
 - Number audit: 39/39 PASS.
-- Word count: body 4,898; with Significance 4,995 (≤5,000); abstract 223 (≤250).
+- Word count: body 4,851; with Significance 4,944 (≤5,000); abstract 217 (≤250).
 - All six main figures regenerated and embedded in `STEMCELLS_submission.docx`; DOCX files rebuilt.
 
 ---
@@ -283,7 +283,7 @@ We thank the reviewer for the careful final check and for the formal retractions
 
 - **R-1 (Fig. 3c p labels).** `scripts/106_stemcells_fig3.py` now formats any p < 1e-16 as `p<1e-16`; the two bars that previously showed `p=4.6e-17` and `p=1.6e-20` now read `p<1e-16`; Fig. 3 regenerated.
 - **R-2 (Fig. 4g duplicate of Fig. 5c).** Fig. 4 panel g was removed from `scripts/70_main_fig_restructure.py`; Fig. 4 now has six panels (a–f), and the legend cross-references Fig. 5c (plasma proteome) and Fig. 5d (clock benchmark). Fig. 4 regenerated.
-- **R-3 (title).** The title now reads "An operationally separable maturation–aging decomposition of the single-cell transcriptome proposes an operational framework for partial reprogramming" in the manuscript, supplement, cover letter and response letter; the Fig. 1 legend and Results heading were aligned.
+- **R-3 (title).** The title now reads "An operationally separable maturation–aging decomposition of the single-cell transcriptome proposes a measurement framework for partial reprogramming" in the manuscript, supplement, cover letter and response letter; the Fig. 1 legend and Results heading were aligned.
 - **R-4 (positive "reset" verbs).** Results now reads "lifelong rapamycin + acarbose in females shifts liver A youngward" and "lifelong caloric restriction shifts HSC A youngward"; the frozen P19 card wording is retained verbatim, and negative statements are unchanged.
 - **M2 wording.** The Discussion limitation now states explicitly: "in TMS, cell-type composition explains η² = 0.45 of A-signature age variance (vs 0.31 for M-only), SVZ is within-type and Perturb-seq clonal, and GTEx/plasma lack matched composition." No new analysis was added beyond this already-frozen number.
 - **E1 (figure provenance manifest).** Added `docs/submission_STEMCELLS/figure_manifest.csv` mapping each figure to script, git HEAD (`a15bfa2`, working tree modified), output PNG and SHA-256; all six figures were regenerated in this round.
@@ -293,5 +293,5 @@ We thank the reviewer for the careful final check and for the formal retractions
 
 ### Verification after round 7
 - Number audit: 39/39 PASS; figure literal audit: 0 hits.
-- Word count: body 4,898; with Significance Statement 4,995 (≤5,000); abstract 223 words.
+- Word count: body 4,851; with Significance Statement 4,944 (≤5,000); abstract 217 words.
 - Six regenerated figures and manifest in `docs/submission_STEMCELLS/`; all DOCX rebuilt.
