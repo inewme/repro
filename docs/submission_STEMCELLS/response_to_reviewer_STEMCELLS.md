@@ -295,3 +295,20 @@ We thank the reviewer for the careful final check and for the formal retractions
 - Number audit: 39/39 PASS; figure literal audit: 0 hits.
 - Word count: body 4,851; with Significance Statement 4,944 (≤5,000); abstract 217 words.
 - Six regenerated figures and manifest in `docs/submission_STEMCELLS/`; all DOCX rebuilt.
+
+---
+
+## Eighth round (final consistency pass before submission)
+
+A final cross-document consistency check was run across the manuscript, supplement, cover letter, response letter and DOCX files. No scientific claims or numerical results changed; the following presentation fixes were applied:
+
+- **Figure-legend citation numbers.** Fig. 1d Enrichr citation corrected from [35] to [34]; Fig. 2b scArches citation corrected from [32] to [31], matching the reference list and Supplementary Methods.
+- **Title wording.** The title now reads "An operationally separable maturation–aging decomposition of the single-cell transcriptome proposes a measurement framework for partial reprogramming" (removing the repeated "operational" while retaining the construction-based "operationally separable" qualifier, and matching the Significance Statement).
+- **Kidney anchor sentence.** Clause order clarified so that "12 weeks is an upper-bound anchor" refers to the 7/12 types that still declined from 3 to 12 weeks; the remaining 5 plateaued earlier.
+- **Discussion enrichment statistics and limitation.** Benjamini–Hochberg q values added for the MHC-II/antigen-presentation (8/14, p = 1.7×10⁻⁷, q = 2.4×10⁻⁵) and complement (4/7, p = 2.8×10⁻⁴, q = 0.017) enrichments across the 280 set–pathway tests (`scripts/111_stemcell_enrichment_q.py`; `results/m18_stemcell_enrichment_q.csv`); Discussion now states explicitly that perturbation-magnitude confounding is uncontrolled.
+- **Word counts and script range.** Recounted: Abstract 217 words; Significance Statement 93 words; main text 4,851 words (4,944 including Significance Statement); scripts listed as 01–111. All values synchronized across the cover letter, this response and the manuscript.
+
+### Verification after round 8
+- Number audit: 39/39 PASS; figure literal audit: 0 hits; 6 figures embedded; 43 references.
+- Word count: body 4,851; with Significance Statement 4,944 (≤5,000); abstract 217 words.
+- Manuscript, supplement, cover letter, response letter and all four DOCX files synced.
